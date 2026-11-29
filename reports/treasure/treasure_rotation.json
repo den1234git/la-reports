@@ -1,0 +1,84 @@
+{
+ "handoffs": 3,
+ "log": [],
+ "closings": [
+  {
+   "at": "2026-11-27T21:54:36",
+   "game": "t-20261127-151308-r1",
+   "by": "router",
+   "first_try": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "reasked": [],
+   "filled": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "complete": true,
+   "to": "t-20261127-215436-r2",
+   "pair": [
+    "swallow",
+    "llama3_1"
+   ],
+   "memo_written": true,
+   "signed_by_model": true
+  },
+  {
+   "at": "2026-11-28T21:35:58",
+   "game": "t-20261127-215436-r2",
+   "by": "llama3_1",
+   "first_try": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "reasked": [],
+   "filled": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "complete": true,
+   "to": "t-20261128-213558-r3",
+   "pair": [
+    "qwen3",
+    "router"
+   ],
+   "memo_written": true,
+   "signed_by_model": true
+  },
+  {
+   "at": "2026-11-29T21:19:55",
+   "game": "t-20261128-213558-r3",
+   "by": "router",
+   "first_try": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "reasked": [],
+   "filled": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "complete": true,
+   "to": "t-20261129-211955-r4",
+   "pair": [
+    "swallow",
+    "llama3_1"
+   ],
+   "memo_written": true,
+   "signed_by_model": true
+  }
+ ]
+}
