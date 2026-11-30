@@ -1,0 +1,196 @@
+2026-11-25 14:16:57 llama-server を起動（PID 7824、この処理が持ち主）
+2026-11-25 14:16:58 llama-server を停止（持ち主の処理が終わったため）
+2026-11-25 14:17:38 llama-server を起動（PID 1184、この処理が持ち主）
+2026-11-25 14:17:42 llama-server を停止（持ち主の処理が終わったため）
+2026-11-25 14:18:03 llama-server を起動（PID 18396、この処理が持ち主）
+2026-11-25 14:21:59 llama-server を停止（持ち主の処理が終わったため）
+2026-11-25 15:26:39 llama-server を起動（PID 5380、この処理が持ち主）
+2026-11-25 15:26:41 llama-server を停止（持ち主の処理が終わったため）
+2026-11-25 17:13:45 llama-server を起動（PID 15072、この処理が持ち主）
+2026-11-25 20:12:57 持ち主を失った llama-server を引き継いだ
+2026-11-25 21:00:28 持ち主を失った llama-server を引き継いだ
+2026-11-25 21:14:45 [lfm_1b] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (11822 tokens) exceeds the available context size (8192 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":11822
+2026-11-25 21:15:06 [lfm_1b] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (11822 tokens) exceeds the available context size (8192 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":11822
+2026-11-25 21:16:55 [lfm_1b] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (11822 tokens) exceeds the available context size (8192 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":11822
+2026-11-25 21:19:38 llama-server を停止（持ち主の処理が終わったため）
+2026-11-25 21:27:39 llama-server を起動（PID 20308、この処理が持ち主）
+2026-11-25 21:28:05 llama-server を停止（持ち主の処理が終わったため）
+2026-11-25 22:32:17 llama-server を起動（PID 20144、この処理が持ち主）
+2026-11-25 22:32:18 llama-server を停止（持ち主の処理が終わったため）
+2026-11-25 23:14:06 llama-server を起動（PID 11640、この処理が持ち主）
+2026-11-26 02:12:59 持ち主を失った llama-server を引き継いだ
+2026-11-26 04:02:03 持ち主を失った llama-server を引き継いだ
+2026-11-26 04:02:05 llama-server を停止（持ち主の処理が終わったため）
+2026-11-26 04:12:28 llama-server を起動（PID 21664、この処理が持ち主）
+2026-11-26 04:12:29 llama-server を停止（持ち主の処理が終わったため）
+2026-11-26 05:02:27 llama-server を起動（PID 3232、この処理が持ち主）
+2026-11-26 05:02:28 llama-server を停止（持ち主の処理が終わったため）
+2026-11-26 05:13:56 llama-server を起動（PID 21136、この処理が持ち主）
+2026-11-26 06:32:03 持ち主を失った llama-server を引き継いだ
+2026-11-26 06:32:04 llama-server を停止（持ち主の処理が終わったため）
+2026-11-26 07:02:27 llama-server を起動（PID 20916、この処理が持ち主）
+2026-11-26 07:02:28 llama-server を停止（持ち主の処理が終わったため）
+2026-11-26 08:13:44 llama-server を起動（PID 9044、この処理が持ち主）
+2026-11-26 11:03:02 持ち主を失った llama-server を引き継いだ
+2026-11-26 11:04:09 llama-server を停止（持ち主の処理が終わったため）
+2026-11-26 11:13:57 llama-server を起動（PID 21632、この処理が持ち主）
+2026-11-26 12:04:33 持ち主を失った llama-server を引き継いだ
+2026-11-26 12:17:13 llama-server を停止（持ち主の処理が終わったため）
+2026-11-26 14:14:00 llama-server を起動（PID 14564、この処理が持ち主）
+2026-11-26 16:52:30 持ち主を失った llama-server を引き継いだ
+2026-11-26 16:52:31 llama-server を停止（持ち主の処理が終わったため）
+2026-11-26 16:55:50 llama-server を起動（PID 20264、手で起動）
+2026-11-26 22:56:26 llama-server を起動（PID 1544、この処理が持ち主）
+2026-11-26 22:56:53 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-26 22:58:27 llama-server を起動（PID 19032、この処理が持ち主）
+2026-11-26 22:59:43 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-26 23:02:47 llama-server を起動（PID 12200、この処理が持ち主）
+2026-11-26 23:06:33 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-26 23:14:21 llama-server を起動（PID 21616、この処理が持ち主）
+2026-11-26 23:14:22 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4577 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4577,"
+2026-11-26 23:26:32 持ち主を失った llama-server を引き継いだ
+2026-11-26 23:30:45 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-26 23:31:58 llama-server を起動（PID 19268、この処理が持ち主）
+2026-11-26 23:32:53 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-27 02:14:25 llama-server を起動（PID 3372、この処理が持ち主）
+2026-11-27 02:14:25 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4632 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4632,"
+2026-11-27 05:13:54 持ち主を失った llama-server を引き継いだ
+2026-11-27 05:13:55 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4694 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4694,"
+2026-11-27 08:13:49 持ち主を失った llama-server を引き継いだ
+2026-11-27 08:13:49 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4578 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4578,"
+2026-11-27 11:14:00 持ち主を失った llama-server を引き継いだ
+2026-11-27 11:14:00 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4390 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4390,"
+2026-11-27 12:01:53 持ち主を失った llama-server を引き継いだ
+2026-11-27 12:03:23 [granite] llama-server で失敗 → Ollamaに戻して続ける: ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8082): Read timed out. (read timeout=90)
+2026-11-27 12:05:05 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-27 14:18:43 llama-server を起動（PID 15056、この処理が持ち主）
+2026-11-27 14:18:43 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4171 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4171,"
+2026-11-27 17:13:52 llama-server を起動（PID 2200、この処理が持ち主）
+2026-11-27 17:15:23 llama-server を起動（PID 3968、この処理が持ち主）
+2026-11-27 17:15:24 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4219 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4219,"
+2026-11-27 18:00:14 持ち主を失った llama-server を引き継いだ
+2026-11-27 18:04:49 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-27 20:13:00 持ち主を失った llama-server を引き継いだ
+2026-11-27 20:16:52 llama-server を起動（PID 13500、この処理が持ち主）
+2026-11-27 20:16:52 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4247 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4247,"
+2026-11-27 21:00:47 持ち主を失った llama-server を引き継いだ
+2026-11-27 21:02:05 持ち主を失った llama-server を引き継いだ
+2026-11-27 21:02:05 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (5490 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":5490,"
+2026-11-27 21:10:07 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-27 21:10:08 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-27 21:16:18 llama-server を起動（PID 14708、この処理が持ち主）
+2026-11-27 21:22:05 llama-server を起動（PID 704、この処理が持ち主）
+2026-11-27 21:22:06 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4473 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4473,"
+2026-11-27 21:47:40 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-27 21:47:40 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-27 23:13:44 llama-server を起動（PID 8732、この処理が持ち主）
+2026-11-27 23:15:04 llama-server を起動（PID 8856、この処理が持ち主）
+2026-11-27 23:15:05 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4602 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4602,"
+2026-11-28 02:12:58 持ち主を失った llama-server を引き継いだ
+2026-11-28 02:13:42 持ち主を失った llama-server を引き継いだ
+2026-11-28 02:13:42 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4464 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4464,"
+2026-11-28 05:12:59 持ち主を失った llama-server を引き継いだ
+2026-11-28 05:13:39 持ち主を失った llama-server を引き継いだ
+2026-11-28 05:13:40 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4476 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4476,"
+2026-11-28 06:47:47 持ち主を失った llama-server を引き継いだ
+2026-11-28 06:52:43 持ち主を失った llama-server を引き継いだ
+2026-11-28 07:06:23 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-28 07:06:24 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-28 08:13:43 llama-server を起動（PID 9444、この処理が持ち主）
+2026-11-28 08:15:00 llama-server を起動（PID 7772、この処理が持ち主）
+2026-11-28 08:15:01 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4360 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4360,"
+2026-11-28 11:03:58 持ち主を失った llama-server を引き継いだ
+2026-11-28 11:05:07 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-28 11:14:34 llama-server を起動（PID 7048、この処理が持ち主）
+2026-11-28 11:15:26 持ち主を失った llama-server を引き継いだ
+2026-11-28 11:15:27 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4428 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4428,"
+2026-11-28 12:00:16 持ち主を失った llama-server を引き継いだ
+2026-11-28 12:04:13 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-28 14:13:05 持ち主を失った llama-server を引き継いだ
+2026-11-28 14:14:28 llama-server を起動（PID 1864、この処理が持ち主）
+2026-11-28 14:14:28 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4382 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4382,"
+2026-11-28 17:13:00 持ち主を失った llama-server を引き継いだ
+2026-11-28 17:20:49 持ち主を失った llama-server を引き継いだ
+2026-11-28 17:20:50 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (7589 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":7589,"
+2026-11-28 18:02:46 持ち主を失った llama-server を引き継いだ
+2026-11-28 18:04:26 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-28 20:13:00 持ち主を失った llama-server を引き継いだ
+2026-11-28 20:14:20 llama-server を起動（PID 2644、この処理が持ち主）
+2026-11-28 20:14:20 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4350 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4350,"
+2026-11-28 21:00:53 持ち主を失った llama-server を引き継いだ
+2026-11-28 21:01:45 持ち主を失った llama-server を引き継いだ
+2026-11-28 21:01:45 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4475 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4475,"
+2026-11-28 21:09:32 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-28 21:09:33 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-28 21:15:33 llama-server を起動（PID 7524、この処理が持ち主）
+2026-11-28 21:18:40 llama-server を起動（PID 7292、この処理が持ち主）
+2026-11-28 21:18:40 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4526 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4526,"
+2026-11-28 21:36:20 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-28 21:36:20 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-28 23:13:45 llama-server を起動（PID 9324、この処理が持ち主）
+2026-11-28 23:15:31 llama-server を起動（PID 13436、この処理が持ち主）
+2026-11-28 23:15:31 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4536 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4536,"
+2026-11-29 02:12:56 持ち主を失った llama-server を引き継いだ
+2026-11-29 02:13:43 持ち主を失った llama-server を引き継いだ
+2026-11-29 02:13:43 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4525 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4525,"
+2026-11-29 05:12:54 持ち主を失った llama-server を引き継いだ
+2026-11-29 05:13:32 持ち主を失った llama-server を引き継いだ
+2026-11-29 05:13:33 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4482 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4482,"
+2026-11-29 08:12:53 持ち主を失った llama-server を引き継いだ
+2026-11-29 08:13:35 持ち主を失った llama-server を引き継いだ
+2026-11-29 08:13:35 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4485 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4485,"
+2026-11-29 11:03:14 持ち主を失った llama-server を引き継いだ
+2026-11-29 11:04:24 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-29 11:14:11 llama-server を起動（PID 8652、この処理が持ち主）
+2026-11-29 11:14:56 持ち主を失った llama-server を引き継いだ
+2026-11-29 11:14:57 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4350 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4350,"
+2026-11-29 12:01:34 持ち主を失った llama-server を引き継いだ
+2026-11-29 12:03:04 [granite] llama-server で失敗 → Ollamaに戻して続ける: ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8082): Read timed out. (read timeout=90)
+2026-11-29 12:05:11 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-29 12:15:51 持ち主を失った llama-server を引き継いだ
+2026-11-29 12:21:52 llama-server を起動（PID 11312、この処理が持ち主）
+2026-11-29 12:38:02 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-29 12:38:02 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-29 14:13:52 llama-server を起動（PID 15256、この処理が持ち主）
+2026-11-29 14:15:10 llama-server を起動（PID 1864、この処理が持ち主）
+2026-11-29 14:15:10 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4295 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4295,"
+2026-11-29 17:12:51 持ち主を失った llama-server を引き継いだ
+2026-11-29 17:13:48 持ち主を失った llama-server を引き継いだ
+2026-11-29 17:13:48 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4472 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4472,"
+2026-11-29 18:01:38 持ち主を失った llama-server を引き継いだ
+2026-11-29 18:03:43 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-29 20:12:55 持ち主を失った llama-server を引き継いだ
+2026-11-29 20:14:21 llama-server を起動（PID 7620、この処理が持ち主）
+2026-11-29 20:14:21 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4160 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4160,"
+2026-11-29 21:01:02 持ち主を失った llama-server を引き継いだ
+2026-11-29 21:01:53 持ち主を失った llama-server を引き継いだ
+2026-11-29 21:01:54 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4238 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4238,"
+2026-11-29 21:09:39 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-29 21:09:40 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-29 21:15:47 llama-server を起動（PID 8508、この処理が持ち主）
+2026-11-29 21:20:16 llama-server を起動（PID 1292、この処理が持ち主）
+2026-11-29 21:20:16 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4454 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4454,"
+2026-11-29 21:29:48 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-29 21:29:48 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-29 23:13:48 llama-server を起動（PID 8340、この処理が持ち主）
+2026-11-29 23:15:15 llama-server を起動（PID 6836、この処理が持ち主）
+2026-11-29 23:15:16 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4501 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4501,"
+2026-11-30 02:13:19 持ち主を失った llama-server を引き継いだ
+2026-11-30 02:14:50 持ち主を失った llama-server を引き継いだ
+2026-11-30 02:14:50 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (7752 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":7752,"
+2026-11-30 05:13:20 持ち主を失った llama-server を引き継いだ
+2026-11-30 05:14:26 持ち主を失った llama-server を引き継いだ
+2026-11-30 05:14:26 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (6184 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":6184,"
+2026-11-30 08:13:17 持ち主を失った llama-server を引き継いだ
+2026-11-30 08:13:53 持ち主を失った llama-server を引き継いだ
+2026-11-30 08:13:53 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4503 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4503,"
+2026-11-30 11:03:33 持ち主を失った llama-server を引き継いだ
+2026-11-30 11:04:40 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-11-30 11:14:41 llama-server を起動（PID 16152、この処理が持ち主）
+2026-11-30 11:15:27 持ち主を失った llama-server を引き継いだ
+2026-11-30 11:15:28 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (4552 tokens) exceeds the available context size (4096 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":4552,"
+2026-11-30 12:01:49 持ち主を失った llama-server を引き継いだ
+2026-11-30 12:04:49 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-11-30 12:15:05 持ち主を失った llama-server を引き継いだ
+2026-11-30 12:20:25 llama-server を起動（PID 15956、この処理が持ち主）
+2026-11-30 12:38:37 llama-server を起動（PID 1976、手で起動）

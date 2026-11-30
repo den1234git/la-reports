@@ -1,0 +1,71 @@
+{
+  "models": {
+    "swallow": "hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest",
+    "router": "qwen2.5:3b",
+    "qwen2_5": "qwen2.5:3b",
+    "llama3_2": "llama3.2:3b",
+    "gemma3": "llamacpp:c30276f7dffec93a536d283e15088990454b8d21cf180a3d6eea4959e4147291",
+    "granite": "granite-code:8b",
+    "lfm_jp": "qwen2.5-coder:3b",
+    "lfm_8b": "hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M",
+    "llama3_1": "llama3.1:8b",
+    "qwen3": "qwen3:14b",
+    "qwen_coder_14b": "qwen2.5-coder:14b",
+    "sougoshitsumon": "sougoshitsumon:latest",
+    "qwen_coder_7b": "qwen2.5-coder:7b",
+    "lfm_1b": "hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0",
+    "deepseek": "deepseek-r1:32b"
+  },
+  "default_model": "swallow",
+  "keep_alive": "10m",
+  "backends": {
+    "lfm_1b": {
+      "enabled": true,
+      "type": "llama_server",
+      "label": "銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る",
+      "match_model": "hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0",
+      "ollama_model": "hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0",
+      "url": "http://127.0.0.1:8081",
+      "exe": "F:\\llama_cpp\\llama-server.exe",
+      "model_path": "F:\\vl_models\\LFM2.5-VL-3B\\LFM2.5-VL-3B-Q8_0.gguf",
+      "mmproj_path": "F:\\vl_models\\LFM2.5-VL-3B\\mmproj-LFM2.5-VL-3B-Q8_0.gguf",
+      "args": [
+        "-c",
+        "8192",
+        "-np",
+        "1",
+        "--jinja",
+        "-ngl",
+        "99"
+      ],
+      "start_timeout_sec": 180,
+      "fallback_to_ollama": true
+    },
+    "granite": {
+      "enabled": true,
+      "type": "llama_server",
+      "label": "巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る",
+      "match_model": "granite-code:8b",
+      "ollama_model": "granite-code:8b",
+      "url": "http://127.0.0.1:8082",
+      "exe": "F:\\sensenova\\bin\\llama-server.exe",
+      "model_path": "C:\\ai_agent\\sensenova\\models\\SenseNova-Loop-9B-Q4_K_M.gguf",
+      "args": [
+        "-c",
+        "8192",
+        "-np",
+        "1",
+        "--jinja",
+        "-ngl",
+        "99"
+      ],
+      "system_prompt": "【最重要の決まり】回答は日本語だけで書くこと。英語・中国語など、他の言語の単語や文字を1つも混ぜないこと。漢字は日本で使われる漢字だけを使うこと（簡体字は使わない）。言いたい言葉が日本語で浮かばない時は、他の言語で書かず、日本語で言い換えること。書き終える前に、他の言語の文字が混ざっていないか見直すこと。（例：们・这・吧・没有・不是・了 のような中国語の言い回しも使わない。考えるときも日本語で考える。）",
+      "pid_file": "sensenova_server.pid",
+      "owner_file": "sensenova_server.owner",
+      "server_log": "sensenova_server.log",
+      "start_timeout_sec": 240,
+      "fallback_to_ollama": true,
+      "think_tokens": 500
+    }
+  }
+}
