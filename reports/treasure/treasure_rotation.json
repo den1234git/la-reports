@@ -131,6 +131,26 @@
    ],
    "memo_written": true,
    "signed_by_model": false
+  },
+  {
+   "at": "2026-12-02T21:45:10",
+   "game": "t-20261201-220720-r6",
+   "by": "llama3_1",
+   "first_try": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "reasked": [],
+   "filled": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "complete": false,
+   "why": "「まだ」と答えた"
   }
  ]
 }
