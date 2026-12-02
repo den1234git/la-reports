@@ -15950,3 +15950,5 @@ The user wants a response as "否問…
   jst = datetime.datetime.utcnow() + datetime.timedelta(hours=9)
 
 2026-12-02 12:10:19 QUEUE meeting002（先に 1 本あり）
+2026-12-02 14:02:03 IDLE kansou_new → 成功
+2026-12-02 14:02:03 START meeting_002.py
