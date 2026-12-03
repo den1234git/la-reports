@@ -16449,3 +16449,5 @@ The user says: "You are the AI n…
   jst = datetime.datetime.utcnow() + datetime.timedelta(hours=9)
 
 2026-12-03 12:10:16 QUEUE meeting002（先に 1 本あり）
+2026-12-03 12:36:52 IDLE kansou_new → 成功
+2026-12-03 12:36:52 START meeting_002.py
