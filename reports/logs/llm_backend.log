@@ -332,3 +332,13 @@
 2026-12-04 05:14:52 llama-server を起動（PID 12392、この処理が持ち主）
 2026-12-04 06:45:17 持ち主を失った llama-server を引き継いだ
 2026-12-04 06:49:47 持ち主を失った llama-server を引き継いだ
+2026-12-04 07:04:49 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-12-04 07:04:49 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-12-04 08:13:45 llama-server を起動（PID 17484、この処理が持ち主）
+2026-12-04 08:15:07 llama-server を起動（PID 14672、この処理が持ち主）
+2026-12-04 11:13:17 持ち主を失った llama-server を引き継いだ
+2026-12-04 11:14:52 持ち主を失った llama-server を引き継いだ
+2026-12-04 11:14:53 [granite] llama-server で失敗 → Ollamaに戻して続ける: RuntimeError: llama-server 400: {"error":{"code":400,"message":"request (8797 tokens) exceeds the available context size (8192 tokens), try increasing it","type":"exceed_context_size_error","n_prompt_tokens":8797,"
+2026-12-04 12:02:11 持ち主を失った llama-server を引き継いだ
+2026-12-04 12:03:41 [granite] llama-server で失敗 → Ollamaに戻して続ける: ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8082): Read timed out. (read timeout=90)
+2026-12-04 12:05:25 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
