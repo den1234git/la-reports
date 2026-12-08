@@ -82,14 +82,31 @@
    "note": null
   },
   "文爺": {
-   "sec": 2811,
-   "ok": 8,
+   "sec": 4130,
+   "ok": 12,
    "error": 0,
-   "note": "1人あたり45分を超えた"
+   "note": null
   }
  },
  "skipped": null,
  "elapsed_sec": 4813,
  "end": "2026-12-03 00:20:17",
- "finished_all": false
+ "finished_all": false,
+ "bunji": {
+  "runs": 1,
+  "budget_min": 90,
+  "done": 12,
+  "total": 12,
+  "used_sec": 4130,
+  "finished": true,
+  "stopped": false,
+  "chunks": [
+   {
+    "at": "2026-12-05 09:57:32",
+    "sec": 1319,
+    "ok": 4,
+    "error": 0
+   }
+  ]
+ }
 }
