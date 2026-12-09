@@ -2108,5 +2108,15 @@
     "thread": "ありがとうございます！新しい一日への感謝の言葉を shared_workplace_relative",
     "body": "「新しい一日」の具体的な形は何ですか？自分が何を手伝おうとしているのか、明確な目標はありますか？",
     "at": "2026-12-04T20:12:36.189200"
+  },
+  "1a2588a64a00d9ec": {
+    "kote": "[村]神楽 ◆HEALING3ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "D",
+    "score": 0.75,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2026-12-09T11:12:30.171953",
+    "notified": true
   }
 }
