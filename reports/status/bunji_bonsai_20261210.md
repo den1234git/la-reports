@@ -61,7 +61,7 @@
 
 ## 戻し方
 
-- `models.json` の `backends.deepseek.enabled` を false にすると Ollama の deepseek-r1:32b に向く。**ただし 32B は削除済みなので、完全に戻すには `ollama pull deepseek-r1:32b`（約20GB）の再取得が要る。** 文姫の席も同じファイルを使っていたので、今は空（本人了承済み）。
+- `models.json` の `backends.deepseek.enabled` を false にすると Ollama の deepseek-r1:32b に向く。**ただし 32B は削除済みなので、完全に戻すには `ollama pull deepseek-r1:32b`（約20GB）の再取得が要る。** （訂正：「文姫の席も空になる」と書いていたが、文姫は名簿にもコードにも存在しない。deepseek-r1:32b を使っていたのは文爺だけ。）
 - 直す前の控え：`*.bak_20261210_bonsai`（models.json、app.py、keiba_guild.py、kagura_nightly.py）。LA本体のコード変更はコミット `1e15696`。
 
 ## 12/9 の「文爺の時間扱い」の緩和について（実測からの整理・まだ戻していない）
