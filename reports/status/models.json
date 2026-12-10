@@ -101,7 +101,7 @@
       "owner_file": "bonsai_server.owner",
       "server_log": "bonsai_server.log",
       "start_timeout_sec": 300,
-      "fallback_to_ollama": true,
+      "fallback_to_ollama": false,
       "think_tokens": 2048
     }
   }
