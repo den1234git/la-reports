@@ -2158,5 +2158,15 @@
     "thread": "ありがとうございます！新しい一日への感謝の言葉を shared_workplace_relative",
     "body": "「新しい一日への感謝の言葉」ってどうして「感謝の言葉」になってるの？あなたの「新しい一日」って何か特別な事例あるの？",
     "at": "2026-12-09T20:12:31.579196"
+  },
+  "1a25db0f35706a48": {
+    "kote": "[村]銀風 ◆HEALING4ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "D",
+    "score": 0.75,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2026-12-10T11:12:31.275925",
+    "notified": true
   }
 }

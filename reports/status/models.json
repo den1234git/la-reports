@@ -66,6 +66,43 @@
       "start_timeout_sec": 240,
       "fallback_to_ollama": true,
       "think_tokens": 500
+    },
+    "deepseek": {
+      "enabled": true,
+      "type": "llama_server",
+      "label": "文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）",
+      "match_model": "deepseek-r1:32b",
+      "ollama_model": "deepseek-r1:32b",
+      "url": "http://127.0.0.1:8083",
+      "exe": "F:\\bonsai\\bin\\llama-server.exe",
+      "model_path": "F:\\bonsai\\models\\Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+      "args": [
+        "-c",
+        "8192",
+        "-np",
+        "1",
+        "--jinja",
+        "-ngl",
+        "99",
+        "-fa",
+        "on",
+        "--reasoning-effort",
+        "medium",
+        "--reasoning-budget",
+        "2048"
+      ],
+      "sampling": {
+        "top_k": 20,
+        "min_p": 0.0,
+        "presence_penalty": 1.5
+      },
+      "system_prompt": "回答は日本語だけで書くこと。英語・中国語など、他の言語の単語や文字を混ぜないこと。漢字は日本で使われる漢字だけを使うこと（簡体字は使わない）。",
+      "pid_file": "bonsai_server.pid",
+      "owner_file": "bonsai_server.owner",
+      "server_log": "bonsai_server.log",
+      "start_timeout_sec": 300,
+      "fallback_to_ollama": true,
+      "think_tokens": 2048
     }
   }
 }
