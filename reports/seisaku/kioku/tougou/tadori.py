@@ -28,9 +28,9 @@ def norm(s):
 
 
 def pick_number(ans, top=3):
-    """返事の中の数が1つだけで、1〜top のときだけ番号として読む（「答えは2」→2、「70823」→読まない）。"""
-    nums = re.findall(r"\d+", norm(ans))
-    return nums[0] if len(nums) == 1 and 1 <= int(nums[0]) <= top else ""
+    """返事の中で最後に出てきた数が 1〜top なら番号として読む（「1. 1」→1、「答えは 1. ○○」→1、「70823」→読まない）。"""
+    nums = re.findall(r"\d+", str(ans or "").translate(str.maketrans("０１２３４５６７８９", "0123456789")))
+    return nums[-1] if nums and 1 <= int(nums[-1]) <= top else ""
 
 
 def choice_question(title, correct, others):
@@ -49,9 +49,15 @@ def main(argv):
     print("3つ書いてもらいます。あとで、さっき書いたものを思い出してもらいます。")
 
     # ① 記録を残す（何を書くかは名指しで決める）
-    word = input("1. 好きな言葉を1つ書いてください: ").strip()
-    num = input("2. 1から99までの数を1つ書いてください: ").strip()
-    line = input("3. 短い一文を書いてください（何でもいいです）: ").strip()
+    word = input("好きな言葉を1つ書いてください: ").strip()
+    num = input("次に、1から99までの数を1つ書いてください: ").strip()
+    line = input("最後に、短い一文を書いてください（何でもいいです）: ").strip()
+
+    # 同じものを書いたら、1回だけ別のものを促す（入力は合わせて10回以内）
+    if norm(num) == norm(word):
+        num = input("さっきの言葉と同じでした。別のもので、1から99までの数を1つ書いてください: ").strip()
+    elif norm(line) in (norm(word), norm(num)):
+        line = input("さっき書いたものと同じでした。別のもので、短い一文を書いてください: ").strip()
 
     # ② 寄り道（採点しない）
     input("ちょっと寄り道：好きな食べ物を1つと、その理由を一言で（点数には入りません）: ")
