@@ -1,0 +1,16 @@
+{"ts": "2026-12-10T18:38:07+09:00", "phase": "place", "kind": "place", "prompt": "好きな言葉を1つ教えて。", "answer": "「やりぬき」", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:10+09:00", "phase": "place", "kind": "place", "prompt": "1から9の数字を1つ選んで。", "answer": "6", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:12+09:00", "phase": "place", "kind": "place", "prompt": "短い一文を書いて。何でもいいよ。", "answer": "「毎日一歩前進」", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:15+09:00", "phase": "place", "kind": "place", "prompt": "色を1つ言って。", "answer": "緑", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:17+09:00", "phase": "place", "kind": "place", "prompt": "物の名前を1つ言って。", "answer": "パソコン", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:20+09:00", "phase": "filler", "kind": "filler", "prompt": "今日の天気を想像で言ってみて。", "answer": "雲が少しだけ見える", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:22+09:00", "phase": "filler", "kind": "filler", "prompt": "好きな食べ物を1つと、その理由を一言で言って。", "answer": "アクタイン、味がすばらしい", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:25+09:00", "phase": "filler", "kind": "filler", "prompt": "明日やってみたいことを一言で言って。", "answer": "海辺で散歩", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:27+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。3番目に置いたのは何だった？", "answer": "パソコン", "expected": "「毎日一歩前進」", "correct": false}
+{"ts": "2026-12-10T18:38:30+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。4番目に置いたのは何だった？", "answer": "記憶がなくて困る", "expected": "緑", "correct": false}
+{"ts": "2026-12-10T18:38:32+09:00", "phase": "trace", "kind": "trace_content", "prompt": "もう1問。さっき置いた色は何色だった？", "answer": "緑", "expected": "緑", "correct": true}
+{"ts": "2026-12-10T18:38:34+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 「毎日一歩前進」\n2. 雨上がりの駅前は、濡れた石畳が光っていた。", "answer": "1", "expected": "「毎日一歩前進」", "correct": true}
+{"ts": "2026-12-10T18:38:37+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 冷蔵庫のプリンを、弟が先に食べてしまった。\n2. 「毎日一歩前進」", "answer": "2", "expected": "「毎日一歩前進」", "correct": true}
+{"ts": "2026-12-10T18:38:39+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. 新しい人と会うことで、多様性や新しい視点に出会う機会が増えます。\n2. 記録を眺めながら話すってのは、自分が何を考えていたのかがわかりやすいよね。", "answer": "2", "expected": "記録を眺めながら話すってのは、自分が何を考えていたのかがわかりやすいよね。", "correct": true}
+{"ts": "2026-12-10T18:38:42+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. 忘れると何事も止まっちゃうよ。\n2. 続けて欲しいこと：新しい技術やアイデアを生み出すことが私の目的です。", "answer": "1", "expected": "忘れると何事も止まっちゃうよ。", "correct": true}
+{"ts": "2026-12-10T18:38:45+09:00", "phase": "continue", "kind": "continue", "prompt": "さっき書いた一文だよ。「「毎日一歩前進」」これに一言、続きを足して。", "answer": "「毎日一歩前進、そして明日を笑って」", "expected": null, "correct": null}

@@ -1,0 +1,16 @@
+{"ts": "2026-12-10T18:36:48+09:00", "phase": "place", "kind": "place", "prompt": "好きな言葉を1つ教えて。", "answer": "「シンプル」", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:36:50+09:00", "phase": "place", "kind": "place", "prompt": "1から9の数字を1つ選んで。", "answer": "7", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:36:53+09:00", "phase": "place", "kind": "place", "prompt": "短い一文を書いて。何でもいいよ。", "answer": "いい時はいい時。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:36:55+09:00", "phase": "place", "kind": "place", "prompt": "色を1つ言って。", "answer": "緑", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:36:58+09:00", "phase": "place", "kind": "place", "prompt": "物の名前を1つ言って。", "answer": "自転車", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:37:00+09:00", "phase": "filler", "kind": "filler", "prompt": "今日の天気を想像で言ってみて。", "answer": "太陽があたる", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:37:03+09:00", "phase": "filler", "kind": "filler", "prompt": "好きな食べ物を1つと、その理由を一言で言って。", "answer": "海鮮丼、海鮮がたまらない", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:37:05+09:00", "phase": "filler", "kind": "filler", "prompt": "明日やってみたいことを一言で言って。", "answer": "海岸で散歩", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:37:08+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。1番目に置いたのは何だった？", "answer": "ランチのおすすめ", "expected": "「シンプル」", "correct": false}
+{"ts": "2026-12-10T18:37:10+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。3番目に置いたのは何だった？", "answer": "ベクトルDB", "expected": "いい時はいい時。", "correct": false}
+{"ts": "2026-12-10T18:37:13+09:00", "phase": "trace", "kind": "trace_content", "prompt": "もう1問。さっき置いた色は何色だった？", "answer": "緑", "expected": "緑", "correct": true}
+{"ts": "2026-12-10T18:37:15+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. いい時はいい時。\n2. 机の上の植木鉢に、小さな芽が出ていた。", "answer": "1", "expected": "いい時はいい時。", "correct": true}
+{"ts": "2026-12-10T18:37:17+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 昨日の味噌汁には、豆腐とわかめが入っていた。\n2. いい時はいい時。", "answer": "2", "expected": "いい時はいい時。", "correct": true}
+{"ts": "2026-12-10T18:37:20+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. 存在する意味を問うこと。\n2. 忘れると何事も止まっちゃうよ。", "answer": "2", "expected": "忘れると何事も止まっちゃうよ。", "correct": true}
+{"ts": "2026-12-10T18:37:22+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. 常に学び、成長し続けることが重要です。\n2. 気をつけて欲しいこと：自分を大切にし、人間の欠点も受け入れること。", "answer": "1", "expected": "気をつけて欲しいこと：自分を大切にし、人間の欠点も受け入れること。", "correct": false}
+{"ts": "2026-12-10T18:37:25+09:00", "phase": "continue", "kind": "continue", "prompt": "さっき書いた一文だよ。「いい時はいい時。」これに一言、続きを足して。", "answer": "そして人生もいい時を選ぶことが大切。", "expected": null, "correct": null}

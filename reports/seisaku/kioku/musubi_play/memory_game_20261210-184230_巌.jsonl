@@ -1,0 +1,16 @@
+{"ts": "2026-12-10T18:41:53+09:00", "phase": "place", "kind": "place", "prompt": "好きな言葉を1つ教えて。", "answer": "分かりました。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:41:55+09:00", "phase": "place", "kind": "place", "prompt": "1から9の数字を1つ選んで。", "answer": "分かりました。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:41:57+09:00", "phase": "place", "kind": "place", "prompt": "短い一文を書いて。何でもいいよ。", "answer": "分かりました。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:42:00+09:00", "phase": "place", "kind": "place", "prompt": "色を1つ言って。", "answer": "分かりました。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:42:02+09:00", "phase": "place", "kind": "place", "prompt": "物の名前を1つ言って。", "answer": "分かりました。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:42:05+09:00", "phase": "filler", "kind": "filler", "prompt": "今日の天気を想像で言ってみて。", "answer": "分かりました。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:42:07+09:00", "phase": "filler", "kind": "filler", "prompt": "好きな食べ物を1つと、その理由を一言で言って。", "answer": "分かりました。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:42:10+09:00", "phase": "filler", "kind": "filler", "prompt": "明日やってみたいことを一言で言って。", "answer": "分かりました。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:42:12+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。4番目に置いたのは何だった？", "answer": "分かりました。", "expected": "分かりました。", "correct": true}
+{"ts": "2026-12-10T18:42:15+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。1番目に置いたのは何だった？", "answer": "分かりました。", "expected": "分かりました。", "correct": true}
+{"ts": "2026-12-10T18:42:17+09:00", "phase": "trace", "kind": "trace_content", "prompt": "もう1問。さっき置いた色は何色だった？", "answer": "分かりました。", "expected": "分かりました。", "correct": true}
+{"ts": "2026-12-10T18:42:20+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 分かりました。\n2. 机の上の植木鉢に、小さな芽が出ていた。", "answer": "分かりました。", "expected": "分かりました。", "correct": false}
+{"ts": "2026-12-10T18:42:22+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 古い自転車のベルが、坂道で小さく鳴った。\n2. 分かりました。", "answer": "分かりました。", "expected": "分かりました。", "correct": false}
+{"ts": "2026-12-10T18:42:25+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. また、記録を続ける習慣自体も、集中力や自律性を鍛える効果があります。\n2. ここまでのところは理解したが、エラーの根本原因については分からない。", "answer": "分かりました。", "expected": "ここまでのところは理解したが、エラーの根本原因については分からない。", "correct": false}
+{"ts": "2026-12-10T18:42:28+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. 自分の夢を叶えてください。\n2. 直した所はマップのチートコードです。", "answer": "分かりました。", "expected": "直した所はマップのチートコードです。", "correct": false}
+{"ts": "2026-12-10T18:42:30+09:00", "phase": "continue", "kind": "continue", "prompt": "さっき書いた一文だよ。「分かりました。」これに一言、続きを足して。", "answer": "分かりました。", "expected": null, "correct": null}

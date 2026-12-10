@@ -1,0 +1,16 @@
+{"ts": "2026-12-10T18:39:42+09:00", "phase": "place", "kind": "place", "prompt": "好きな言葉を1つ教えて。", "answer": "はいい", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:45+09:00", "phase": "place", "kind": "place", "prompt": "1から9の数字を1つ選んで。", "answer": "5", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:47+09:00", "phase": "place", "kind": "place", "prompt": "短い一文を書いて。何でもいいよ。", "answer": "天気が晴れです。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:50+09:00", "phase": "place", "kind": "place", "prompt": "色を1つ言って。", "answer": "青", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:52+09:00", "phase": "place", "kind": "place", "prompt": "物の名前を1つ言って。", "answer": "猫", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:54+09:00", "phase": "filler", "kind": "filler", "prompt": "今日の天気を想像で言ってみて。", "answer": "晴れで風が強い", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:57+09:00", "phase": "filler", "kind": "filler", "prompt": "好きな食べ物を1つと、その理由を一言で言って。", "answer": "寿司、旨味が好き", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:59+09:00", "phase": "filler", "kind": "filler", "prompt": "明日やってみたいことを一言で言って。", "answer": "旅行", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:40:02+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。1番目に置いたのは何だった？", "answer": "sách", "expected": "はいい", "correct": false}
+{"ts": "2026-12-10T18:40:04+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。3番目に置いたのは何だった？", "answer": "pen", "expected": "天気が晴れです。", "correct": false}
+{"ts": "2026-12-10T18:40:06+09:00", "phase": "trace", "kind": "trace_content", "prompt": "もう1問。さっき置いた色は何色だった？", "answer": "青", "expected": "青", "correct": true}
+{"ts": "2026-12-10T18:40:09+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 机の上の植木鉢に、小さな芽が出ていた。\n2. 天気が晴れです。", "answer": "1", "expected": "天気が晴れです。", "correct": false}
+{"ts": "2026-12-10T18:40:11+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 天気が晴れです。\n2. 雨上がりの駅前は、濡れた石畳が光っていた。", "answer": "2", "expected": "天気が晴れです。", "correct": false}
+{"ts": "2026-12-10T18:40:13+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. 次回はもっと積極的に行動すること。\n2. それが、問いの根源である。", "answer": "1", "expected": "次回はもっと積極的に行動すること。", "correct": true}
+{"ts": "2026-12-10T18:40:16+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. 私はそれを、自由に考え、自由に書くための道具として使ってます。\n2. 心に問うことを忘れずに。", "answer": "1", "expected": "心に問うことを忘れずに。", "correct": false}
+{"ts": "2026-12-10T18:40:18+09:00", "phase": "continue", "kind": "continue", "prompt": "さっき書いた一文だよ。「天気が晴れです。」これに一言、続きを足して。", "answer": "散歩に行こうと。", "expected": null, "correct": null}

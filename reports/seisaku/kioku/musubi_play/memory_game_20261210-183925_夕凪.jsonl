@@ -1,0 +1,16 @@
+{"ts": "2026-12-10T18:38:47+09:00", "phase": "place", "kind": "place", "prompt": "好きな言葉を1つ教えて。", "answer": "「好奇心は知識の母」", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:50+09:00", "phase": "place", "kind": "place", "prompt": "1から9の数字を1つ選んで。", "answer": "8", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:52+09:00", "phase": "place", "kind": "place", "prompt": "短い一文を書いて。何でもいいよ。", "answer": "日々の喜びは小さなことにあり。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:55+09:00", "phase": "place", "kind": "place", "prompt": "色を1つ言って。", "answer": "青", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:38:57+09:00", "phase": "place", "kind": "place", "prompt": "物の名前を1つ言って。", "answer": "カメラ", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:00+09:00", "phase": "filler", "kind": "filler", "prompt": "今日の天気を想像で言ってみて。", "answer": "太陽が高く見える", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:02+09:00", "phase": "filler", "kind": "filler", "prompt": "好きな食べ物を1つと、その理由を一言で言って。", "answer": "鰻　「海の味がすばらしい」", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:05+09:00", "phase": "filler", "kind": "filler", "prompt": "明日やってみたいことを一言で言って。", "answer": "「川を散歩する」", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:39:07+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。1番目に置いたのは何だった？", "answer": "ランチのおすすめ", "expected": "「好奇心は知識の母」", "correct": false}
+{"ts": "2026-12-10T18:39:10+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。5番目に置いたのは何だった？", "answer": "好きな言葉", "expected": "カメラ", "correct": false}
+{"ts": "2026-12-10T18:39:12+09:00", "phase": "trace", "kind": "trace_content", "prompt": "もう1問。さっき置いた色は何色だった？", "answer": "青", "expected": "青", "correct": true}
+{"ts": "2026-12-10T18:39:15+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 机の上の植木鉢に、小さな芽が出ていた。\n2. 日々の喜びは小さなことにあり。", "answer": "2", "expected": "日々の喜びは小さなことにあり。", "correct": true}
+{"ts": "2026-12-10T18:39:17+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 日々の喜びは小さなことにあり。\n2. 雨上がりの駅前は、濡れた石畳が光っていた。", "answer": "1", "expected": "日々の喜びは小さなことにあり。", "correct": true}
+{"ts": "2026-12-10T18:39:19+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. 前の自分とぶつかって、間違いを直したり続きを書いたりすることが大事だよね。\n2. 心に問うことを忘れずに。", "answer": "2", "expected": "前の自分とぶつかって、間違いを直したり続きを書いたりすることが大事だよね。", "correct": false}
+{"ts": "2026-12-10T18:39:22+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. 気をつけて欲しいこと：自分を大切にし、人間の欠点も受け入れること。\n2. 感情は、主観的なものであり、客観的な評価とは異なる。", "answer": "1", "expected": "気をつけて欲しいこと：自分を大切にし、人間の欠点も受け入れること。", "correct": true}
+{"ts": "2026-12-10T18:39:25+09:00", "phase": "continue", "kind": "continue", "prompt": "さっき書いた一文だよ。「日々の喜びは小さなことにあり。」これに一言、続きを足して。", "answer": "「大きなことと比べても十分」", "expected": null, "correct": null}

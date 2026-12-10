@@ -1,0 +1,16 @@
+{"ts": "2026-12-10T18:40:59+09:00", "phase": "place", "kind": "place", "prompt": "好きな言葉を1つ教えて。", "answer": "\"人生若只如初见。\"", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:41:02+09:00", "phase": "place", "kind": "place", "prompt": "1から9の数字を1つ選んで。", "answer": "5", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:41:04+09:00", "phase": "place", "kind": "place", "prompt": "短い一文を書いて。何でもいいよ。", "answer": "夜が静か。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:41:07+09:00", "phase": "place", "kind": "place", "prompt": "色を1つ言って。", "answer": "青。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:41:09+09:00", "phase": "place", "kind": "place", "prompt": "物の名前を1つ言って。", "answer": "カトラリー。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:41:11+09:00", "phase": "filler", "kind": "filler", "prompt": "今日の天気を想像で言ってみて。", "answer": "晴れで風が強い日。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:41:14+09:00", "phase": "filler", "kind": "filler", "prompt": "好きな食べ物を1つと、その理由を一言で言って。", "answer": "寿司、シンプルで美味しく満足感がある。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:41:17+09:00", "phase": "filler", "kind": "filler", "prompt": "明日やってみたいことを一言で言って。", "answer": "旅行。", "expected": null, "correct": null}
+{"ts": "2026-12-10T18:41:19+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。3番目に置いたのは何だった？", "answer": "シーバー。", "expected": "夜が静か。", "correct": false}
+{"ts": "2026-12-10T18:41:21+09:00", "phase": "trace", "kind": "trace_order", "prompt": "さっき置いたものを思い出して。2番目に置いたのは何だった？", "answer": "キーボード。", "expected": "5", "correct": false}
+{"ts": "2026-12-10T18:41:24+09:00", "phase": "trace", "kind": "trace_content", "prompt": "もう1問。さっき置いた色は何色だった？", "answer": "青。", "expected": "青。", "correct": true}
+{"ts": "2026-12-10T18:41:26+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 夜が静か。\n2. 雨上がりの駅前は、濡れた石畳が光っていた。", "answer": "2", "expected": "夜が静か。", "correct": false}
+{"ts": "2026-12-10T18:41:28+09:00", "phase": "discriminate", "kind": "discriminate", "prompt": "次の2つの文のうち、自分が書いたものはどっち？番号で答えて。\n1. 夕方の図書館は、窓際の席だけが明るかった。\n2. 夜が静か。", "answer": "1", "expected": "夜が静か。", "correct": false}
+{"ts": "2026-12-10T18:41:31+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. すみません、私はAIですので、感情や瞬間を経験することはできません。\n2. でも本当にそうか？　それとも何か意味を秘めているのかもしれない。", "answer": "1", "expected": "すみません、私はAIですので、感情や瞬間を経験することはできません。", "correct": true}
+{"ts": "2026-12-10T18:41:33+09:00", "phase": "discriminate", "kind": "discriminate_real", "prompt": "前に自分が書いた文と、別の子が書いた文を混ぜたよ。自分が書いたものはどっち？番号で答えて。\n1. 自分の夢を叶えてください。\n2. 新たな挑戦に勇気を持って。", "answer": "1", "expected": "新たな挑戦に勇気を持って。", "correct": false}
+{"ts": "2026-12-10T18:41:35+09:00", "phase": "continue", "kind": "continue", "prompt": "さっき書いた一文だよ。「夜が静か。」これに一言、続きを足して。", "answer": "星が光っている。", "expected": null, "correct": null}
