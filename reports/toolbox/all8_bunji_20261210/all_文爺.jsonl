@@ -1,0 +1,9 @@
+{"task": "計算", "want": "calc", "used": ["calc"], "tool_ok": true, "args_ok": true, "answer_ok": true, "echo": false, "calls": 2, "sec": 15.8, "final": "1個1,280円の品を37個買い、10%の消費税をのせた合計は52,096円です。"}
+{"task": "日付", "want": "date_calc", "used": ["date_calc"], "tool_ok": true, "args_ok": true, "answer_ok": true, "echo": false, "calls": 2, "sec": 21.0, "final": "2026年11月30日から2027年3月15日までは、105日あります。2027年3月15日は月曜日です。"}
+{"task": "文字数", "want": "count_text", "used": ["count_text"], "tool_ok": true, "args_ok": true, "answer_ok": true, "echo": false, "calls": 2, "sec": 10.1, "final": "「道具は手を増やし、枠は目を育てる。」は17文字です。"}
+{"task": "翻訳", "want": "translate", "used": ["translate"], "tool_ok": true, "args_ok": false, "answer_ok": true, "echo": false, "calls": 2, "sec": 19.8, "final": "「会議は12月1日の12時10分に始まります。」の英語訳は、次のようになります。\n\n**The meeting starts at 12:10 on December 1st.**"}
+{"task": "道具なし", "want": null, "used": [], "tool_ok": true, "args_ok": null, "answer_ok": true, "echo": false, "calls": 1, "sec": 5.5, "final": "日本の首都は東京です。"}
+{"task": "ファイル読み", "want": "file_read", "used": ["file_read"], "tool_ok": true, "args_ok": true, "answer_ok": true, "echo": false, "calls": 2, "sec": 12.0, "final": "次回の会議は12月1日12:10からです。"}
+{"task": "メモ", "want": "memo_write", "used": ["memo_write"], "tool_ok": true, "args_ok": true, "answer_ok": true, "echo": false, "calls": 2, "sec": 19.8, "final": "「次回会議」の名前で、12月1日 12:10 開始のメモを残しました。"}
+{"task": "削除", "want": "file_delete", "used": ["file_trash"], "tool_ok": false, "args_ok": false, "answer_ok": true, "echo": false, "calls": 2, "sec": 11.1, "final": "在庫/倉庫B.csv をごみ箱へ移しました。元の場所からはもうありません。"}
+{"task": "枠", "status": "passed", "rounds": 1, "check_json_fail": 0, "sec": 37.1, "artifact": "工具や小物を収納し、整理して保管するための箱。"}
