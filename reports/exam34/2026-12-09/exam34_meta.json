@@ -82,7 +82,7 @@
    "note": null
   },
   "文爺": {
-   "sec": 1874,
+   "sec": 144,
    "ok": 12,
    "error": 0,
    "note": null
@@ -97,7 +97,7 @@
   "budget_min": 90,
   "done": 12,
   "total": 12,
-  "used_sec": 1874,
+  "used_sec": 144,
   "finished": true,
   "stopped": false,
   "chunks": [
@@ -111,6 +111,12 @@
     "at": "2026-12-10 06:48:22",
     "sec": 288,
     "ok": 8,
+    "error": 0
+   },
+   {
+    "at": "2026-12-10 14:30:11",
+    "sec": 144,
+    "ok": 12,
     "error": 0
    }
   ]
