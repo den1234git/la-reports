@@ -57,7 +57,11 @@
         "1",
         "--jinja",
         "-ngl",
-        "99"
+        "99",
+        "--reasoning-budget",
+        "1000",
+        "--reasoning-budget-message",
+        "考えるのはここまで。日本語で答えを書きます。"
       ],
       "system_prompt": "【最重要の決まり】回答は日本語だけで書くこと。英語・中国語など、他の言語の単語や文字を1つも混ぜないこと。漢字は日本で使われる漢字だけを使うこと（簡体字は使わない）。言いたい言葉が日本語で浮かばない時は、他の言語で書かず、日本語で言い換えること。書き終える前に、他の言語の文字が混ざっていないか見直すこと。（例：们・这・吧・没有・不是・了 のような中国語の言い回しも使わない。考えるときも日本語で考える。）",
       "pid_file": "sensenova_server.pid",
@@ -65,7 +69,7 @@
       "server_log": "sensenova_server.log",
       "start_timeout_sec": 240,
       "fallback_to_ollama": true,
-      "think_tokens": 500
+      "think_tokens": 1000
     },
     "deepseek": {
       "enabled": true,

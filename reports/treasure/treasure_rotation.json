@@ -283,6 +283,26 @@
    ],
    "memo_written": true,
    "signed_by_model": true
+  },
+  {
+   "at": "2026-12-10T22:07:46",
+   "game": "t-20261209-213301-r11",
+   "by": "router",
+   "first_try": [
+    "記録",
+    "メモ"
+   ],
+   "reasked": [
+    "終わった",
+    "次のゲーム"
+   ],
+   "filled": [
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "complete": false,
+   "why": "型紙の欄が揃わなかった（終わった）"
   }
  ]
 }
