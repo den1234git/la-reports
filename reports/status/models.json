@@ -3,7 +3,7 @@
     "swallow": "hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest",
     "router": "qwen2.5:3b",
     "qwen2_5": "qwen2.5:3b",
-    "llama3_2": "llama3.2:3b",
+    "llama3_2": "nanbeige/Nanbeige4.3-3B:q6_k",
     "gemma3": "llamacpp:c30276f7dffec93a536d283e15088990454b8d21cf180a3d6eea4959e4147291",
     "granite": "granite-code:8b",
     "lfm_jp": "qwen2.5-coder:3b",
@@ -108,5 +108,10 @@
       "fallback_to_ollama": false,
       "think_tokens": 2048
     }
-  }
+  },
+  "ollama_no_think": [
+    "nanbeige/Nanbeige4.3-3B:q6_k"
+  ],
+  "ollama_no_think_note": "考えを切る設定をモデルファイルで持てない頭。Ollama へ直通するとき llm_backend が think:false を付ける（蒼電の新しい頭 Nanbeige4.3-3B、2026-12-11）",
+  "souden_note": "蒼電（役 llama3_2）の頭を 2026-12-11 に Nanbeige4.3-3B（Q6_K、公式 nanbeige/ 名前空間）へ。旧頭 llama3.2:3b は消していない。戻すなら models.llama3_2 を llama3.2:3b に、app.py・exam34_weekly.py・free_memo.py・kansou_relay.py・kioku_daily.py の蒼電の行も戻す（各 .bak_20261211_nanbeige あり）"
 }
