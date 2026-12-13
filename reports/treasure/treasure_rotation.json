@@ -1,5 +1,5 @@
 {
- "handoffs": 10,
+ "handoffs": 11,
  "log": [],
  "closings": [
   {
@@ -303,6 +303,52 @@
    ],
    "complete": false,
    "why": "型紙の欄が揃わなかった（終わった）"
+  },
+  {
+   "at": "2026-12-13T21:16:07",
+   "game": "t-20261209-213301-r11",
+   "by": "router",
+   "first_try": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "reasked": [],
+   "filled": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "complete": true,
+   "to": "t-20261213-211607-r12",
+   "pair": [
+    "swallow",
+    "llama3_1"
+   ],
+   "memo_written": true,
+   "signed_by_model": true
+  },
+  {
+   "at": "2026-12-13T21:29:07",
+   "game": "t-20261213-211607-r12",
+   "by": "llama3_1",
+   "first_try": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "reasked": [],
+   "filled": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "complete": false,
+   "why": "「まだ」と答えた"
   }
  ]
 }
