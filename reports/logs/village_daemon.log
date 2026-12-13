@@ -19500,3 +19500,8 @@ The user asks: "You are the AI t…
 [kioku_daily 14:29:29] 週のまとめ: F:\ai_agent\server\kioku_daily\weekly\2026-12-13.md
 
 2026-12-13 15:00:28 QUEUE seisaku_auto（先に 1 本あり）
+2026-12-13 15:27:07 IDLE kansou_new → 成功
+2026-12-13 15:27:07 START seisaku_auto.py
+2026-12-13 15:27:08 END seisaku_auto.py (rc=0)
+2026-12-13 15:27:08 [auto] 候補のゲームは全部終わっている
+
