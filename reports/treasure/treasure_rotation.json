@@ -1,5 +1,5 @@
 {
- "handoffs": 12,
+ "handoffs": 14,
  "log": [],
  "closings": [
   {
@@ -395,6 +395,59 @@
    ],
    "complete": false,
    "why": "型紙の欄が揃わなかった（終わった）"
+  },
+  {
+   "at": "2026-12-15T21:20:08",
+   "game": "t-20261214-211652-r13",
+   "by": "router",
+   "first_try": [
+    "終わった",
+    "記録",
+    "次のゲーム"
+   ],
+   "reasked": [
+    "メモ"
+   ],
+   "filled": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "complete": true,
+   "to": "t-20261215-212008-r14",
+   "pair": [
+    "swallow",
+    "llama3_1"
+   ],
+   "memo_written": true,
+   "signed_by_model": true
+  },
+  {
+   "at": "2026-12-15T21:35:02",
+   "game": "t-20261215-212008-r14",
+   "by": "llama3_1",
+   "first_try": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "reasked": [],
+   "filled": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "complete": true,
+   "to": "t-20261215-213502-r15",
+   "pair": [
+    "qwen3",
+    "router"
+   ],
+   "memo_written": true,
+   "signed_by_model": true
   }
  ]
 }
