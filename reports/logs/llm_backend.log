@@ -8197,3 +8197,4 @@
 2026-12-16 23:38:30 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=117 finish=stop elapsed=1.6s
 2026-12-16 23:38:30 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
 2026-12-16 23:38:42 [REQ] model=lfm3:1.7b → ollama status=200 tokens=0 elapsed=22.4s
+2026-12-16 23:39:02 [REQ] model=lfm3:1.7b → ollama status=200 tokens=0 elapsed=14.6s
