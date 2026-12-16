@@ -21499,3 +21499,21 @@ The user is Japanese, wants the …
 2026-12-16 21:38:18 END plaza.py visit 愛慧 (rc=0)
 2026-12-16 21:38:18 [plaza] 愛慧: 未読12件 / 書いた=はい
 
+2026-12-16 22:00:34 START yosouya_jobs.py jishin_resolve
+2026-12-16 22:00:35 END yosouya_jobs.py jishin_resolve (rc=0)
+2026-12-16 22:00:35 [yosouya_jobs] 開始: jishin_resolve
+[jishin] resolve: j_20261216060206 M4.5 沖縄本島近海 (35h経過)
+[jishin]   → M3+:0 M4+:0 M5+:0 hit_m3=True
+[jishin] resolve_past 完了: 解決=1 スキップ=0
+[yosouya_jobs] 地震答え合わせ完了: 解決=1
+【余震予測の成績（採点済み95件）】 Brierの良い順（小さいほど良い）
+  [震]否問      Brier=0.1031 癖=-8.4pt n=144 重み=1.40
+  [式]大森      Brier=0.1403 癖=-11.5pt n=285 重み=1.09
+  [震]神楽      Brier=0.1499 癖=-14.5pt n=100 重み=1.03
+  [震]理明      Brier=0.1579 癖=-5.5pt n=240 重み=0.98
+  [震]銀風      Brier=0.1816 癖=+11.2pt n=28 重み=0.92
+  [震]夕凪      Brier=0.1882 癖=-19.5pt n=87 重み=0.86
+  [震]巌       Brier=0.2157 癖=-27.4pt n=48 重み=0.81
+
+2026-12-16 22:30:17 QUEUE la_deliver（先に 1 本あり）
+2026-12-16 22:30:19 START la_deliver.py
