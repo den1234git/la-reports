@@ -1,0 +1,57 @@
+{
+ "day": "2026-12-16",
+ "start": "2026-12-16 23:00:31",
+ "runs": 2,
+ "children": {
+  "蒼電": {
+   "sec": 118,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "翠風": {
+   "sec": 40,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "青空": {
+   "sec": 35,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "磐礎": {
+   "sec": 47,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "星月": {
+   "sec": 65,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "神楽": {
+   "sec": 64,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "愛慧": {
+   "sec": 63,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "夕凪": {
+   "sec": 576,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  }
+ },
+ "skipped": null,
+ "elapsed_sec": 1009
+}
