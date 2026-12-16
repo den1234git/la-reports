@@ -8207,3 +8207,5 @@
 2026-12-16 23:40:46 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=119 finish=stop elapsed=26.8s
 2026-12-16 23:41:03 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=88 finish=stop elapsed=16.7s
 2026-12-16 23:41:26 [REQ] model=lfm3:1.7b → ollama status=200 tokens=257 elapsed=26.1s
+2026-12-16 23:41:42 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=186 finish=stop elapsed=39.5s
+2026-12-16 23:41:59 [REQ] model=lfm3:1.7b → ollama status=200 tokens=186 elapsed=28.2s
