@@ -8198,3 +8198,5 @@
 2026-12-16 23:38:30 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
 2026-12-16 23:38:42 [REQ] model=lfm3:1.7b → ollama status=200 tokens=0 elapsed=22.4s
 2026-12-16 23:39:02 [REQ] model=lfm3:1.7b → ollama status=200 tokens=0 elapsed=14.6s
+2026-12-16 23:39:05 llama-server を起動（PID 12164、この処理が持ち主）
+2026-12-16 23:39:24 [REQ] model=lfm3:1.7b → ollama status=200 tokens=126 elapsed=17.5s
