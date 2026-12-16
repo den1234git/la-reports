@@ -12,3 +12,4 @@
 {"kind": "essay", "step": 8, "name": "夕凪", "model": "sougoshitsumon:latest", "start": "2026-12-16T23:15:58", "end": "2026-12-16T23:16:48", "seconds": 50.4, "chars": 407, "raw_chars": 407, "error": "", "note": "", "part": 1, "parts": 1}
 {"kind": "essay", "step": 9, "name": "星月", "model": "qwen2.5-coder:7b", "start": "2026-12-16T23:16:48", "end": "2026-12-16T23:17:59", "seconds": 70.9, "chars": 145, "raw_chars": 145, "error": "", "note": "", "part": 1, "parts": 1}
 {"kind": "essay", "step": 10, "name": "文爺", "model": "deepseek-r1:32b", "start": "2026-12-16T23:17:59", "end": "2026-12-16T23:20:00", "seconds": 120.8, "chars": 367, "raw_chars": 367, "error": "", "note": "", "part": 1, "parts": 1}
+{"kind": "essay", "step": 0, "name": "LFM3（お試し）", "model": "lfm3:1.7b", "start": "2026-12-16T23:39:30", "end": "2026-12-16T23:39:45", "seconds": 15.0, "chars": 146, "raw_chars": 146, "error": "", "note": "", "part": 1, "parts": 1}

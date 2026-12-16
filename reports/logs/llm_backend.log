@@ -8200,3 +8200,5 @@
 2026-12-16 23:39:02 [REQ] model=lfm3:1.7b → ollama status=200 tokens=0 elapsed=14.6s
 2026-12-16 23:39:05 llama-server を起動（PID 12164、この処理が持ち主）
 2026-12-16 23:39:24 [REQ] model=lfm3:1.7b → ollama status=200 tokens=126 elapsed=17.5s
+2026-12-16 23:39:27 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=90 finish=stop elapsed=21.8s
+2026-12-16 23:39:45 [REQ] model=lfm3:1.7b → ollama status=200 tokens=146 elapsed=15.0s
