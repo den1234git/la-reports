@@ -8242,3 +8242,9 @@
 2026-12-16 23:56:08 llama-server を起動（PID 4016、この処理が持ち主）
 2026-12-16 23:58:40 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=1654 finish=stop elapsed=152.8s
 2026-12-16 23:59:31 [REQ] model=lfm3:1.7b → ollama status=200 tokens=192 elapsed=50.3s
+2026-12-16 23:59:37 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=452 finish=stop elapsed=239.8s
+2026-12-16 23:59:38 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8083
+2026-12-17 00:00:14 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=279 finish=stop elapsed=36.0s
+2026-12-17 00:00:44 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=252 finish=stop elapsed=30.9s
+2026-12-17 00:00:45 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-12-17 00:11:58 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=199 elapsed=11.7s
