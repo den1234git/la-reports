@@ -21593,3 +21593,157 @@ kyozai_sync: \ufffd\\ufffd\ufffd\ufffd\ufffd\ufffd\u0202\ufffd\ufffdG\ufffd\ufff
 2026-12-17 03:20:31 END F:\kagura\kagura_nightly.py qwen25-coder-14b (rc=0)
 2026-12-17 03:20:31 \ufffd\u44a0\ufffd\ufffd\ufffd\ufffd\u01cbL: 0\ufffd\ufffd
 
+2026-12-17 03:40:33 START F:\kagura\kagura_nightly.py deepseek-r1-32b
+2026-12-17 03:40:33 END F:\kagura\kagura_nightly.py deepseek-r1-32b (rc=0)
+2026-12-17 03:40:33 \ufffd\u44a0\ufffd\ufffd\ufffd\ufffd\u01cbL: 0\ufffd\ufffd
+
+2026-12-17 03:50:09 QUEUE free_memo_iwao_base（先に 1 本あり）
+2026-12-17 03:50:09 START free_memo.py turn 星月
+2026-12-17 03:50:09 QUEUE free_memo_aozora（先に 2 本あり）
+2026-12-17 03:50:09 QUEUE free_memo_suifu（先に 3 本あり）
+2026-12-17 03:50:09 QUEUE free_memo_soden（先に 4 本あり）
+2026-12-17 03:50:09 QUEUE free_memo_ginpu（先に 5 本あり）
+2026-12-17 03:50:09 QUEUE free_memo_hitoi（先に 6 本あり）
+2026-12-17 03:50:09 QUEUE free_memo_yuunagi（先に 7 本あり）
+2026-12-17 03:50:09 QUEUE free_memo_iwao（先に 8 本あり）
+2026-12-17 03:50:09 QUEUE free_memo_bunji（先に 9 本あり）
+2026-12-17 03:50:31 END free_memo.py turn 星月 (rc=0)
+2026-12-17 03:50:31 [free_memo] 星月: 見せたメモ0件 / 書いた=いいえ / ピン0 しまう0
+
+2026-12-17 03:50:31 START free_memo.py turn 磐礎
+2026-12-17 03:50:50 END free_memo.py turn 磐礎 (rc=0)
+2026-12-17 03:50:50 [free_memo] 磐礎: 見せたメモ10件 / 書いた=はい / ピン0 しまう0
+
+2026-12-17 03:50:50 START free_memo.py turn 青空
+2026-12-17 03:51:03 END free_memo.py turn 青空 (rc=0)
+2026-12-17 03:51:03 [free_memo] 青空: 見せたメモ0件 / 書いた=いいえ / ピン0 しまう0
+
+2026-12-17 03:51:03 START free_memo.py turn 翠風
+2026-12-17 03:51:15 END free_memo.py turn 翠風 (rc=0)
+2026-12-17 03:51:15 [free_memo] 翠風: 見せたメモ6件 / 書いた=はい / ピン0 しまう1
+
+2026-12-17 03:51:15 START free_memo.py turn 蒼電
+2026-12-17 03:51:38 END free_memo.py turn 蒼電 (rc=0)
+2026-12-17 03:51:38 [free_memo] 蒼電: 見せたメモ3件 / 書いた=はい / ピン0 しまう0
+
+2026-12-17 03:51:38 START free_memo.py turn 銀風
+2026-12-17 03:52:33 END free_memo.py turn 銀風 (rc=0)
+2026-12-17 03:52:33 [free_memo] 銀風: 見せたメモ7件 / 書いた=はい / ピン1 しまう0
+
+2026-12-17 03:52:33 START free_memo.py turn 否問
+2026-12-17 03:52:56 END free_memo.py turn 否問 (rc=0)
+2026-12-17 03:52:56 [free_memo] 否問: 見せたメモ0件 / 書いた=いいえ / ピン0 しまう0
+
+2026-12-17 03:52:56 START free_memo.py turn 夕凪
+2026-12-17 03:53:19 END free_memo.py turn 夕凪 (rc=0)
+2026-12-17 03:53:19 [free_memo] 夕凪: 見せたメモ5件 / 書いた=いいえ / ピン0 しまう0
+
+2026-12-17 03:53:19 START free_memo.py turn 巌
+2026-12-17 03:56:41 END free_memo.py turn 巌 (rc=0)
+2026-12-17 03:56:41 [free_memo] 巌: 見せたメモ5件 / 書いた=はい / ピン0 しまう0
+
+2026-12-17 03:56:41 START free_memo.py turn 文爺
+2026-12-17 03:57:53 END free_memo.py turn 文爺 (rc=0)
+2026-12-17 03:57:53 [free_memo] 文爺: 見せたメモ6件 / 書いた=はい / ピン0 しまう1
+
+2026-12-17 04:00:05 START yosouya_jobs.py keiba_predict today
+2026-12-17 04:00:09 END yosouya_jobs.py keiba_predict today (rc=0)
+2026-12-17 04:00:09 [yosouya_jobs] 開始: keiba_predict
+[yosouya_jobs] 競馬予想 対象日=2026-12-17
+[keiba] 本日の開催: []
+[yosouya_jobs] 開催情報なし。終了
+
+2026-12-17 04:10:23 IDLE exam34_bunji → 成功
+2026-12-17 04:18:47 IDLE read_suihu → 成功
+2026-12-17 04:29:38 IDLE care_rimei → 成功
+2026-12-17 05:00:01 START yosouya_jobs.py precursor
+2026-12-17 05:01:53 END yosouya_jobs.py precursor (rc=0)
+2026-12-17 05:01:53 [yosouya_jobs] 開始: precursor
+[precursor] 気象庁APIから地震データ取得中...
+[precursor] 281件取得。活動集計中...
+[precursor] 電磁気・宇宙天気データ取得中...
+[precursor] 地磁気Kp: avg=1.51 max=2.0 [QUIET]
+[precursor] IMF Bz: avg=-1.79nT min=-5.56nT [ACTIVE]
+[precursor] X線フラックス: Bクラス [QUIET]
+[precursor] 電離層Rスケール: R=0 S=0 G=0 [QUIET]
+[precursor] 活動活発な地域: 関東, 東海, 沖縄
+[precursor] LA予測開始...
+[precursor] [震]巌 OK
+[precursor] [震]理明 OK
+[precursor] [震]否問 OK
+[precursor] [震]夕凪 OK
+[precursor] [震]神楽 NG 確率を読み取れなかった
+[precursor] [震]銀風 OK
+【前震モニタリングの成績（採点済み33日ぶん）】 Brierの良い順（小さいほど良い）
+  [震]神楽      Brier=0.0000 癖=+0.3pt n=9 重み=1.47
+  [震]銀風      Brier=0.0169 癖=+0.2pt n=189 重み=0.94
+  [式]基準率     Brier=0.0172 癖=+0.2pt n=297 重み=0.93
+  [震]巌       Brier=0.0190 癖=-1.4pt n=261 重み=0.88
+  [震]否問      Brier=0.0191 癖=+1.2pt n=261 重み=0.87
+  [式]活動比     Brier=0.0198 癖=+1.3pt n=297 重み=0.85
+  [震]夕凪      Brier=0.0237 癖=+1.6pt n=233 重み=0.77
+  [震]理明      Brier=0.0726 癖=+16.2pt n=297 重み=0.35
+[precursor] 台帳に記録: C:\Users\USER\workspace\yosouya\jishin_precursor_ledger.jsonl
+[yosouya_jobs] 前震モニタリング完了: 活発地域=['関東', '東海', '沖縄']
+
+2026-12-17 05:20:26 IDLE reread_suihu → 成功
+2026-12-17 06:00:07 START yosouya_jobs.py jishin
+2026-12-17 06:01:56 END yosouya_jobs.py jishin (rc=0)
+2026-12-17 06:01:56 [yosouya_jobs] 開始: jishin
+[yosouya_jobs] 直近24h M4以上 1件
+[yosouya_jobs] 予測実行: M6.0 小笠原諸島西方沖 eid=20261216100202
+[jishin] 余震シーケンス取得: eid=20261216100202
+[jishin] 本震: M6.0 小笠原諸島西方沖 2026-12-16T10:02
+[jishin] 余震数: 0回 (20.0h分)
+[jishin] 大森参考: 次24h期待0.0回 M3+:0.0% M4+:0.0%
+[jishin] 前兆データ取得中...
+[jishin] 前兆データ取得完了
+[jishin] [震]巌 raw(150)=M3以上: 0%
+[jishin] [震]巌 OK
+[jishin] [震]理明 raw(150)=M3以上: M3以上: 15% M4以上: 5% M5以上: 0% 最大震度予測: 震度0
+[jishin] [震]理明 OK
+[jishin] [震]否問 raw(150)=M3以上: M3以上: 0% M4以上: 0% M5以上: 0% 最大震度予測: 震度2 大森公式: 余震数は本震後の時間に対して減衰（p\u22481.1）。本震Mが大きいほど余震が多く長続きする。
+[jishin] [震]否問 OK
+[jishin] [震]夕凪 raw(150)=M3以上: M3以上: 0%
+[jishin] [震]夕凪 OK
+[jishin] [震]神楽 raw(150)=M3以上: M3以上: 0%
+[jishin] [震]神楽 OK
+[jishin] [震]銀風 raw(150)=M3以上: NN%
+[jishin] [震]銀風 NG 確率を読み取れなかった
+
+【村の予想】（補正前 → 補正後）
+  M3以上: 2.4% → 16.8%
+  M4以上: 1.4% → 20.0%
+  M5以上: 0.0% → 0.0%
+  最大震度予測: 震度0
+【余震予測の成績（採点済み95件）】 Brierの良い順（小さいほど良い）
+  [震]否問      Brier=0.1031 癖=-8.4pt n=144 重み=1.40
+  [式]大森      Brier=0.1403 癖=-11.5pt n=285 重み=1.09
+  [震]神楽      Brier=0.1499 癖=-14.5pt n=100 重み=1.03
+  [震]理明      Brier=0.1579 癖=-5.5pt n=240 重み=0.98
+  [震]銀風      Brier=0.1816 癖=+11.2pt n=28 重み=0.92
+  [震]夕凪      Brier=0.1882 癖=-19.5pt n=87 重み=0.86
+  [震]巌       Brier=0.2157 癖=-27.4pt n=48 重み=0.81
+[jishin] 台帳に記録: C:\Users\USER\workspace\yosouya\jishin_ledger.jsonl
+
+2026-12-17 06:30:09 START yosouya_jobs.py precursor_resolve
+2026-12-17 06:30:11 END yosouya_jobs.py precursor_resolve (rc=0)
+2026-12-17 06:30:11 [yosouya_jobs] 開始: precursor_resolve
+[precursor] resolved: p_20261215200033 ヒット地域=なし
+[precursor] resolve_past 完了: 解決=1 未確定=0
+[yosouya_jobs] 前震照合完了: 解決=1 未確定=0
+【前震モニタリングの成績（採点済み34日ぶん）】 Brierの良い順（小さいほど良い）
+  [震]神楽      Brier=0.0000 癖=+0.3pt n=9 重み=1.46
+  [震]銀風      Brier=0.0161 癖=+0.2pt n=198 重み=0.95
+  [式]基準率     Brier=0.0167 癖=+0.2pt n=306 重み=0.93
+  [震]巌       Brier=0.0184 癖=-1.4pt n=270 重み=0.88
+  [震]否問      Brier=0.0185 癖=+1.3pt n=270 重み=0.88
+  [式]活動比     Brier=0.0193 癖=+1.3pt n=306 重み=0.86
+  [震]夕凪      Brier=0.0229 癖=+1.7pt n=242 重み=0.77
+  [震]理明      Brier=0.0731 癖=+16.4pt n=306 重み=0.34
+
+2026-12-17 06:40:21 START jishin_alert.py
+2026-12-17 06:40:21 END jishin_alert.py (rc=0)
+2026-12-17 06:40:21 2026-12-17 06:40 通知なし（新しい予想 1 件、震度5以上は無し）
+
+2026-12-17 06:43:22 IDLE seisaku_extra → 成功
