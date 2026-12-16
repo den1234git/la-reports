@@ -21539,3 +21539,49 @@ The user is Japanese, wants the …
   巌 1334秒（成功24 エラー0）
 終わり：全体 60分、全員終えた
 
+2026-12-17 02:27:29 見回り: 持ち主のいない頭を止めた（granite）
+2026-12-17 02:30:23 START yosouya_jobs.py keiba_guild today
+2026-12-17 02:30:30 END yosouya_jobs.py keiba_guild today (rc=0)
+2026-12-17 02:30:30 [yosouya_jobs] 開始: keiba_guild
+[keiba] 本日の開催: []
+[keiba_guild] 2026-12-17 開催情報なし。終了
+[yosouya_jobs] 競馬ギルド完了: 合議予想=0 時間切れ=0 外部サイト=None
+
+2026-12-17 02:50:12 START kyozai_sync.py
+2026-12-17 02:50:14 END kyozai_sync.py (rc=0)
+2026-12-17 02:50:14 kyozai_sync \ufffdJ\ufffdn 2026-12-17 02:50:12
+kyozai_sync: \ufffd\\ufffd\ufffd\ufffd\ufffd\ufffd\u0202\ufffd\ufffdG\ufffd\ufffd\ufffd[: 'cp932' codec can't encode character '\u2014' in position 26: illegal multibyte sequence
+
+2026-12-17 02:55:00 START la_scripts_sync.py
+2026-12-17 02:55:01 END la_scripts_sync.py (rc=0)
+2026-12-17 02:55:01 la-scripts 同期: 新着なし／リストはクローンの manifest
+
+2026-12-17 03:00:24 QUEUE free_memo_kagura（先に 1 本あり）
+2026-12-17 03:00:24 START honeypot_sync.py
+2026-12-17 03:00:24 QUEUE kagura_nightly（先に 2 本あり）
+2026-12-17 03:00:26 END honeypot_sync.py (rc=0)
+2026-12-17 03:00:26 [HP_SYNC] 開始 2026-12-17 03:00
+[HP_SYNC] KV から 3 件取得
+[HP_SYNC] 新規 0 件を追記
+[HP_SYNC] 新規なし（スキップ）
+[HP_SYNC] 完了 2026-12-17 03:00
+
+2026-12-17 03:00:26 F:\ai_agent\server\honeypot_sync.py:66: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  ymd = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).strftime("%Y%m%d")
+
+2026-12-17 03:00:26 START free_memo.py turn 神楽
+2026-12-17 03:00:47 END free_memo.py turn 神楽 (rc=0)
+2026-12-17 03:00:47 [free_memo] 神楽: 見せたメモ13件 / 書いた=はい / ピン1 しまう0
+
+2026-12-17 03:00:47 START F:\kagura\kagura_nightly.py
+2026-12-17 03:00:47 END F:\kagura\kagura_nightly.py (rc=0)
+2026-12-17 03:00:47 \ufffd\u44a0\ufffd\ufffd\ufffd\ufffd\u01cbL: 0\ufffd\ufffd
+
+2026-12-17 03:05:13 START free_memo.py turn 理明
+2026-12-17 03:06:13 END free_memo.py turn 理明 (rc=0)
+2026-12-17 03:06:13 [free_memo] 理明: 見せたメモ6件 / 書いた=いいえ / ピン0 しまう0
+
+2026-12-17 03:10:01 START free_memo.py turn 愛慧
+2026-12-17 03:10:24 END free_memo.py turn 愛慧 (rc=0)
+2026-12-17 03:10:24 [free_memo] 愛慧: 見せたメモ14件 / 書いた=はい / ピン0 しまう0
+
