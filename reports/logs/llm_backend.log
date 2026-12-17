@@ -9361,3 +9361,5 @@
 2026-12-17 21:25:00 [REQ] model=qwen3:14b → ollama status=200 tokens=38 elapsed=50.9s
 2026-12-17 21:25:23 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=39 elapsed=21.7s
 2026-12-17 21:25:46 [REQ] model=llama3.1:8b → ollama status=200 tokens=32 elapsed=21.8s
+2026-12-17 22:49:11 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=76 elapsed=11.0s
+2026-12-17 22:49:30 [REQ] model=gemma3:4b → ollama status=200 tokens=196 elapsed=19.7s
