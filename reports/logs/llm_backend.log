@@ -9540,3 +9540,6 @@
 2026-12-18 00:45:00 [REQ] model=lfm3:1.7b → ollama status=200 tokens=1013 elapsed=21.3s
 2026-12-18 00:45:13 [REQ] model=lfm3:1.7b → ollama status=200 tokens=1023 elapsed=12.7s
 2026-12-18 00:45:28 [REQ] model=lfm3:1.7b → ollama status=200 tokens=712 elapsed=15.2s
+2026-12-18 00:45:34 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8083
+2026-12-18 00:57:38 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=150 elapsed=10.8s
+2026-12-18 00:57:56 [REQ] model=gemma3:4b → ollama status=200 tokens=188 elapsed=17.9s
