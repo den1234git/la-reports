@@ -8794,3 +8794,21 @@
 2026-12-17 11:27:22 持ち主のいない llama-server を停止（5分使われなかったため・見回り）: http://127.0.0.1:8082
 2026-12-17 12:00:51 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=650 elapsed=21.4s
 2026-12-17 12:01:29 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=132 elapsed=12.7s
+2026-12-17 12:01:47 llama-server を起動（PID 15516、この処理が持ち主）
+2026-12-17 12:03:17 [granite] llama-server で失敗 → Ollamaに戻して続ける: ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8082): Read timed out. (read timeout=90)
+2026-12-17 12:03:47 llama-server を起動（PID 6368、この処理が持ち主）
+2026-12-17 12:03:51 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=246 finish=stop elapsed=3.8s
+2026-12-17 12:04:02 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=249 finish=stop elapsed=10.4s
+2026-12-17 12:04:04 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=66 finish=stop elapsed=2.3s
+2026-12-17 12:04:44 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=301 elapsed=186.3s
+2026-12-17 12:06:37 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=1173 elapsed=113.0s
+2026-12-17 12:07:47 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=1195 elapsed=69.6s
+2026-12-17 12:08:30 [REQ] model=qwen2.5:3b → ollama status=200 tokens=452 elapsed=43.1s
+2026-12-17 12:08:32 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8082
+2026-12-17 12:08:55 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=564 elapsed=67.8s
+2026-12-17 12:09:02 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=115 elapsed=35.2s
+2026-12-17 12:09:13 [REQ] model=qwen2.5:3b → ollama status=200 tokens=927 elapsed=42.9s
+2026-12-17 12:09:17 [REQ] model=minicpm-v → ollama status=404 tokens=0 elapsed=2.0s
+2026-12-17 12:09:19 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8081
+2026-12-17 12:09:43 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=774 elapsed=48.0s
+2026-12-17 12:09:51 [REQ] model=qwen2.5:3b → ollama status=200 tokens=586 elapsed=38.2s
