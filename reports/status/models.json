@@ -69,7 +69,8 @@
       "server_log": "sensenova_server.log",
       "start_timeout_sec": 240,
       "fallback_to_ollama": true,
-      "think_tokens": 1000
+      "think_tokens": 1000,
+      "stop_when_other_called": true
     },
     "deepseek": {
       "enabled": true,
