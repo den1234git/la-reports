@@ -8936,3 +8936,40 @@
 2026-12-17 13:44:46 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1 elapsed=2.4s
 2026-12-17 13:44:50 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1 elapsed=2.2s
 2026-12-17 13:45:03 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=131 elapsed=11.6s
+2026-12-17 13:45:23 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=8 elapsed=28.6s
+2026-12-17 13:45:47 llama-server を起動（PID 4200、この処理が持ち主）
+2026-12-17 13:45:50 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=81 finish=stop elapsed=3.5s
+2026-12-17 13:46:38 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=282 elapsed=85.7s
+2026-12-17 13:46:58 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=5 elapsed=93.8s
+2026-12-17 13:47:10 [REQ] model=qwen2.5:3b → ollama status=200 tokens=288 elapsed=32.1s
+2026-12-17 13:47:35 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=457 elapsed=56.9s
+2026-12-17 13:47:54 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=11 elapsed=54.7s
+2026-12-17 13:48:28 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1047 elapsed=53.4s
+2026-12-17 13:49:30 [REQ] model=qwen3:14b → ollama status=200 tokens=75 elapsed=115.6s
+2026-12-17 13:49:50 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=5 elapsed=114.0s
+2026-12-17 13:50:41 [REQ] model=llama3.1:8b → ollama status=200 tokens=2877 elapsed=71.1s
+2026-12-17 13:50:59 [REQ] model=gemma3:4b → ollama status=200 tokens=366 elapsed=88.7s
+2026-12-17 13:51:17 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8081
+2026-12-17 13:51:19 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=17 elapsed=87.5s
+2026-12-17 13:51:42 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=2289 elapsed=43.2s
+2026-12-17 13:52:01 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=5 elapsed=40.4s
+2026-12-17 13:52:06 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=2 elapsed=2.4s
+2026-12-17 13:52:10 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=8 elapsed=2.4s
+2026-12-17 13:52:14 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=22 elapsed=2.6s
+2026-12-17 13:52:15 llama-server を起動（PID 17836、この処理が持ち主）
+2026-12-17 13:53:09 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=100 elapsed=20.4s
+2026-12-17 13:53:14 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=100 elapsed=3.3s
+2026-12-17 13:53:18 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=100 elapsed=3.0s
+2026-12-17 13:53:23 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=100 elapsed=3.3s
+2026-12-17 13:53:27 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=100 elapsed=3.0s
+2026-12-17 13:53:32 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=100 elapsed=3.0s
+2026-12-17 13:53:36 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=100 elapsed=3.0s
+2026-12-17 13:53:41 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=100 elapsed=3.0s
+2026-12-17 13:53:46 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=100 elapsed=3.0s
+2026-12-17 13:53:50 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=100 elapsed=3.1s
+2026-12-17 13:53:57 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=792 finish=stop elapsed=102.3s
+2026-12-17 13:54:21 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=217 elapsed=23.9s
+2026-12-17 13:54:50 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=391 elapsed=29.1s
+2026-12-17 13:55:42 llama-server を起動（PID 7088、この処理が持ち主）
+2026-12-17 13:57:54 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=1462 finish=stop elapsed=132.2s
+2026-12-17 13:58:11 [REQ] model=lfm3:1.7b → ollama status=200 tokens=169 elapsed=17.5s
