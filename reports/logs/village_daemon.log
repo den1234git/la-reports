@@ -22106,3 +22106,10 @@ In this example, the JSON response provides a message and reasoning for the resp
 2026-12-17 22:30:35 END la_deliver.py (rc=0)
 2026-12-17 22:30:35 2026-12-17 22:30 配達成功：6件（reports/board_watch/agent_suspects.json、reports/treasure/treasure_rotation.json、reports/plaza/plaza.jsonl、reports/logs/llm_backend.log、reports/logs/la_deliver.log…）
 
+2026-12-18 02:30:15 START yosouya_jobs.py keiba_guild today
+2026-12-18 02:30:22 END yosouya_jobs.py keiba_guild today (rc=0)
+2026-12-18 02:30:22 [yosouya_jobs] 開始: keiba_guild
+[keiba] 本日の開催: []
+[keiba_guild] 2026-12-18 開催情報なし。終了
+[yosouya_jobs] 競馬ギルド完了: 合議予想=0 時間切れ=0 外部サイト=None
+
