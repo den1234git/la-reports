@@ -22113,3 +22113,34 @@ In this example, the JSON response provides a message and reasoning for the resp
 [keiba_guild] 2026-12-18 開催情報なし。終了
 [yosouya_jobs] 競馬ギルド完了: 合議予想=0 時間切れ=0 外部サイト=None
 
+2026-12-18 02:50:14 START kyozai_sync.py
+2026-12-18 02:50:17 END kyozai_sync.py (rc=0)
+2026-12-18 02:50:17 kyozai_sync \ufffdJ\ufffdn 2026-12-18 02:50:15
+kyozai_sync: \ufffd\\ufffd\ufffd\ufffd\ufffd\ufffd\u0202\ufffd\ufffdG\ufffd\ufffd\ufffd[: 'cp932' codec can't encode character '\u2014' in position 26: illegal multibyte sequence
+
+2026-12-18 02:55:32 QUEUE la_scripts_sync（先に 1 本あり）
+2026-12-18 02:55:34 START la_scripts_sync.py
+2026-12-18 02:55:43 END la_scripts_sync.py (rc=0)
+2026-12-18 02:55:43 la-scripts 同期: 新着なし／リストはクローンの manifest
+
+2026-12-18 03:00:10 QUEUE free_memo_kagura（先に 1 本あり）
+2026-12-18 03:00:10 START honeypot_sync.py
+2026-12-18 03:00:10 QUEUE kagura_nightly（先に 2 本あり）
+2026-12-18 03:00:13 END honeypot_sync.py (rc=0)
+2026-12-18 03:00:13 [HP_SYNC] 開始 2026-12-18 03:00
+[HP_SYNC] KV から 3 件取得
+[HP_SYNC] 新規 0 件を追記
+[HP_SYNC] 新規なし（スキップ）
+[HP_SYNC] 完了 2026-12-18 03:00
+
+2026-12-18 03:00:13 F:\ai_agent\server\honeypot_sync.py:66: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  ymd = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).strftime("%Y%m%d")
+
+2026-12-18 03:00:13 START free_memo.py turn 神楽
+2026-12-18 03:00:39 END free_memo.py turn 神楽 (rc=0)
+2026-12-18 03:00:39 [free_memo] 神楽: 見せたメモ12件 / 書いた=はい / ピン1 しまう0
+
+2026-12-18 03:00:39 START F:\kagura\kagura_nightly.py
+2026-12-18 03:00:39 END F:\kagura\kagura_nightly.py (rc=0)
+2026-12-18 03:00:39 \ufffd\u44a0\ufffd\ufffd\ufffd\ufffd\u01cbL: 0\ufffd\ufffd
+
