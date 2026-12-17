@@ -9241,3 +9241,20 @@
 2026-12-17 18:10:13 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8083
 2026-12-17 19:09:18 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=201 elapsed=11.2s
 2026-12-17 19:09:37 [REQ] model=gemma3:4b → ollama status=200 tokens=374 elapsed=18.8s
+2026-12-17 19:10:19 llama-server を起動（PID 16820、この処理が持ち主）
+2026-12-17 19:10:21 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=20 finish=stop elapsed=2.1s
+2026-12-17 19:10:43 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=201 elapsed=61.5s
+2026-12-17 19:11:00 [REQ] model=qwen2.5:3b → ollama status=200 tokens=343 elapsed=17.1s
+2026-12-17 19:11:22 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=299 elapsed=38.9s
+2026-12-17 19:12:13 [REQ] model=qwen3:14b → ollama status=200 tokens=85 elapsed=50.5s
+2026-12-17 19:12:48 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1137 elapsed=86.1s
+2026-12-17 19:13:11 [REQ] model=llama3.1:8b → ollama status=200 tokens=127 elapsed=22.8s
+2026-12-17 19:13:36 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=966 elapsed=24.7s
+2026-12-17 19:14:23 llama-server を起動（PID 34920、この処理が持ち主）
+2026-12-17 19:15:23 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8081
+2026-12-17 19:15:54 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=511 finish=stop elapsed=91.8s
+2026-12-17 19:16:18 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=143 elapsed=23.6s
+2026-12-17 19:16:40 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=230 elapsed=22.4s
+2026-12-17 19:17:20 llama-server を起動（PID 24716、この処理が持ち主）
+2026-12-17 19:19:20 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=1440 finish=stop elapsed=119.8s
+2026-12-17 19:19:42 [REQ] model=lfm3:1.7b → ollama status=200 tokens=135 elapsed=21.5s
