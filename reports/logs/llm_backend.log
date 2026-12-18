@@ -10564,3 +10564,44 @@
 2026-12-18 14:26:02 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=172 elapsed=12.5s
 2026-12-18 14:26:20 [REQ] model=gemma3:4b → ollama status=200 tokens=240 elapsed=18.1s
 2026-12-18 14:26:41 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=210 elapsed=21.0s
+2026-12-18 14:27:27 llama-server を起動（PID 26544、この処理が持ち主）
+2026-12-18 14:27:34 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=271 finish=stop elapsed=7.2s
+2026-12-18 14:27:40 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=196 finish=stop elapsed=5.8s
+2026-12-18 14:27:43 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=118 finish=stop elapsed=3.3s
+2026-12-18 14:27:47 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=653 elapsed=60.5s
+2026-12-18 14:28:32 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=653 elapsed=45.0s
+2026-12-18 14:29:05 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=725 elapsed=33.1s
+2026-12-18 14:29:29 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=319 elapsed=23.6s
+2026-12-18 14:29:41 [REQ] model=qwen2.5:3b → ollama status=200 tokens=514 elapsed=35.3s
+2026-12-18 14:29:54 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=504 elapsed=25.0s
+2026-12-18 14:30:03 [REQ] model=qwen2.5:3b → ollama status=200 tokens=710 elapsed=22.5s
+2026-12-18 14:30:15 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=497 elapsed=21.4s
+2026-12-18 14:30:24 [REQ] model=qwen2.5:3b → ollama status=200 tokens=619 elapsed=20.9s
+2026-12-18 14:31:10 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1705 elapsed=45.5s
+2026-12-18 14:32:03 [REQ] model=qwen3:14b → ollama status=200 tokens=220 elapsed=98.7s
+2026-12-18 14:32:51 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1703 elapsed=101.5s
+2026-12-18 14:32:58 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8081
+2026-12-18 14:33:48 [REQ] model=qwen3:14b → ollama status=200 tokens=616 elapsed=105.7s
+2026-12-18 14:34:36 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1698 elapsed=104.7s
+2026-12-18 14:35:18 [REQ] model=qwen3:14b → ollama status=200 tokens=278 elapsed=89.5s
+2026-12-18 14:35:39 [REQ] model=llama3.1:8b → ollama status=200 tokens=96 elapsed=21.3s
+2026-12-18 14:35:46 [REQ] model=llama3.1:8b → ollama status=200 tokens=335 elapsed=6.7s
+2026-12-18 14:35:53 [REQ] model=llama3.1:8b → ollama status=200 tokens=466 elapsed=7.4s
+2026-12-18 14:36:18 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=2692 elapsed=24.6s
+2026-12-18 14:36:24 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=3568 elapsed=6.3s
+2026-12-18 14:36:30 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=2328 elapsed=5.6s
+2026-12-18 14:37:01 llama-server を起動（PID 28092、この処理が持ち主）
+2026-12-18 14:37:52 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=469 finish=stop elapsed=50.4s
+2026-12-18 14:39:51 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=1114 finish=stop elapsed=119.7s
+2026-12-18 14:42:03 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=1278 finish=stop elapsed=131.6s
+2026-12-18 14:42:03 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8082
+2026-12-18 14:42:24 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=104 elapsed=20.4s
+2026-12-18 14:42:29 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=139 elapsed=5.0s
+2026-12-18 14:42:34 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=259 elapsed=5.5s
+2026-12-18 14:43:00 llama-server を起動（PID 28496、この処理が持ち主）
+2026-12-18 14:43:28 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=1174 finish=stop elapsed=27.0s
+2026-12-18 14:44:04 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=1469 finish=stop elapsed=36.1s
+2026-12-18 14:45:12 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=2962 finish=stop elapsed=68.6s
+2026-12-18 14:45:35 [REQ] model=lfm3:1.7b → ollama status=200 tokens=932 elapsed=22.8s
+2026-12-18 14:46:01 [REQ] model=lfm3:1.7b → ollama status=200 tokens=1633 elapsed=25.6s
+2026-12-18 14:46:11 [REQ] model=lfm3:1.7b → ollama status=200 tokens=233 elapsed=10.8s
