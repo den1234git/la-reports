@@ -1,0 +1,14 @@
+{"name": "神楽", "model": "hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest", "chars": 193, "raw_chars": 193, "seconds": 22.8, "error": "", "note": ""}
+{"name": "理明", "model": "qwen3:14b", "chars": 79, "raw_chars": 79, "seconds": 38.2, "error": "", "note": ""}
+{"name": "愛慧", "model": "llama3.1:8b", "chars": 112, "raw_chars": 112, "seconds": 21.7, "error": "", "note": ""}
+{"name": "文爺", "model": "deepseek-r1:32b", "chars": 576, "raw_chars": 576, "seconds": 48.6, "error": "", "note": ""}
+{"name": "錬閃", "model": "qwen2.5-coder:14b", "chars": 236, "raw_chars": 236, "seconds": 43.6, "error": "", "note": ""}
+{"name": "否問", "model": "hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M", "chars": 44, "raw_chars": 2030, "seconds": 26.4, "error": "", "note": ""}
+{"name": "巌", "model": "granite-code:8b", "chars": 155, "raw_chars": 155, "seconds": 158.9, "error": "", "note": ""}
+{"name": "夕凪", "model": "sougoshitsumon:latest", "chars": 120, "raw_chars": 120, "seconds": 22.9, "error": "", "note": ""}
+{"name": "星月", "model": "qwen2.5-coder:7b", "chars": 77, "raw_chars": 77, "seconds": 20.3, "error": "", "note": ""}
+{"name": "磐礎", "model": "gemma3:4b", "chars": 143, "raw_chars": 143, "seconds": 17.7, "error": "", "note": ""}
+{"name": "青空", "model": "qwen2.5-coder:3b", "chars": 20, "raw_chars": 20, "seconds": 11.4, "error": "", "note": ""}
+{"name": "翠風", "model": "qwen2.5:3b", "chars": 217, "raw_chars": 217, "seconds": 12.2, "error": "", "note": ""}
+{"name": "蒼電", "model": "nanbeige/Nanbeige4.3-3B:q6_k", "chars": 661, "raw_chars": 661, "seconds": 27.5, "error": "", "note": ""}
+{"name": "銀風", "model": "hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0", "chars": 71, "raw_chars": 71, "seconds": 24.1, "error": "", "note": ""}
