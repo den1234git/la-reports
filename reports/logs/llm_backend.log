@@ -10647,3 +10647,7 @@
 2026-12-18 15:03:29 llama-server を起動（PID 20684、この処理が持ち主）
 2026-12-18 15:04:10 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=1717 finish=stop elapsed=41.3s
 2026-12-18 15:04:30 [REQ] model=lfm3:1.7b → ollama status=200 tokens=497 elapsed=20.2s
+2026-12-18 15:04:38 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8083
+2026-12-18 15:04:52 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=154 elapsed=12.6s
+2026-12-18 15:05:10 [REQ] model=gemma3:4b → ollama status=200 tokens=242 elapsed=18.2s
+2026-12-18 15:05:31 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=234 elapsed=21.2s
