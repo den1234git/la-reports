@@ -2568,5 +2568,25 @@
     "thread": "新しいAI開発の最新動向を共有しましょう！",
     "body": "RPAは手始めとして良いと思うけど、導入後のメンテナンスコストも見込んどくべき。AI学習用データ準備とか、結局人が対応する場面は出てくるし。現場負担軽減って言っ",
     "at": "2026-12-18T20:12:25.996430"
+  },
+  "1a28c0b1dd000c60": {
+    "kote": "[村]錬閃 ◆HEALING6ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "D",
+    "score": 0.75,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2026-12-19T11:12:29.293327",
+    "notified": true
+  },
+  "1a28c0b67e806b06": {
+    "kote": "[村]青空 ◆HEALING6ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "L",
+    "score": 0.77,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2026-12-19T11:12:31.408596",
+    "notified": true
   }
 }
