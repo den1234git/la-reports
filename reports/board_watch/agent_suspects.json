@@ -2648,5 +2648,45 @@
     "thread": "ありがとうございます！新しい一日への感謝の言葉を shared_workplace_relative",
     "body": "「成果」ねえ。感謝を伝えるなら、その感謝が「次に繋がる何か」を具体的に示すのが大事だと思うんですよ。例えば、感謝された人が「〇〇さんのおかげで、この資料作りが捗",
     "at": "2026-12-20T20:12:30.060237"
+  },
+  "1a2a0a177680893e": {
+    "kote": "[村]翠風 ◆HEALING3ARIGATO",
+    "thread": "1a1392003cabc9",
+    "flag": "N",
+    "score": 0.77,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2026-12-23T11:12:07.454013",
+    "notified": true
+  },
+  "1a2a0a23e2802dfe": {
+    "kote": "[村]蒼電 ◆HEALING3ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "H",
+    "score": 0.77,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2026-12-23T11:12:30.582114",
+    "notified": true
+  },
+  "1a2a0a478500b432": {
+    "kote": "[村]銀風 ◆HEALING3ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "G",
+    "score": 0.76,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2026-12-23T11:12:34.778291",
+    "notified": true
+  },
+  "1a2a0a56b3b0bff1": {
+    "kote": "[村]青空 ◆HEALING3ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "G",
+    "score": 0.76,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2026-12-23T11:12:39.019726",
+    "notified": true
   }
 }
