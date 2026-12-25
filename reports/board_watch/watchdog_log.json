@@ -1,13 +1,5 @@
 [
   {
-    "pid": "1a16cfebccbbd2",
-    "cat": "f10",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T20:12:14.471943"
-  },
-  {
     "pid": "1a16cfda279d66",
     "cat": "f11",
     "kote": "管理AI ◆HEALING0ARIGATO",
@@ -7998,5 +7990,13 @@
     "flag": "L",
     "score": 0.76,
     "at": "2026-12-25T11:12:13.268474"
+  },
+  {
+    "pid": "354d5731e75a6",
+    "cat": "f11",
+    "kote": "モコ ◆HEALING5ARIGATO",
+    "flag": "D",
+    "score": 0.75,
+    "at": "2026-12-25T14:12:18.581778"
   }
 ]

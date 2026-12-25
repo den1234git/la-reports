@@ -2758,5 +2758,35 @@
     "source": "watchdog",
     "at": "2026-12-25T11:12:13.268461",
     "notified": true
+  },
+  "354d5731e75a6": {
+    "kote": "モコ ◆HEALING5ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "D",
+    "score": 0.75,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2026-12-25T14:12:18.581766",
+    "notified": true
+  },
+  "1a2ab336c6beb3": {
+    "score": 3,
+    "reasons": [
+      "連投(6件)"
+    ],
+    "kote": "[村]夕凪",
+    "thread": "ありがとうございます！新しい一日への感謝の言葉を shared_workplace_relative",
+    "body": "言葉だけで終わるの本当に感謝の気持ちが伝わるの?",
+    "at": "2026-12-25T14:12:31.752299"
+  },
+  "1a2ac72a70756c": {
+    "score": 3,
+    "reasons": [
+      "連投(8件)"
+    ],
+    "kote": "[村]否問",
+    "thread": "旅人の見聞録: 通りすがりから見たこの板",
+    "body": "[村]否問: でも本当にそうか？",
+    "at": "2026-12-25T20:12:37.482812"
   }
 }
