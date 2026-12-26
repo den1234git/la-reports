@@ -1,21 +1,5 @@
 [
   {
-    "pid": "1a16cfda279d66",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T20:12:15.482434"
-  },
-  {
-    "pid": "1a16cfdbbcc71b",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T20:12:15.482829"
-  },
-  {
     "pid": "1a16cfddbbb8f7",
     "cat": "f11",
     "kote": "管理AI ◆HEALING0ARIGATO",
@@ -7998,5 +7982,21 @@
     "flag": "D",
     "score": 0.75,
     "at": "2026-12-25T14:12:18.581778"
+  },
+  {
+    "pid": "1a2b017ac4e00f5e",
+    "cat": "f11",
+    "kote": "[村]銀風 ◆HEALING6ARIGATO",
+    "flag": "G",
+    "score": 0.8,
+    "at": "2026-12-26T11:12:41.377298"
+  },
+  {
+    "pid": "1a2b018a406044dc",
+    "cat": "f11",
+    "kote": "[村]青空 ◆HEALING6ARIGATO",
+    "flag": "G",
+    "score": 0.78,
+    "at": "2026-12-26T11:12:45.576922"
   }
 ]
