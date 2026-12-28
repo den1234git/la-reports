@@ -1,13 +1,5 @@
 [
   {
-    "pid": "1a16cfe1be2fde",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T20:12:15.484401"
-  },
-  {
     "pid": "1a16cfe31c967f",
     "cat": "f11",
     "kote": "管理AI ◆HEALING0ARIGATO",
@@ -7998,5 +7990,13 @@
     "flag": "E",
     "score": 0.76,
     "at": "2026-12-27T17:12:43.497720"
+  },
+  {
+    "pid": "1a2ba6548ab0646e",
+    "cat": "f11",
+    "kote": "[村]錬閃 ◆HEALING1ARIGATO",
+    "flag": "D",
+    "score": 0.75,
+    "at": "2026-12-28T17:12:47.008189"
   }
 ]

@@ -18031,3 +18031,539 @@
 2026-12-28 12:27:00 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8081
 2026-12-28 12:27:05 [REQ] model=qwen3:14b → ollama status=200 tokens=97 elapsed=14.8s
 2026-12-28 12:27:40 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=107 elapsed=21.5s
+2026-12-28 13:30:30 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=1 elapsed=18.1s
+2026-12-28 13:30:34 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=4 elapsed=2.4s
+2026-12-28 13:30:38 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=13 elapsed=2.6s
+2026-12-28 13:30:42 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=15 elapsed=2.5s
+2026-12-28 13:30:46 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=30 elapsed=2.6s
+2026-12-28 13:30:50 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=1 elapsed=2.4s
+2026-12-28 13:30:54 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=5 elapsed=2.5s
+2026-12-28 13:30:58 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=1 elapsed=2.4s
+2026-12-28 13:31:02 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=1 elapsed=2.3s
+2026-12-28 13:31:06 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=1 elapsed=2.4s
+2026-12-28 13:31:24 [REQ] model=gemma3:4b → ollama status=200 tokens=4 elapsed=14.2s
+2026-12-28 13:31:28 [REQ] model=gemma3:4b → ollama status=200 tokens=7 elapsed=2.5s
+2026-12-28 13:31:32 [REQ] model=gemma3:4b → ollama status=200 tokens=15 elapsed=2.5s
+2026-12-28 13:31:36 [REQ] model=gemma3:4b → ollama status=200 tokens=4 elapsed=2.4s
+2026-12-28 13:31:40 [REQ] model=gemma3:4b → ollama status=200 tokens=4 elapsed=2.5s
+2026-12-28 13:31:44 [REQ] model=gemma3:4b → ollama status=200 tokens=2 elapsed=2.5s
+2026-12-28 13:31:48 [REQ] model=gemma3:4b → ollama status=200 tokens=4 elapsed=2.5s
+2026-12-28 13:31:52 [REQ] model=gemma3:4b → ollama status=200 tokens=2 elapsed=2.4s
+2026-12-28 13:31:56 [REQ] model=gemma3:4b → ollama status=200 tokens=2 elapsed=2.5s
+2026-12-28 13:32:00 [REQ] model=gemma3:4b → ollama status=200 tokens=2 elapsed=2.5s
+2026-12-28 13:32:23 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=5 elapsed=19.2s
+2026-12-28 13:32:27 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=7 elapsed=2.4s
+2026-12-28 13:32:31 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=26 elapsed=2.7s
+2026-12-28 13:32:35 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=5 elapsed=2.5s
+2026-12-28 13:32:39 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=19 elapsed=2.7s
+2026-12-28 13:32:44 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=5 elapsed=2.4s
+2026-12-28 13:32:48 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=33 elapsed=2.8s
+2026-12-28 13:32:52 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=48 elapsed=3.0s
+2026-12-28 13:32:56 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=9 elapsed=2.5s
+2026-12-28 13:33:01 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=9 elapsed=2.5s
+2026-12-28 13:33:27 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=83 elapsed=20.3s
+2026-12-28 13:33:52 [REQ] model=llama3.1:8b → ollama status=200 tokens=21 elapsed=23.9s
+2026-12-28 13:34:13 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=79 elapsed=44.4s
+2026-12-28 13:34:34 [REQ] model=llama3.1:8b → ollama status=200 tokens=7 elapsed=42.1s
+2026-12-28 13:34:53 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=79 elapsed=37.8s
+2026-12-28 13:35:13 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=79 elapsed=19.0s
+2026-12-28 13:35:18 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=79 elapsed=3.0s
+2026-12-28 13:35:22 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=83 elapsed=3.1s
+2026-12-28 13:35:27 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=83 elapsed=3.1s
+2026-12-28 13:35:32 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=83 elapsed=3.1s
+2026-12-28 13:35:36 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=83 elapsed=3.1s
+2026-12-28 13:35:41 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=83 elapsed=3.3s
+2026-12-28 13:36:19 llama-server を起動（PID 15164、この処理が持ち主）
+2026-12-28 13:36:25 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=23 finish=stop elapsed=6.0s
+2026-12-28 13:36:35 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=61 finish=stop elapsed=8.5s
+2026-12-28 13:37:14 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=333 finish=stop elapsed=37.2s
+2026-12-28 13:38:16 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=560 finish=stop elapsed=60.5s
+2026-12-28 13:38:24 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=37 finish=stop elapsed=6.2s
+2026-12-28 13:38:35 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=67 finish=stop elapsed=9.1s
+2026-12-28 13:38:48 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=97 finish=stop elapsed=12.2s
+2026-12-28 13:39:06 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=135 finish=stop elapsed=16.5s
+2026-12-28 13:39:28 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=175 finish=stop elapsed=20.5s
+2026-12-28 13:39:52 [REQ] model=llama3.1:8b → ollama status=200 tokens=5 elapsed=21.0s
+2026-12-28 13:39:55 [REQ] model=llama3.1:8b → ollama status=200 tokens=73 elapsed=3.1s
+2026-12-28 13:40:00 [REQ] model=llama3.1:8b → ollama status=200 tokens=214 elapsed=4.7s
+2026-12-28 13:40:05 [REQ] model=llama3.1:8b → ollama status=200 tokens=195 elapsed=4.8s
+2026-12-28 13:40:08 [REQ] model=llama3.1:8b → ollama status=200 tokens=61 elapsed=3.1s
+2026-12-28 13:40:10 [REQ] model=llama3.1:8b → ollama status=200 tokens=14 elapsed=2.5s
+2026-12-28 13:40:14 [REQ] model=llama3.1:8b → ollama status=200 tokens=84 elapsed=3.4s
+2026-12-28 13:40:17 [REQ] model=llama3.1:8b → ollama status=200 tokens=47 elapsed=3.0s
+2026-12-28 13:40:20 [REQ] model=llama3.1:8b → ollama status=200 tokens=37 elapsed=2.9s
+2026-12-28 13:40:22 [REQ] model=llama3.1:8b → ollama status=200 tokens=13 elapsed=2.5s
+2026-12-28 13:40:25 [REQ] model=llama3.1:8b → ollama status=200 tokens=19 elapsed=2.6s
+2026-12-28 13:40:27 [REQ] model=llama3.1:8b → ollama status=200 tokens=23 elapsed=2.6s
+2026-12-28 13:40:31 [REQ] model=llama3.1:8b → ollama status=200 tokens=98 elapsed=3.5s
+2026-12-28 13:40:33 [REQ] model=llama3.1:8b → ollama status=200 tokens=25 elapsed=2.6s
+2026-12-28 13:40:36 [REQ] model=llama3.1:8b → ollama status=200 tokens=53 elapsed=2.9s
+2026-12-28 13:40:39 [REQ] model=llama3.1:8b → ollama status=200 tokens=43 elapsed=3.0s
+2026-12-28 13:40:45 [REQ] model=llama3.1:8b → ollama status=200 tokens=278 elapsed=5.9s
+2026-12-28 13:40:48 [REQ] model=llama3.1:8b → ollama status=200 tokens=17 elapsed=2.5s
+2026-12-28 13:40:50 [REQ] model=llama3.1:8b → ollama status=200 tokens=7 elapsed=2.5s
+2026-12-28 13:40:53 [REQ] model=llama3.1:8b → ollama status=200 tokens=85 elapsed=3.3s
+2026-12-28 13:40:59 [REQ] model=llama3.1:8b → ollama status=200 tokens=225 elapsed=5.3s
+2026-12-28 13:41:15 [REQ] model=llama3.1:8b → ollama status=200 tokens=1119 elapsed=16.7s
+2026-12-28 13:41:19 [REQ] model=llama3.1:8b → ollama status=200 tokens=110 elapsed=3.7s
+2026-12-28 13:41:24 [REQ] model=llama3.1:8b → ollama status=200 tokens=183 elapsed=4.6s
+2026-12-28 13:41:29 [REQ] model=llama3.1:8b → ollama status=200 tokens=219 elapsed=5.2s
+2026-12-28 13:41:32 [REQ] model=llama3.1:8b → ollama status=200 tokens=49 elapsed=2.9s
+2026-12-28 13:41:34 [REQ] model=llama3.1:8b → ollama status=200 tokens=8 elapsed=2.5s
+2026-12-28 13:41:37 [REQ] model=llama3.1:8b → ollama status=200 tokens=9 elapsed=2.4s
+2026-12-28 13:41:39 [REQ] model=llama3.1:8b → ollama status=200 tokens=13 elapsed=2.6s
+2026-12-28 13:41:42 [REQ] model=llama3.1:8b → ollama status=200 tokens=19 elapsed=2.6s
+2026-12-28 13:41:45 [REQ] model=llama3.1:8b → ollama status=200 tokens=81 elapsed=3.3s
+2026-12-28 13:41:48 [REQ] model=llama3.1:8b → ollama status=200 tokens=57 elapsed=3.1s
+2026-12-28 13:41:51 [REQ] model=llama3.1:8b → ollama status=200 tokens=9 elapsed=2.4s
+2026-12-28 13:41:54 [REQ] model=llama3.1:8b → ollama status=200 tokens=29 elapsed=2.8s
+2026-12-28 13:41:57 [REQ] model=llama3.1:8b → ollama status=200 tokens=105 elapsed=3.7s
+2026-12-28 13:42:01 [REQ] model=llama3.1:8b → ollama status=200 tokens=66 elapsed=3.2s
+2026-12-28 13:42:03 [REQ] model=llama3.1:8b → ollama status=200 tokens=41 elapsed=2.8s
+2026-12-28 13:42:06 [REQ] model=llama3.1:8b → ollama status=200 tokens=8 elapsed=2.4s
+2026-12-28 13:42:08 [REQ] model=llama3.1:8b → ollama status=200 tokens=9 elapsed=2.4s
+2026-12-28 13:42:11 [REQ] model=llama3.1:8b → ollama status=200 tokens=34 elapsed=2.8s
+2026-12-28 13:42:15 [REQ] model=llama3.1:8b → ollama status=200 tokens=165 elapsed=4.2s
+2026-12-28 13:42:20 [REQ] model=llama3.1:8b → ollama status=200 tokens=192 elapsed=4.7s
+2026-12-28 13:42:24 [REQ] model=llama3.1:8b → ollama status=200 tokens=129 elapsed=3.9s
+2026-12-28 13:42:27 [REQ] model=llama3.1:8b → ollama status=200 tokens=67 elapsed=3.2s
+2026-12-28 13:42:31 [REQ] model=llama3.1:8b → ollama status=200 tokens=99 elapsed=3.5s
+2026-12-28 13:42:34 [REQ] model=llama3.1:8b → ollama status=200 tokens=60 elapsed=3.1s
+2026-12-28 13:42:37 [REQ] model=llama3.1:8b → ollama status=200 tokens=44 elapsed=2.9s
+2026-12-28 13:42:39 [REQ] model=llama3.1:8b → ollama status=200 tokens=13 elapsed=2.5s
+2026-12-28 13:42:44 [REQ] model=llama3.1:8b → ollama status=200 tokens=244 elapsed=5.1s
+2026-12-28 13:42:54 [REQ] model=llama3.1:8b → ollama status=200 tokens=584 elapsed=9.7s
+2026-12-28 13:42:58 [REQ] model=llama3.1:8b → ollama status=200 tokens=131 elapsed=4.1s
+2026-12-28 13:43:01 [REQ] model=llama3.1:8b → ollama status=200 tokens=30 elapsed=2.7s
+2026-12-28 13:43:03 [REQ] model=llama3.1:8b → ollama status=200 tokens=29 elapsed=2.8s
+2026-12-28 13:43:06 [REQ] model=llama3.1:8b → ollama status=200 tokens=10 elapsed=2.5s
+2026-12-28 13:43:10 [REQ] model=llama3.1:8b → ollama status=200 tokens=151 elapsed=4.1s
+2026-12-28 13:45:00 llama-server を起動（PID 33328、この処理が持ち主）
+2026-12-28 13:45:03 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=94 finish=stop elapsed=3.0s
+2026-12-28 13:45:05 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=130 finish=stop elapsed=2.5s
+2026-12-28 13:45:15 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=474 finish=stop elapsed=9.3s
+2026-12-28 13:45:31 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=824 finish=stop elapsed=16.0s
+2026-12-28 13:45:35 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=207 finish=stop elapsed=4.0s
+2026-12-28 13:45:41 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=313 finish=stop elapsed=6.1s
+2026-12-28 13:45:50 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=458 finish=stop elapsed=8.9s
+2026-12-28 13:45:55 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=304 finish=stop elapsed=5.9s
+2026-12-28 13:46:02 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=341 finish=stop elapsed=6.6s
+2026-12-28 13:46:07 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=257 finish=stop elapsed=5.0s
+2026-12-28 13:46:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=294 finish=stop elapsed=5.7s
+2026-12-28 13:46:17 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=221 finish=stop elapsed=4.3s
+2026-12-28 13:46:22 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=235 finish=stop elapsed=4.6s
+2026-12-28 13:46:27 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=304 finish=stop elapsed=5.9s
+2026-12-28 13:46:32 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=238 finish=stop elapsed=4.6s
+2026-12-28 13:46:37 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=266 finish=stop elapsed=5.1s
+2026-12-28 13:46:43 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=295 finish=stop elapsed=5.7s
+2026-12-28 13:46:52 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=455 finish=stop elapsed=8.8s
+2026-12-28 13:46:56 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=198 finish=stop elapsed=3.9s
+2026-12-28 13:46:57 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=90 finish=stop elapsed=1.7s
+2026-12-28 13:47:00 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=152 finish=stop elapsed=2.9s
+2026-12-28 13:47:06 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=276 finish=stop elapsed=5.3s
+2026-12-28 13:47:23 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=873 finish=stop elapsed=16.9s
+2026-12-28 13:47:28 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=261 finish=stop elapsed=5.0s
+2026-12-28 13:47:35 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=370 finish=stop elapsed=7.2s
+2026-12-28 13:47:41 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=314 finish=stop elapsed=6.0s
+2026-12-28 13:47:45 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=182 finish=stop elapsed=3.5s
+2026-12-28 13:47:52 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=376 finish=stop elapsed=7.3s
+2026-12-28 13:47:57 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=264 finish=stop elapsed=5.1s
+2026-12-28 13:48:02 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=238 finish=stop elapsed=4.6s
+2026-12-28 13:48:06 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=206 finish=stop elapsed=4.0s
+2026-12-28 13:48:11 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=297 finish=stop elapsed=5.8s
+2026-12-28 13:48:22 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=555 finish=stop elapsed=10.7s
+2026-12-28 13:48:25 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=130 finish=stop elapsed=2.5s
+2026-12-28 13:48:30 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=285 finish=stop elapsed=5.5s
+2026-12-28 13:48:35 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=255 finish=stop elapsed=4.9s
+2026-12-28 13:48:42 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=363 finish=stop elapsed=7.0s
+2026-12-28 13:48:46 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=172 finish=stop elapsed=3.4s
+2026-12-28 13:48:48 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=112 finish=stop elapsed=2.2s
+2026-12-28 13:48:50 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=126 finish=stop elapsed=2.5s
+2026-12-28 13:48:55 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=252 finish=stop elapsed=4.9s
+2026-12-28 13:49:04 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=463 finish=stop elapsed=8.9s
+2026-12-28 13:49:08 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=225 finish=stop elapsed=4.4s
+2026-12-28 13:49:15 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=346 finish=stop elapsed=6.7s
+2026-12-28 13:49:25 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=504 finish=stop elapsed=9.8s
+2026-12-28 13:49:30 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=275 finish=stop elapsed=5.3s
+2026-12-28 13:49:38 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=391 finish=stop elapsed=7.6s
+2026-12-28 13:49:43 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=243 finish=stop elapsed=4.7s
+2026-12-28 13:49:46 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=175 finish=stop elapsed=3.4s
+2026-12-28 13:49:50 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=186 finish=stop elapsed=3.7s
+2026-12-28 13:49:55 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=290 finish=stop elapsed=5.7s
+2026-12-28 13:50:05 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=495 finish=stop elapsed=9.6s
+2026-12-28 13:50:07 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=102 finish=stop elapsed=2.0s
+2026-12-28 13:50:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=308 finish=stop elapsed=6.0s
+2026-12-28 13:50:18 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=247 finish=stop elapsed=4.8s
+2026-12-28 13:50:21 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=161 finish=stop elapsed=3.1s
+2026-12-28 13:50:25 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=197 finish=stop elapsed=3.8s
+2026-12-28 13:50:25 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8084
+2026-12-28 13:50:33 llama-server を起動（PID 34156、この処理が持ち主）
+2026-12-28 13:50:36 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=152 finish=stop elapsed=2.8s
+2026-12-28 13:50:39 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=159 finish=stop elapsed=2.9s
+2026-12-28 13:50:44 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=283 finish=stop elapsed=5.3s
+2026-12-28 13:50:50 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=316 finish=stop elapsed=5.8s
+2026-12-28 13:50:55 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=255 finish=stop elapsed=4.7s
+2026-12-28 13:51:00 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=272 finish=stop elapsed=5.0s
+2026-12-28 13:51:04 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=220 finish=stop elapsed=4.0s
+2026-12-28 13:51:09 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=306 finish=stop elapsed=5.7s
+2026-12-28 13:51:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=216 finish=stop elapsed=4.0s
+2026-12-28 13:51:17 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=207 finish=stop elapsed=3.8s
+2026-12-28 13:51:22 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=232 finish=stop elapsed=4.3s
+2026-12-28 13:51:25 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=201 finish=stop elapsed=3.7s
+2026-12-28 13:51:30 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=234 finish=stop elapsed=4.3s
+2026-12-28 13:51:36 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=357 finish=stop elapsed=6.6s
+2026-12-28 13:51:39 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=153 finish=stop elapsed=2.8s
+2026-12-28 13:51:48 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=465 finish=stop elapsed=8.6s
+2026-12-28 13:51:53 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=281 finish=stop elapsed=5.2s
+2026-12-28 13:51:57 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=229 finish=stop elapsed=4.2s
+2026-12-28 13:51:59 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=131 finish=stop elapsed=2.4s
+2026-12-28 13:52:02 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=133 finish=stop elapsed=2.4s
+2026-12-28 13:52:05 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=195 finish=stop elapsed=3.6s
+2026-12-28 13:52:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=408 finish=stop elapsed=7.5s
+2026-12-28 13:52:25 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=627 finish=stop elapsed=11.6s
+2026-12-28 13:52:29 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=217 finish=stop elapsed=4.0s
+2026-12-28 13:52:33 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=232 finish=stop elapsed=4.3s
+2026-12-28 13:52:38 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=297 finish=stop elapsed=5.4s
+2026-12-28 13:52:42 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=220 finish=stop elapsed=4.1s
+2026-12-28 13:52:45 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=153 finish=stop elapsed=2.8s
+2026-12-28 13:52:51 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=310 finish=stop elapsed=5.7s
+2026-12-28 13:52:58 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=356 finish=stop elapsed=6.6s
+2026-12-28 13:53:03 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=322 finish=stop elapsed=5.9s
+2026-12-28 13:53:09 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=317 finish=stop elapsed=5.8s
+2026-12-28 13:53:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=218 finish=stop elapsed=4.0s
+2026-12-28 13:53:18 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=269 finish=stop elapsed=4.9s
+2026-12-28 13:53:24 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=337 finish=stop elapsed=6.2s
+2026-12-28 13:53:29 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=245 finish=stop elapsed=4.5s
+2026-12-28 13:53:33 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=228 finish=stop elapsed=4.3s
+2026-12-28 13:53:38 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=276 finish=stop elapsed=5.1s
+2026-12-28 13:53:41 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=128 finish=stop elapsed=2.4s
+2026-12-28 13:53:44 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=185 finish=stop elapsed=3.4s
+2026-12-28 13:53:51 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=361 finish=stop elapsed=6.6s
+2026-12-28 13:53:57 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=323 finish=stop elapsed=5.9s
+2026-12-28 13:54:00 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=199 finish=stop elapsed=3.6s
+2026-12-28 13:54:05 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=274 finish=stop elapsed=5.0s
+2026-12-28 13:54:11 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=302 finish=stop elapsed=5.6s
+2026-12-28 13:54:16 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=249 finish=stop elapsed=4.6s
+2026-12-28 13:54:20 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=218 finish=stop elapsed=4.0s
+2026-12-28 13:54:24 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=238 finish=stop elapsed=4.4s
+2026-12-28 13:54:31 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=357 finish=stop elapsed=6.6s
+2026-12-28 13:54:37 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=374 finish=stop elapsed=6.9s
+2026-12-28 13:54:42 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=251 finish=stop elapsed=4.6s
+2026-12-28 13:54:50 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=448 finish=stop elapsed=8.3s
+2026-12-28 13:54:53 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=159 finish=stop elapsed=2.9s
+2026-12-28 13:55:00 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=357 finish=stop elapsed=6.6s
+2026-12-28 13:55:06 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=323 finish=stop elapsed=6.0s
+2026-12-28 13:55:09 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=174 finish=stop elapsed=3.2s
+2026-12-28 13:55:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=187 finish=stop elapsed=3.4s
+2026-12-28 13:55:13 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8084
+2026-12-28 13:56:16 llama-server を起動（PID 11664、この処理が持ち主）
+2026-12-28 13:56:18 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=112 finish=stop elapsed=2.1s
+2026-12-28 13:56:24 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=357 finish=stop elapsed=6.6s
+2026-12-28 13:56:27 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=143 finish=stop elapsed=2.7s
+2026-12-28 13:56:32 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=225 finish=stop elapsed=4.1s
+2026-12-28 13:56:34 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=123 finish=stop elapsed=2.3s
+2026-12-28 13:56:40 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=344 finish=stop elapsed=6.4s
+2026-12-28 14:01:46 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8084
+2026-12-28 14:58:48 llama-server を起動（PID 29596、この処理が持ち主）
+2026-12-28 14:58:57 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=439 finish=stop elapsed=9.1s
+2026-12-28 14:59:09 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=649 finish=stop elapsed=12.1s
+2026-12-28 14:59:09 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8084
+2026-12-28 14:59:54 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1451 elapsed=44.5s
+2026-12-28 15:00:23 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1502 elapsed=29.0s
+2026-12-28 15:01:04 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1650 elapsed=33.5s
+2026-12-28 15:01:46 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=2115 elapsed=41.4s
+2026-12-28 15:11:12 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=317 elapsed=11.7s
+2026-12-28 15:11:32 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=9 elapsed=19.8s
+2026-12-28 15:11:54 llama-server を起動（PID 7592、この処理が持ち主）
+2026-12-28 15:12:44 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=2700 finish=length elapsed=49.7s
+2026-12-28 15:13:34 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=500 elapsed=49.6s error={"error":{"code":500,"message":"The model produced output that does not match the expected peg-nativ
+2026-12-28 15:13:34 [aie] llama-server で失敗 → そのまま失敗にする: RuntimeError: llama-server 500: {"error":{"code":500,"message":"The model produced output that does not match the expected peg-native format","type":"server_error"}}
+2026-12-28 15:14:23 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=2700 finish=length elapsed=49.5s
+2026-12-28 15:15:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=500 elapsed=49.4s error={"error":{"code":500,"message":"The model produced output that does not match the expected peg-nativ
+2026-12-28 15:15:13 [aie] llama-server で失敗 → そのまま失敗にする: RuntimeError: llama-server 500: {"error":{"code":500,"message":"The model produced output that does not match the expected peg-native format","type":"server_error"}}
+2026-12-28 15:15:13 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8084
+2026-12-28 15:15:20 llama-server を起動（PID 30060、この処理が持ち主）
+2026-12-28 15:16:10 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=2700 finish=length elapsed=50.1s
+2026-12-28 15:16:11 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8084
+2026-12-28 15:16:13 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=2.5s
+2026-12-28 15:16:20 llama-server を起動（PID 33864、この処理が持ち主）
+2026-12-28 15:16:52 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1637 finish=stop elapsed=32.1s
+2026-12-28 15:16:52 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8084
+2026-12-28 15:16:54 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=2.4s
+2026-12-28 15:17:19 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=484 elapsed=25.0s
+2026-12-28 15:17:39 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=12 elapsed=19.9s
+2026-12-28 15:18:01 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=290 elapsed=21.5s
+2026-12-28 15:18:20 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=19.5s
+2026-12-28 15:18:43 llama-server を起動（PID 21432、この処理が持ち主）
+2026-12-28 15:19:35 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=2700 finish=length elapsed=52.9s
+2026-12-28 15:20:28 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=500 elapsed=52.5s error={"error":{"code":500,"message":"The model produced output that does not match the expected peg-nativ
+2026-12-28 15:20:28 [aie] llama-server で失敗 → そのまま失敗にする: RuntimeError: llama-server 500: {"error":{"code":500,"message":"The model produced output that does not match the expected peg-native format","type":"server_error"}}
+2026-12-28 15:21:20 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=2700 finish=length elapsed=52.3s
+2026-12-28 15:21:52 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1600 finish=stop elapsed=31.8s
+2026-12-28 15:22:09 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=864 finish=stop elapsed=16.9s
+2026-12-28 15:22:09 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8084
+2026-12-28 15:22:12 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=2.5s
+2026-12-28 15:22:20 llama-server を起動（PID 32220、この処理が持ち主）
+2026-12-28 15:25:03 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8084
+2026-12-28 15:25:22 llama-server を起動（PID 26100、この処理が持ち主）
+2026-12-28 15:25:52 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1626 finish=stop elapsed=29.5s
+2026-12-28 15:26:39 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=2594 finish=stop elapsed=47.5s
+2026-12-28 15:27:10 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1685 finish=stop elapsed=30.7s
+2026-12-28 15:27:10 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8084
+2026-12-28 15:27:34 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=456 elapsed=23.4s
+2026-12-28 15:27:54 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=19.8s
+2026-12-28 15:28:16 llama-server を起動（PID 6532、この処理が持ち主）
+2026-12-28 15:28:49 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1687 finish=stop elapsed=32.7s
+2026-12-28 15:29:42 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=2700 finish=length elapsed=52.6s
+2026-12-28 15:30:34 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=2700 finish=length elapsed=52.4s
+2026-12-28 15:31:09 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1794 finish=stop elapsed=34.5s
+2026-12-28 15:31:38 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1515 finish=stop elapsed=29.6s
+2026-12-28 15:32:17 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1942 finish=stop elapsed=38.8s
+2026-12-28 15:32:17 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8084
+2026-12-28 15:32:20 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=9 elapsed=2.5s
+2026-12-28 15:32:27 llama-server を起動（PID 7804、この処理が持ち主）
+2026-12-28 15:33:01 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1675 finish=stop elapsed=33.4s
+2026-12-28 15:33:01 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8084
+2026-12-28 15:33:04 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=2.5s
+2026-12-28 15:33:11 llama-server を起動（PID 28720、この処理が持ち主）
+2026-12-28 15:33:47 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1788 finish=stop elapsed=35.9s
+2026-12-28 15:33:47 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8084
+2026-12-28 15:34:05 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=9 elapsed=17.5s
+2026-12-28 15:34:45 llama-server を起動（PID 18096、この処理が持ち主）
+2026-12-28 15:34:55 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=511 finish=stop elapsed=9.3s
+2026-12-28 15:35:06 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=609 finish=stop elapsed=10.9s
+2026-12-28 15:35:24 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1009 finish=stop elapsed=18.0s
+2026-12-28 15:35:27 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=154 finish=stop elapsed=2.9s
+2026-12-28 15:35:53 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1439 finish=stop elapsed=26.1s
+2026-12-28 15:35:57 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=226 finish=stop elapsed=4.2s
+2026-12-28 15:35:57 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8084
+2026-12-28 15:36:09 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=562 elapsed=12.2s
+2026-12-28 15:36:20 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=426 elapsed=10.3s
+2026-12-28 15:36:32 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=1136 elapsed=11.8s
+2026-12-28 15:36:38 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=256 elapsed=6.3s
+2026-12-28 15:36:45 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=326 elapsed=7.5s
+2026-12-28 15:36:50 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=121 elapsed=4.3s
+2026-12-28 16:31:06 llama-server を起動（PID 32404、この処理が持ち主）
+2026-12-28 16:31:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=318 finish=stop elapsed=6.2s
+2026-12-28 16:31:13 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8084
+2026-12-28 16:31:25 llama-server を起動（PID 34248、この処理が持ち主）
+2026-12-28 16:31:31 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=279 finish=stop elapsed=5.3s
+2026-12-28 16:31:35 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=231 finish=stop elapsed=4.5s
+2026-12-28 16:31:40 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=222 finish=stop elapsed=4.4s
+2026-12-28 16:31:42 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=126 finish=stop elapsed=2.5s
+2026-12-28 16:31:47 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=223 finish=stop elapsed=4.4s
+2026-12-28 16:31:50 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=154 finish=stop elapsed=3.1s
+2026-12-28 16:31:58 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=474 finish=stop elapsed=8.6s
+2026-12-28 16:32:08 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=467 finish=stop elapsed=9.1s
+2026-12-28 16:32:18 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=551 finish=stop elapsed=10.4s
+2026-12-28 16:32:28 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=553 finish=stop elapsed=10.0s
+2026-12-28 16:32:37 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=448 finish=stop elapsed=8.9s
+2026-12-28 16:32:48 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=573 finish=stop elapsed=10.8s
+2026-12-28 16:32:57 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=521 finish=stop elapsed=9.4s
+2026-12-28 16:33:07 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=492 finish=stop elapsed=9.7s
+2026-12-28 16:33:16 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=483 finish=stop elapsed=9.2s
+2026-12-28 16:33:26 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=572 finish=stop elapsed=10.3s
+2026-12-28 16:33:35 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=457 finish=stop elapsed=9.0s
+2026-12-28 16:33:48 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=647 finish=stop elapsed=12.2s
+2026-12-28 16:33:56 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=445 finish=stop elapsed=8.1s
+2026-12-28 16:34:03 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=364 finish=stop elapsed=7.3s
+2026-12-28 16:34:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=535 finish=stop elapsed=10.2s
+2026-12-28 16:34:17 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=172 finish=stop elapsed=3.8s
+2026-12-28 16:34:26 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=474 finish=stop elapsed=8.6s
+2026-12-28 16:34:39 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=667 finish=stop elapsed=12.9s
+2026-12-28 16:34:47 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=442 finish=stop elapsed=8.6s
+2026-12-28 16:34:54 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=385 finish=stop elapsed=7.1s
+2026-12-28 16:35:03 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=417 finish=stop elapsed=8.4s
+2026-12-28 16:35:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=522 finish=stop elapsed=9.8s
+2026-12-28 16:35:18 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=244 finish=stop elapsed=5.2s
+2026-12-28 16:35:24 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=323 finish=stop elapsed=6.1s
+2026-12-28 16:35:34 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=497 finish=stop elapsed=9.7s
+2026-12-28 16:35:46 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=652 finish=stop elapsed=12.4s
+2026-12-28 16:35:54 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=448 finish=stop elapsed=8.2s
+2026-12-28 16:36:03 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=436 finish=stop elapsed=8.7s
+2026-12-28 16:36:10 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=365 finish=stop elapsed=7.1s
+2026-12-28 16:36:15 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=250 finish=stop elapsed=5.2s
+2026-12-28 16:36:23 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=419 finish=stop elapsed=7.7s
+2026-12-28 16:36:33 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=486 finish=stop elapsed=9.6s
+2026-12-28 16:36:50 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=901 finish=stop elapsed=17.0s
+2026-12-28 16:36:56 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=333 finish=stop elapsed=6.8s
+2026-12-28 16:37:03 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=343 finish=stop elapsed=6.9s
+2026-12-28 16:37:18 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=787 finish=stop elapsed=14.5s
+2026-12-28 16:37:28 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=526 finish=stop elapsed=10.7s
+2026-12-28 16:37:39 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=535 finish=stop elapsed=10.7s
+2026-12-28 16:37:47 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=441 finish=stop elapsed=8.1s
+2026-12-28 16:37:59 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=518 finish=stop elapsed=11.5s
+2026-12-28 16:38:10 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=591 finish=stop elapsed=11.3s
+2026-12-28 16:38:26 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=877 finish=stop elapsed=15.9s
+2026-12-28 16:38:34 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=367 finish=stop elapsed=7.5s
+2026-12-28 16:38:41 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=375 finish=stop elapsed=7.4s
+2026-12-28 16:38:50 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=472 finish=stop elapsed=8.6s
+2026-12-28 16:39:01 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=603 finish=stop elapsed=11.8s
+2026-12-28 16:39:16 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=786 finish=stop elapsed=14.9s
+2026-12-28 16:39:20 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=159 finish=stop elapsed=3.4s
+2026-12-28 16:39:27 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=412 finish=stop elapsed=7.5s
+2026-12-28 16:39:36 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=447 finish=stop elapsed=8.8s
+2026-12-28 16:39:46 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=521 finish=stop elapsed=9.8s
+2026-12-28 16:39:55 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=492 finish=stop elapsed=9.0s
+2026-12-28 16:40:05 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=490 finish=stop elapsed=9.7s
+2026-12-28 16:40:13 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=428 finish=stop elapsed=8.1s
+2026-12-28 16:40:18 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=267 finish=stop elapsed=5.6s
+2026-12-28 16:40:29 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=579 finish=stop elapsed=10.5s
+2026-12-28 16:40:39 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=487 finish=stop elapsed=9.6s
+2026-12-28 16:40:48 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=500 finish=stop elapsed=9.5s
+2026-12-28 16:40:59 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=618 finish=stop elapsed=11.2s
+2026-12-28 16:41:09 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=477 finish=stop elapsed=9.6s
+2026-12-28 16:41:18 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=488 finish=stop elapsed=9.4s
+2026-12-28 16:41:28 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=524 finish=stop elapsed=9.5s
+2026-12-28 16:41:36 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=394 finish=stop elapsed=7.9s
+2026-12-28 16:41:45 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=505 finish=stop elapsed=9.6s
+2026-12-28 16:41:57 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=665 finish=stop elapsed=12.0s
+2026-12-28 16:42:07 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=471 finish=stop elapsed=9.5s
+2026-12-28 16:42:14 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=350 finish=stop elapsed=6.9s
+2026-12-28 16:42:25 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=587 finish=stop elapsed=10.7s
+2026-12-28 16:42:35 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=531 finish=stop elapsed=10.5s
+2026-12-28 16:42:44 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=467 finish=stop elapsed=9.0s
+2026-12-28 16:42:48 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=194 finish=stop elapsed=4.2s
+2026-12-28 16:42:57 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=489 finish=stop elapsed=9.0s
+2026-12-28 16:43:08 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=535 finish=stop elapsed=10.4s
+2026-12-28 16:43:19 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=587 finish=stop elapsed=11.0s
+2026-12-28 16:43:24 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=239 finish=stop elapsed=5.1s
+2026-12-28 16:43:34 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=525 finish=stop elapsed=9.6s
+2026-12-28 16:43:45 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=572 finish=stop elapsed=11.3s
+2026-12-28 16:43:50 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=279 finish=stop elapsed=5.6s
+2026-12-28 16:43:57 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=304 finish=stop elapsed=6.2s
+2026-12-28 16:44:04 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=423 finish=stop elapsed=7.7s
+2026-12-28 16:44:14 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=465 finish=stop elapsed=9.2s
+2026-12-28 16:44:22 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=456 finish=stop elapsed=8.7s
+2026-12-28 16:44:29 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=357 finish=stop elapsed=7.0s
+2026-12-28 16:44:37 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=392 finish=stop elapsed=7.8s
+2026-12-28 16:44:46 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=295 finish=stop elapsed=8.9s
+2026-12-28 16:44:46 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8084
+2026-12-28 17:12:39 llama-server を起動（PID 21180、この処理が持ち主）
+2026-12-28 17:13:00 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=915 finish=stop elapsed=21.0s
+2026-12-28 17:14:10 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8083
+2026-12-28 17:14:23 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=50 elapsed=12.6s
+2026-12-28 17:15:11 llama-server を起動（PID 16640、この処理が持ち主）
+2026-12-28 17:15:12 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=63 finish=stop elapsed=1.2s
+2026-12-28 17:15:15 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=44 elapsed=2.5s
+2026-12-28 17:15:27 [REQ] model=qwen2.5:3b → ollama status=200 tokens=73 elapsed=12.6s
+2026-12-28 17:15:34 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=54 elapsed=7.2s
+2026-12-28 17:15:58 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=270 elapsed=23.8s
+2026-12-28 17:16:06 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=93 elapsed=7.5s
+2026-12-28 17:16:39 llama-server を起動（PID 15076、この処理が持ち主）
+2026-12-28 17:17:25 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=175 finish=stop elapsed=45.8s
+2026-12-28 17:17:25 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8082
+2026-12-28 17:17:28 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=103 elapsed=3.1s
+2026-12-28 17:17:54 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=160 elapsed=25.6s
+2026-12-28 17:18:06 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=57 elapsed=12.2s
+2026-12-28 17:18:15 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=109 elapsed=9.1s
+2026-12-28 17:18:23 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=66 elapsed=7.7s
+2026-12-28 17:18:45 llama-server を起動（PID 30436、この処理が持ち主）
+2026-12-28 17:18:59 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=605 finish=stop elapsed=14.2s
+2026-12-28 17:18:59 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8084
+2026-12-28 17:19:02 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=53 elapsed=2.7s
+2026-12-28 17:20:09 [REQ] model=qwen3:14b → ollama status=200 tokens=137 elapsed=67.4s
+2026-12-28 17:20:15 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8081
+2026-12-28 17:20:24 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=104 elapsed=14.5s
+2026-12-28 17:21:01 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=70 elapsed=36.9s
+2026-12-28 17:21:14 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=141 elapsed=12.7s
+2026-12-28 17:21:38 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=119 elapsed=23.9s
+2026-12-28 17:21:45 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=55 elapsed=7.8s
+2026-12-28 17:22:04 [REQ] model=llamacpp:c30276f7dffec93a536d283e15088990454b8d21cf180a3d6eea4959e4147291 → ollama status=200 tokens=104 elapsed=18.5s
+2026-12-28 17:22:12 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=123 elapsed=8.2s
+2026-12-28 17:22:45 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=81 elapsed=32.6s
+2026-12-28 17:22:53 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=80 elapsed=7.9s
+2026-12-28 17:23:14 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=74 elapsed=21.7s
+2026-12-28 17:23:22 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=56 elapsed=7.6s
+2026-12-28 17:24:03 llama-server を起動（PID 25088、この処理が持ち主）
+2026-12-28 17:24:04 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=63 finish=stop elapsed=1.4s
+2026-12-28 17:24:27 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=301 elapsed=23.3s
+2026-12-28 17:27:11 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-12-28 18:01:22 llama-server を起動（PID 33336、この処理が持ち主）
+2026-12-28 18:01:23 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=50 finish=stop elapsed=0.6s
+2026-12-28 18:02:09 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=33.5s
+2026-12-28 18:02:25 [REQ] model=qwen3:14b → ollama status=200 tokens=123 elapsed=16.4s
+2026-12-28 18:03:00 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=108 elapsed=22.2s
+2026-12-28 18:03:36 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=131 elapsed=23.1s
+2026-12-28 18:04:41 llama-server を起動（PID 4488、この処理が持ち主）
+2026-12-28 18:05:15 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=126 finish=stop elapsed=34.5s
+2026-12-28 18:05:29 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8082
+2026-12-28 18:05:55 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=1475 elapsed=25.1s
+2026-12-28 18:06:01 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-12-28 21:00:56 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=174 elapsed=25.7s
+2026-12-28 21:01:10 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=122 elapsed=13.7s
+2026-12-28 21:01:58 llama-server を起動（PID 30580、この処理が持ち主）
+2026-12-28 21:01:59 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=63 finish=stop elapsed=1.4s
+2026-12-28 21:02:04 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=25 elapsed=2.5s
+2026-12-28 21:02:16 [REQ] model=qwen2.5:3b → ollama status=200 tokens=75 elapsed=12.8s
+2026-12-28 21:02:30 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=85 elapsed=11.8s
+2026-12-28 21:02:55 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=271 elapsed=24.9s
+2026-12-28 21:03:10 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=71 elapsed=13.4s
+2026-12-28 21:07:35 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8081
+2026-12-28 21:08:36 [granite] llama-server で失敗 → Ollamaに戻して続ける: ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '既存の接続はリモート ホストに強制的に切断されました。', None, 10054, None))
+2026-12-28 21:09:01 [REQ] model=granite-code:8b → ollama status=200 tokens=686 elapsed=24.9s
+2026-12-28 21:09:15 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=52 elapsed=11.9s
+2026-12-28 21:09:40 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=186 elapsed=25.0s
+2026-12-28 21:09:51 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=38 elapsed=8.6s
+2026-12-28 21:10:00 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=134 elapsed=9.3s
+2026-12-28 21:10:10 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=76 elapsed=7.8s
+2026-12-28 21:10:34 llama-server を起動（PID 17492、この処理が持ち主）
+2026-12-28 21:10:58 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=1024 finish=stop elapsed=23.5s
+2026-12-28 21:11:00 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8084
+2026-12-28 21:11:04 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=152 elapsed=3.3s
+2026-12-28 21:11:53 [REQ] model=qwen3:14b → ollama status=200 tokens=163 elapsed=49.4s
+2026-12-28 21:12:08 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=127 elapsed=12.9s
+2026-12-28 21:12:46 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=77 elapsed=38.5s
+2026-12-28 21:13:02 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=110 elapsed=13.3s
+2026-12-28 21:13:27 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=127 elapsed=24.9s
+2026-12-28 21:13:37 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=116 elapsed=8.1s
+2026-12-28 21:13:56 [REQ] model=llamacpp:c30276f7dffec93a536d283e15088990454b8d21cf180a3d6eea4959e4147291 → ollama status=200 tokens=127 elapsed=19.3s
+2026-12-28 21:14:06 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=92 elapsed=7.9s
+2026-12-28 21:14:45 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=66 elapsed=39.3s
+2026-12-28 21:14:56 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=53 elapsed=8.1s
+2026-12-28 21:15:18 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=73 elapsed=22.4s
+2026-12-28 21:15:43 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=310 elapsed=24.0s
+2026-12-28 21:15:57 [REQ] model=qwen2.5:3b → ollama status=200 tokens=95 elapsed=12.3s
+2026-12-28 21:16:30 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=33.3s
+2026-12-28 21:17:27 [REQ] model=qwen3:14b → ollama status=200 tokens=44 elapsed=56.2s
+2026-12-28 21:17:41 [REQ] model=qwen2.5:3b → ollama status=200 tokens=71 elapsed=14.5s
+2026-12-28 21:18:15 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=33.2s
+2026-12-28 21:19:31 [REQ] model=qwen3:14b → ollama status=200 tokens=24 elapsed=76.5s
+2026-12-28 21:19:43 [REQ] model=qwen2.5:3b → ollama status=200 tokens=47 elapsed=12.3s
+2026-12-28 21:20:16 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.7s
+2026-12-28 21:21:50 [REQ] model=qwen3:14b → ollama status=200 tokens=32 elapsed=94.1s
+2026-12-28 21:22:03 [REQ] model=qwen2.5:3b → ollama status=200 tokens=60 elapsed=12.3s
+2026-12-28 21:22:36 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=33.3s
+2026-12-28 21:24:01 [REQ] model=qwen3:14b → ollama status=200 tokens=32 elapsed=85.3s
+2026-12-28 21:24:14 [REQ] model=qwen2.5:3b → ollama status=200 tokens=43 elapsed=12.3s
+2026-12-28 21:24:46 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.5s
+2026-12-28 21:25:19 [REQ] model=qwen3:14b → ollama status=200 tokens=38 elapsed=32.9s
+2026-12-28 21:25:32 [REQ] model=qwen2.5:3b → ollama status=200 tokens=43 elapsed=12.3s
+2026-12-28 21:26:04 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.4s
+2026-12-28 21:26:35 [REQ] model=qwen3:14b → ollama status=200 tokens=36 elapsed=30.4s
+2026-12-28 21:26:47 [REQ] model=qwen2.5:3b → ollama status=200 tokens=43 elapsed=12.1s
+2026-12-28 21:27:20 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.7s
+2026-12-28 21:27:31 [REQ] model=qwen3:14b → ollama status=200 tokens=42 elapsed=11.5s
+2026-12-28 21:27:44 [REQ] model=qwen2.5:3b → ollama status=200 tokens=76 elapsed=12.8s
+2026-12-28 21:28:17 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.6s
+2026-12-28 21:28:54 [REQ] model=qwen3:14b → ollama status=200 tokens=55 elapsed=36.7s
+2026-12-28 21:29:06 [REQ] model=qwen2.5:3b → ollama status=200 tokens=43 elapsed=12.1s
+2026-12-28 21:29:38 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.5s
+2026-12-28 21:30:35 [REQ] model=qwen3:14b → ollama status=200 tokens=16 elapsed=56.4s
+2026-12-28 21:30:47 [REQ] model=qwen2.5:3b → ollama status=200 tokens=41 elapsed=11.8s
+2026-12-28 21:31:20 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.7s
+2026-12-28 21:31:35 [REQ] model=qwen3:14b → ollama status=200 tokens=31 elapsed=15.8s
+2026-12-28 21:31:48 [REQ] model=qwen2.5:3b → ollama status=200 tokens=50 elapsed=12.6s
+2026-12-28 21:32:21 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.8s
+2026-12-28 21:32:56 [REQ] model=qwen3:14b → ollama status=200 tokens=31 elapsed=35.3s
+2026-12-28 21:33:08 [REQ] model=qwen2.5:3b → ollama status=200 tokens=46 elapsed=12.1s
+2026-12-28 21:33:44 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=35.2s
+2026-12-28 21:34:00 [REQ] model=qwen3:14b → ollama status=200 tokens=19 elapsed=16.3s
+2026-12-28 21:34:12 [REQ] model=qwen2.5:3b → ollama status=200 tokens=52 elapsed=12.2s
+2026-12-28 21:34:15 [REQ] model=qwen2.5:3b → ollama status=200 tokens=81 elapsed=3.0s
+2026-12-28 21:34:50 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=33.0s
+2026-12-28 21:35:25 [REQ] model=qwen3:14b → ollama status=200 tokens=18 elapsed=35.1s
+2026-12-28 21:35:47 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=38 elapsed=21.0s
+2026-12-28 21:36:12 llama-server を起動（PID 31292、この処理が持ち主）
+2026-12-28 21:36:18 [REQ] model=llm-jp-4.2-8b-thinking:q4_k_m → llama-server(aie/愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）) status=200 tokens=260 finish=stop elapsed=5.7s
+2026-12-28 21:36:19 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8084

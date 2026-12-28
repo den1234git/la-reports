@@ -8,7 +8,7 @@
     "granite": "granite-code:8b",
     "lfm_jp": "qwen2.5-coder:3b",
     "lfm_8b": "hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M",
-    "llama3_1": "llama3.1:8b",
+    "llama3_1": "llm-jp-4.2-8b-thinking:q4_k_m",
     "qwen3": "qwen3:14b",
     "qwen_coder_14b": "qwen2.5-coder:14b",
     "sougoshitsumon": "sougoshitsumon:latest",
@@ -108,11 +108,45 @@
       "start_timeout_sec": 300,
       "fallback_to_ollama": false,
       "think_tokens": 2048
+    },
+    "aie": {
+      "enabled": true,
+      "type": "llama_server",
+      "label": "愛慧の頭 = LLM-jp-4.2 8B thinking（公式GGUF Q4_K_M、llama.cpp b12716）",
+      "match_model": "llm-jp-4.2-8b-thinking:q4_k_m",
+      "ollama_model": "llm-jp-4.2-8b-thinking:q4_k_m",
+      "url": "http://127.0.0.1:8084",
+      "exe": "F:\\llama_cpp\\llama-server.exe",
+      "model_path": "F:\\llm_jp\\models\\llm-jp-4.2-8b-thinking-Q4_K_M.gguf",
+      "args": [
+        "-c",
+        "12288",
+        "-np",
+        "1",
+        "--jinja",
+        "-ngl",
+        "99",
+        "--reasoning-effort",
+        "medium",
+        "--reasoning-budget",
+        "1500"
+      ],
+      "pid_file": "llmjp_server.pid",
+      "owner_file": "llmjp_server.owner",
+      "server_log": "llmjp_server.log",
+      "start_timeout_sec": 240,
+      "fallback_to_ollama": false,
+      "sampling": {
+        "thinking_budget_tokens": 1500
+      },
+      "think_tokens": 1500,
+      "stop_when_other_called": true
     }
   },
   "ollama_no_think": [
     "nanbeige/Nanbeige4.3-3B:q6_k"
   ],
   "ollama_no_think_note": "考えを切る設定をモデルファイルで持てない頭。Ollama へ直通するとき llm_backend が think:false を付ける（蒼電の新しい頭 Nanbeige4.3-3B、2026-12-11）",
-  "souden_note": "蒼電（役 llama3_2）の頭を 2026-12-11 に Nanbeige4.3-3B（Q6_K、公式 nanbeige/ 名前空間）へ。旧頭 llama3.2:3b は消していない。戻すなら models.llama3_2 を llama3.2:3b に、app.py・exam34_weekly.py・free_memo.py・kansou_relay.py・kioku_daily.py の蒼電の行も戻す（各 .bak_20261211_nanbeige あり）"
+  "souden_note": "蒼電（役 llama3_2）の頭を 2026-12-11 に Nanbeige4.3-3B（Q6_K、公式 nanbeige/ 名前空間）へ。旧頭 llama3.2:3b は消していない。戻すなら models.llama3_2 を llama3.2:3b に、app.py・exam34_weekly.py・free_memo.py・kansou_relay.py・kioku_daily.py の蒼電の行も戻す（各 .bak_20261211_nanbeige あり）",
+  "aie_note": "愛慧（役 llama3_1）の頭を 2026-12-28 に LLM-jp-4.2 8B（公式GGUF Q4_K_M）へ。旧頭 llama3.1:8b は消していない（巌の地震予想などでも使用中）。戻すなら models.llama3_1 を llama3.1:8b に、app.py・exam34_weekly.py・free_memo.py・kansou_relay.py・kioku_daily.py・village_pairs.py の愛慧の行も戻す（各 .bak_20261228_llmjp あり）"
 }
