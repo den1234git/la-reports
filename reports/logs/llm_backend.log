@@ -17681,3 +17681,353 @@
 2026-12-27 21:34:59 [REQ] model=qwen3:14b → ollama status=200 tokens=46 elapsed=14.3s
 2026-12-27 21:35:21 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=33 elapsed=20.9s
 2026-12-27 21:35:42 [REQ] model=llama3.1:8b → ollama status=200 tokens=36 elapsed=20.9s
+2026-12-28 03:00:29 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=74 elapsed=19.3s
+2026-12-28 03:06:20 [REQ] model=qwen3:14b → ollama status=200 tokens=29 elapsed=48.3s
+2026-12-28 03:10:46 [REQ] model=llama3.1:8b → ollama status=200 tokens=319 elapsed=25.2s
+2026-12-28 03:15:42 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=6 elapsed=32.3s
+2026-12-28 03:50:58 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=6 elapsed=20.7s
+2026-12-28 03:51:18 [REQ] model=gemma3:4b → ollama status=200 tokens=30 elapsed=19.2s
+2026-12-28 03:51:31 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=5 elapsed=11.8s
+2026-12-28 03:51:43 [REQ] model=qwen2.5:3b → ollama status=200 tokens=69 elapsed=11.9s
+2026-12-28 03:52:08 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=419 elapsed=24.3s
+2026-12-28 03:52:59 llama-server を起動（PID 26352、この処理が持ち主）
+2026-12-28 03:53:00 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=43 finish=stop elapsed=0.8s
+2026-12-28 03:53:01 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-12-28 03:53:28 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=3269 elapsed=26.6s
+2026-12-28 03:53:52 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=172 elapsed=23.2s
+2026-12-28 03:54:29 llama-server を起動（PID 25364、この処理が持ち主）
+2026-12-28 03:55:09 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=256 finish=stop elapsed=40.4s
+2026-12-28 03:55:10 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8082
+2026-12-28 03:55:43 llama-server を起動（PID 17708、この処理が持ち主）
+2026-12-28 03:56:32 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=2112 finish=stop elapsed=48.9s
+2026-12-28 03:56:32 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8083
+2026-12-28 04:07:24 [REQ] model=qwen2.5:3b → ollama status=200 tokens=172 elapsed=12.0s
+2026-12-28 04:18:10 [REQ] model=qwen3:14b → ollama status=200 tokens=79 elapsed=45.1s
+2026-12-28 05:00:27 [REQ] model=llama3.1:8b → ollama status=200 tokens=83 elapsed=20.6s
+2026-12-28 05:00:45 [REQ] model=gemma3:4b → ollama status=200 tokens=71 elapsed=18.2s
+2026-12-28 05:01:06 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=65 elapsed=21.1s
+2026-12-28 05:01:29 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=124 elapsed=22.9s
+2026-12-28 05:01:42 [REQ] model=qwen2.5:3b → ollama status=200 tokens=225 elapsed=13.0s
+2026-12-28 05:01:55 [REQ] model=llama3.2:3b → ollama status=200 tokens=101 elapsed=13.2s
+2026-12-28 05:09:18 [REQ] model=qwen3:14b → ollama status=200 tokens=208 elapsed=50.3s
+2026-12-28 05:13:42 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=52 elapsed=13.0s
+2026-12-28 05:14:31 llama-server を起動（PID 23404、この処理が持ち主）
+2026-12-28 05:14:32 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=65 finish=stop elapsed=1.5s
+2026-12-28 05:14:35 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=56 elapsed=2.6s
+2026-12-28 05:14:47 [REQ] model=qwen2.5:3b → ollama status=200 tokens=75 elapsed=12.6s
+2026-12-28 05:14:55 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=118 elapsed=7.6s
+2026-12-28 05:15:20 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=259 elapsed=24.4s
+2026-12-28 05:15:32 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=139 elapsed=12.1s
+2026-12-28 05:16:18 llama-server を起動（PID 2296、この処理が持ち主）
+2026-12-28 05:17:26 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=332 finish=stop elapsed=68.5s
+2026-12-28 05:17:26 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8082
+2026-12-28 05:17:30 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=193 elapsed=3.5s
+2026-12-28 05:17:55 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=131 elapsed=24.9s
+2026-12-28 05:18:07 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=38 elapsed=12.3s
+2026-12-28 05:18:16 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=132 elapsed=9.1s
+2026-12-28 05:18:24 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=101 elapsed=7.8s
+2026-12-28 05:18:48 [REQ] model=llama3.1:8b → ollama status=200 tokens=79 elapsed=23.5s
+2026-12-28 05:18:59 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=61 elapsed=11.9s
+2026-12-28 05:19:48 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8081
+2026-12-28 05:20:16 [REQ] model=qwen3:14b → ollama status=200 tokens=136 elapsed=76.5s
+2026-12-28 05:20:30 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=53 elapsed=13.5s
+2026-12-28 05:21:07 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=75 elapsed=37.9s
+2026-12-28 05:21:21 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=104 elapsed=13.2s
+2026-12-28 05:21:45 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=122 elapsed=24.8s
+2026-12-28 05:21:53 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=60 elapsed=7.4s
+2026-12-28 05:22:12 [REQ] model=llamacpp:c30276f7dffec93a536d283e15088990454b8d21cf180a3d6eea4959e4147291 → ollama status=200 tokens=79 elapsed=19.1s
+2026-12-28 05:22:20 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=117 elapsed=8.1s
+2026-12-28 05:22:48 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=66 elapsed=28.0s
+2026-12-28 05:22:56 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=44 elapsed=7.6s
+2026-12-28 05:23:18 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=72 elapsed=21.9s
+2026-12-28 05:23:25 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=31 elapsed=7.3s
+2026-12-28 05:24:13 llama-server を起動（PID 25400、この処理が持ち主）
+2026-12-28 05:24:14 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=64 finish=stop elapsed=1.2s
+2026-12-28 05:24:40 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=435 elapsed=26.4s
+2026-12-28 05:27:14 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-12-28 06:00:46 [REQ] model=qwen3:14b → ollama status=200 tokens=68 elapsed=40.9s
+2026-12-28 09:00:31 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=47 elapsed=10.8s
+2026-12-28 09:01:01 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=77 elapsed=2.8s
+2026-12-28 09:02:23 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=47 elapsed=2.5s
+2026-12-28 09:02:32 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=74 elapsed=2.8s
+2026-12-28 09:02:37 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=37 elapsed=2.5s
+2026-12-28 09:02:48 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=106 elapsed=2.9s
+2026-12-28 09:02:53 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=50 elapsed=2.6s
+2026-12-28 09:03:06 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=74 elapsed=2.7s
+2026-12-28 09:03:11 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=76 elapsed=2.7s
+2026-12-28 09:03:31 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=49 elapsed=2.7s
+2026-12-28 09:03:36 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=65 elapsed=2.6s
+2026-12-28 09:03:56 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=105 elapsed=2.9s
+2026-12-28 09:04:01 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=53 elapsed=2.6s
+2026-12-28 09:04:25 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=83 elapsed=2.8s
+2026-12-28 09:04:30 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=49 elapsed=2.5s
+2026-12-28 09:04:58 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=100 elapsed=3.0s
+2026-12-28 09:05:03 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=68 elapsed=2.6s
+2026-12-28 09:05:10 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=116 elapsed=2.8s
+2026-12-28 09:05:15 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=68 elapsed=2.5s
+2026-12-28 09:05:21 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=138 elapsed=3.0s
+2026-12-28 09:05:26 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=78 elapsed=2.6s
+2026-12-28 09:05:32 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=65 elapsed=2.7s
+2026-12-28 09:05:37 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=71 elapsed=2.5s
+2026-12-28 09:05:43 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=188 elapsed=3.2s
+2026-12-28 09:05:48 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=41 elapsed=2.5s
+2026-12-28 09:05:56 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=188 elapsed=3.4s
+2026-12-28 09:06:01 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=70 elapsed=2.5s
+2026-12-28 09:06:08 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=127 elapsed=2.8s
+2026-12-28 09:06:13 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=59 elapsed=2.5s
+2026-12-28 09:06:18 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=61 elapsed=2.5s
+2026-12-28 09:06:23 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=64 elapsed=2.5s
+2026-12-28 09:06:29 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=321 elapsed=2.9s
+2026-12-28 09:06:34 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=67 elapsed=2.7s
+2026-12-28 09:06:41 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=75 elapsed=2.7s
+2026-12-28 09:06:46 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=73 elapsed=2.5s
+2026-12-28 09:06:52 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=138 elapsed=3.0s
+2026-12-28 09:06:57 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=54 elapsed=2.7s
+2026-12-28 09:07:19 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=103 elapsed=3.0s
+2026-12-28 09:07:24 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=76 elapsed=2.5s
+2026-12-28 09:07:30 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=56 elapsed=2.6s
+2026-12-28 09:07:58 [REQ] model=llama3.1:8b → ollama status=200 tokens=54 elapsed=20.7s
+2026-12-28 09:08:18 [REQ] model=llama3.1:8b → ollama status=200 tokens=84 elapsed=3.5s
+2026-12-28 09:08:24 [REQ] model=llama3.1:8b → ollama status=200 tokens=53 elapsed=2.9s
+2026-12-28 09:08:53 [REQ] model=llama3.1:8b → ollama status=200 tokens=81 elapsed=3.7s
+2026-12-28 09:08:59 [REQ] model=llama3.1:8b → ollama status=200 tokens=54 elapsed=2.8s
+2026-12-28 09:09:29 [REQ] model=llama3.1:8b → ollama status=200 tokens=77 elapsed=3.5s
+2026-12-28 09:09:34 [REQ] model=llama3.1:8b → ollama status=200 tokens=59 elapsed=2.9s
+2026-12-28 09:09:44 [REQ] model=llama3.1:8b → ollama status=200 tokens=130 elapsed=3.9s
+2026-12-28 09:09:49 [REQ] model=llama3.1:8b → ollama status=200 tokens=49 elapsed=2.9s
+2026-12-28 09:10:19 [REQ] model=llama3.1:8b → ollama status=200 tokens=69 elapsed=3.3s
+2026-12-28 09:10:24 [REQ] model=llama3.1:8b → ollama status=200 tokens=63 elapsed=3.0s
+2026-12-28 09:10:47 [REQ] model=llama3.1:8b → ollama status=200 tokens=52 elapsed=3.1s
+2026-12-28 09:10:52 [REQ] model=llama3.1:8b → ollama status=200 tokens=68 elapsed=3.1s
+2026-12-28 09:11:21 [REQ] model=llama3.1:8b → ollama status=200 tokens=81 elapsed=3.2s
+2026-12-28 09:11:26 [REQ] model=llama3.1:8b → ollama status=200 tokens=47 elapsed=2.9s
+2026-12-28 09:11:48 [REQ] model=llama3.1:8b → ollama status=200 tokens=70 elapsed=3.4s
+2026-12-28 09:11:54 [REQ] model=llama3.1:8b → ollama status=200 tokens=58 elapsed=3.0s
+2026-12-28 09:12:16 [REQ] model=llama3.1:8b → ollama status=200 tokens=45 elapsed=3.0s
+2026-12-28 09:12:21 [REQ] model=llama3.1:8b → ollama status=200 tokens=52 elapsed=2.9s
+2026-12-28 09:12:51 [REQ] model=llama3.1:8b → ollama status=200 tokens=103 elapsed=3.8s
+2026-12-28 09:12:57 [REQ] model=llama3.1:8b → ollama status=200 tokens=53 elapsed=2.9s
+2026-12-28 09:13:05 [REQ] model=llama3.1:8b → ollama status=200 tokens=140 elapsed=3.8s
+2026-12-28 09:13:11 [REQ] model=llama3.1:8b → ollama status=200 tokens=52 elapsed=2.9s
+2026-12-28 09:13:36 [REQ] model=llama3.1:8b → ollama status=200 tokens=127 elapsed=4.1s
+2026-12-28 09:13:41 [REQ] model=llama3.1:8b → ollama status=200 tokens=59 elapsed=3.1s
+2026-12-28 09:14:01 [REQ] model=llama3.1:8b → ollama status=200 tokens=100 elapsed=3.6s
+2026-12-28 09:14:07 [REQ] model=llama3.1:8b → ollama status=200 tokens=52 elapsed=3.0s
+2026-12-28 09:14:30 [REQ] model=llama3.1:8b → ollama status=200 tokens=116 elapsed=3.5s
+2026-12-28 09:14:36 [REQ] model=llama3.1:8b → ollama status=200 tokens=61 elapsed=3.1s
+2026-12-28 09:14:44 [REQ] model=llama3.1:8b → ollama status=200 tokens=126 elapsed=3.6s
+2026-12-28 09:14:50 [REQ] model=llama3.1:8b → ollama status=200 tokens=74 elapsed=3.2s
+2026-12-28 09:15:09 [REQ] model=llama3.1:8b → ollama status=200 tokens=95 elapsed=3.5s
+2026-12-28 09:15:14 [REQ] model=llama3.1:8b → ollama status=200 tokens=67 elapsed=3.0s
+2026-12-28 09:15:33 [REQ] model=llama3.1:8b → ollama status=200 tokens=100 elapsed=3.4s
+2026-12-28 09:15:39 [REQ] model=llama3.1:8b → ollama status=200 tokens=61 elapsed=3.0s
+2026-12-28 09:15:52 [REQ] model=llama3.1:8b → ollama status=200 tokens=63 elapsed=3.1s
+2026-12-28 09:15:58 [REQ] model=llama3.1:8b → ollama status=200 tokens=59 elapsed=2.9s
+2026-12-28 09:16:05 [REQ] model=llama3.1:8b → ollama status=200 tokens=61 elapsed=3.1s
+2026-12-28 09:16:11 [REQ] model=llama3.1:8b → ollama status=200 tokens=61 elapsed=3.0s
+2026-12-28 09:16:19 [REQ] model=llama3.1:8b → ollama status=200 tokens=57 elapsed=3.1s
+2026-12-28 09:17:04 [REQ] model=qwen3:14b → ollama status=200 tokens=81 elapsed=37.8s
+2026-12-28 09:17:18 [REQ] model=qwen3:14b → ollama status=200 tokens=173 elapsed=10.0s
+2026-12-28 09:17:29 [REQ] model=qwen3:14b → ollama status=200 tokens=85 elapsed=8.2s
+2026-12-28 09:17:45 [REQ] model=qwen3:14b → ollama status=200 tokens=91 elapsed=12.4s
+2026-12-28 09:18:15 [REQ] model=qwen3:14b → ollama status=200 tokens=78 elapsed=27.7s
+2026-12-28 09:18:39 [REQ] model=qwen3:14b → ollama status=200 tokens=85 elapsed=19.9s
+2026-12-28 09:18:50 [REQ] model=qwen3:14b → ollama status=200 tokens=118 elapsed=9.2s
+2026-12-28 09:19:14 [REQ] model=qwen3:14b → ollama status=200 tokens=145 elapsed=18.2s
+2026-12-28 09:19:42 [REQ] model=qwen3:14b → ollama status=200 tokens=67 elapsed=26.2s
+2026-12-28 09:19:58 [REQ] model=qwen3:14b → ollama status=200 tokens=164 elapsed=12.5s
+2026-12-28 09:20:08 [REQ] model=qwen3:14b → ollama status=200 tokens=97 elapsed=7.4s
+2026-12-28 09:20:20 [REQ] model=qwen3:14b → ollama status=200 tokens=76 elapsed=8.6s
+2026-12-28 09:20:35 [REQ] model=qwen3:14b → ollama status=200 tokens=84 elapsed=12.8s
+2026-12-28 09:20:48 [REQ] model=qwen3:14b → ollama status=200 tokens=117 elapsed=8.3s
+2026-12-28 09:21:01 [REQ] model=qwen3:14b → ollama status=200 tokens=90 elapsed=11.2s
+2026-12-28 09:21:15 [REQ] model=qwen3:14b → ollama status=200 tokens=139 elapsed=10.8s
+2026-12-28 09:21:38 [REQ] model=qwen3:14b → ollama status=200 tokens=88 elapsed=19.7s
+2026-12-28 09:22:04 [REQ] model=qwen3:14b → ollama status=200 tokens=176 elapsed=23.2s
+2026-12-28 09:22:27 [REQ] model=qwen3:14b → ollama status=200 tokens=66 elapsed=20.2s
+2026-12-28 09:22:53 [REQ] model=qwen3:14b → ollama status=200 tokens=146 elapsed=21.0s
+2026-12-28 09:23:06 [REQ] model=qwen3:14b → ollama status=200 tokens=92 elapsed=10.6s
+2026-12-28 09:23:17 [REQ] model=qwen3:14b → ollama status=200 tokens=160 elapsed=7.8s
+2026-12-28 09:23:28 [REQ] model=qwen3:14b → ollama status=200 tokens=74 elapsed=9.3s
+2026-12-28 09:23:49 [REQ] model=qwen3:14b → ollama status=200 tokens=58 elapsed=17.5s
+2026-12-28 09:24:00 [REQ] model=qwen3:14b → ollama status=200 tokens=54 elapsed=8.7s
+2026-12-28 09:24:33 [REQ] model=qwen3:14b → ollama status=200 tokens=78 elapsed=29.2s
+2026-12-28 09:24:47 [REQ] model=qwen3:14b → ollama status=200 tokens=97 elapsed=11.6s
+2026-12-28 09:25:04 [REQ] model=qwen3:14b → ollama status=200 tokens=188 elapsed=13.3s
+2026-12-28 09:25:30 [REQ] model=qwen3:14b → ollama status=200 tokens=86 elapsed=23.9s
+2026-12-28 09:25:45 [REQ] model=qwen3:14b → ollama status=200 tokens=164 elapsed=11.2s
+2026-12-28 09:26:10 [REQ] model=qwen3:14b → ollama status=200 tokens=70 elapsed=23.1s
+2026-12-28 09:26:27 [REQ] model=qwen3:14b → ollama status=200 tokens=89 elapsed=12.7s
+2026-12-28 09:26:41 [REQ] model=qwen3:14b → ollama status=200 tokens=87 elapsed=11.4s
+2026-12-28 09:26:56 [REQ] model=qwen3:14b → ollama status=200 tokens=145 elapsed=11.1s
+2026-12-28 09:27:09 [REQ] model=qwen3:14b → ollama status=200 tokens=80 elapsed=10.8s
+2026-12-28 09:27:21 [REQ] model=qwen3:14b → ollama status=200 tokens=60 elapsed=9.2s
+2026-12-28 09:27:43 [REQ] model=qwen3:14b → ollama status=200 tokens=69 elapsed=19.0s
+2026-12-28 09:27:57 [REQ] model=qwen3:14b → ollama status=200 tokens=90 elapsed=10.5s
+2026-12-28 09:28:29 [REQ] model=qwen3:14b → ollama status=200 tokens=59 elapsed=29.5s
+2026-12-28 09:28:41 [REQ] model=qwen3:14b → ollama status=200 tokens=160 elapsed=9.0s
+2026-12-28 09:29:22 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=53 elapsed=33.1s
+2026-12-28 09:29:35 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=224 elapsed=6.8s
+2026-12-28 09:29:41 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=53 elapsed=3.3s
+2026-12-28 09:29:51 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=146 elapsed=5.5s
+2026-12-28 09:29:57 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=55 elapsed=3.2s
+2026-12-28 09:30:04 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=54 elapsed=3.3s
+2026-12-28 09:30:12 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=73 elapsed=3.9s
+2026-12-28 09:30:18 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=50 elapsed=3.2s
+2026-12-28 09:30:28 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=105 elapsed=4.6s
+2026-12-28 09:30:34 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=56 elapsed=3.4s
+2026-12-28 09:30:49 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=108 elapsed=4.6s
+2026-12-28 09:30:55 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=58 elapsed=3.2s
+2026-12-28 09:31:05 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=77 elapsed=4.0s
+2026-12-28 09:31:11 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=53 elapsed=3.3s
+2026-12-28 09:31:19 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=112 elapsed=4.4s
+2026-12-28 09:31:25 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=59 elapsed=3.5s
+2026-12-28 09:31:34 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=84 elapsed=3.9s
+2026-12-28 09:31:40 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=55 elapsed=3.3s
+2026-12-28 09:31:47 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=66 elapsed=3.6s
+2026-12-28 09:31:53 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=57 elapsed=3.4s
+2026-12-28 09:32:01 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=66 elapsed=3.7s
+2026-12-28 09:32:06 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=53 elapsed=3.3s
+2026-12-28 09:32:15 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=107 elapsed=4.6s
+2026-12-28 09:32:21 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=61 elapsed=3.2s
+2026-12-28 09:32:29 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=104 elapsed=4.3s
+2026-12-28 09:32:35 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=53 elapsed=3.4s
+2026-12-28 09:32:43 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=67 elapsed=3.9s
+2026-12-28 09:32:48 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=53 elapsed=3.2s
+2026-12-28 09:32:57 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=69 elapsed=4.0s
+2026-12-28 09:33:02 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=50 elapsed=3.3s
+2026-12-28 09:33:11 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=124 elapsed=5.0s
+2026-12-28 09:33:17 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=51 elapsed=3.3s
+2026-12-28 09:33:31 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=53 elapsed=3.5s
+2026-12-28 09:33:37 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=60 elapsed=3.4s
+2026-12-28 09:33:46 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=122 elapsed=5.0s
+2026-12-28 09:33:52 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=50 elapsed=3.3s
+2026-12-28 09:33:59 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=81 elapsed=4.0s
+2026-12-28 09:34:05 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=55 elapsed=3.5s
+2026-12-28 09:34:13 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=73 elapsed=3.7s
+2026-12-28 11:00:56 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.6s
+2026-12-28 11:01:09 [REQ] model=qwen3:14b → ollama status=200 tokens=76 elapsed=12.6s
+2026-12-28 11:01:29 [REQ] model=qwen2.5:3b → ollama status=200 tokens=46 elapsed=12.4s
+2026-12-28 11:01:57 [REQ] model=llama3.1:8b → ollama status=200 tokens=9 elapsed=20.3s
+2026-12-28 11:02:17 [REQ] model=llama3.2:3b → ollama status=200 tokens=33 elapsed=13.0s
+2026-12-28 11:02:49 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=1013 elapsed=23.2s
+2026-12-28 11:03:14 [REQ] model=gemma3:4b → ollama status=200 tokens=44 elapsed=17.7s
+2026-12-28 11:03:43 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=20.3s
+2026-12-28 11:04:43 llama-server を起動（PID 22952、この処理が持ち主）
+2026-12-28 11:04:43 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=6 finish=stop elapsed=0.4s
+2026-12-28 11:05:29 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=9 elapsed=33.4s
+2026-12-28 11:05:49 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=15 elapsed=13.0s
+2026-12-28 11:05:57 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8081
+2026-12-28 11:40:54 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=370 elapsed=24.1s
+2026-12-28 11:40:58 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=305 elapsed=4.1s
+2026-12-28 11:41:16 [REQ] model=gemma3:4b → ollama status=200 tokens=11 elapsed=17.4s
+2026-12-28 11:41:35 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=19.5s
+2026-12-28 11:41:53 [REQ] model=gemma3:4b → ollama status=200 tokens=276 elapsed=18.1s
+2026-12-28 11:42:13 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=19.6s
+2026-12-28 11:42:31 [REQ] model=gemma3:4b → ollama status=200 tokens=282 elapsed=17.7s
+2026-12-28 11:42:52 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=21.7s
+2026-12-28 11:43:10 [REQ] model=gemma3:4b → ollama status=200 tokens=280 elapsed=17.9s
+2026-12-28 11:43:30 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=19.6s
+2026-12-28 11:43:49 [REQ] model=gemma3:4b → ollama status=200 tokens=409 elapsed=19.4s
+2026-12-28 11:44:09 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=19.6s
+2026-12-28 11:44:26 [REQ] model=gemma3:4b → ollama status=200 tokens=74 elapsed=16.8s
+2026-12-28 11:44:45 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=19.7s
+2026-12-28 11:45:13 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=4330 elapsed=27.8s
+2026-12-28 11:45:21 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=4117 elapsed=8.2s
+2026-12-28 11:45:30 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=3301 elapsed=8.2s
+2026-12-28 11:45:38 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=4564 elapsed=8.2s
+2026-12-28 11:46:10 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.4s
+2026-12-28 11:46:51 [REQ] model=qwen3:14b → ollama status=200 tokens=313 elapsed=40.4s
+2026-12-28 11:46:53 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=2.5s
+2026-12-28 11:47:27 [REQ] model=qwen3:14b → ollama status=200 tokens=313 elapsed=34.2s
+2026-12-28 11:47:40 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=3 elapsed=12.3s
+2026-12-28 11:47:59 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=9 elapsed=19.9s
+2026-12-28 11:48:07 [REQ] model=qwen2.5-coder:3b → ollama status=200 tokens=36 elapsed=7.2s
+2026-12-28 11:48:45 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=294 elapsed=38.8s
+2026-12-28 11:48:54 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=305 elapsed=8.7s
+2026-12-28 11:49:15 [REQ] model=llama3.1:8b → ollama status=200 tokens=5 elapsed=20.7s
+2026-12-28 11:49:19 [REQ] model=llama3.1:8b → ollama status=200 tokens=316 elapsed=4.1s
+2026-12-28 11:49:29 [REQ] model=llama3.1:8b → ollama status=200 tokens=487 elapsed=9.9s
+2026-12-28 11:49:40 [REQ] model=qwen2.5:3b → ollama status=200 tokens=6 elapsed=11.4s
+2026-12-28 11:50:00 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=19.5s
+2026-12-28 11:50:07 [REQ] model=qwen2.5:3b → ollama status=200 tokens=25 elapsed=7.3s
+2026-12-28 11:50:15 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=8.4s
+2026-12-28 11:50:48 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=32.6s
+2026-12-28 11:52:37 [REQ] model=qwen3:14b → ollama status=200 tokens=351 elapsed=108.4s
+2026-12-28 11:52:39 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=2.7s
+2026-12-28 11:53:30 [REQ] model=qwen3:14b → ollama status=200 tokens=271 elapsed=50.4s
+2026-12-28 11:53:32 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=2.5s
+2026-12-28 11:54:23 [REQ] model=qwen3:14b → ollama status=200 tokens=304 elapsed=50.5s
+2026-12-28 11:54:55 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=7 elapsed=32.3s
+2026-12-28 11:55:01 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=314 elapsed=5.5s
+2026-12-28 11:55:06 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=231 elapsed=5.8s
+2026-12-28 11:55:13 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=281 elapsed=6.8s
+2026-12-28 11:55:38 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=486 elapsed=25.2s
+2026-12-28 11:55:58 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=19.4s
+2026-12-28 11:56:28 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=842 elapsed=30.3s
+2026-12-28 11:56:48 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=19.6s
+2026-12-28 11:57:12 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=437 elapsed=24.0s
+2026-12-28 11:57:31 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=19.5s
+2026-12-28 11:58:03 [REQ] model=nanbeige/Nanbeige4.3-3B:q6_k → ollama status=200 tokens=979 elapsed=31.6s
+2026-12-28 11:58:22 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=19.4s
+2026-12-28 11:58:49 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=3200 elapsed=27.2s
+2026-12-28 11:59:09 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=14 elapsed=19.5s
+2026-12-28 11:59:36 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=3717 elapsed=26.9s
+2026-12-28 11:59:44 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=3648 elapsed=8.2s
+2026-12-28 12:00:04 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=19.5s
+2026-12-28 12:00:30 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=3838 elapsed=26.6s
+2026-12-28 12:00:50 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=7 elapsed=19.6s
+2026-12-28 12:01:16 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=3886 elapsed=26.6s
+2026-12-28 12:01:36 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=16 elapsed=19.6s
+2026-12-28 12:02:25 llama-server を起動（PID 35360、この処理が持ち主）
+2026-12-28 12:02:25 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=26 finish=stop elapsed=0.5s
+2026-12-28 12:02:28 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=2.4s
+2026-12-28 12:02:33 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=443 elapsed=5.1s
+2026-12-28 12:02:37 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=278 elapsed=3.9s
+2026-12-28 12:02:59 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=74 elapsed=22.8s
+2026-12-28 12:03:20 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=10 elapsed=20.2s
+2026-12-28 12:03:42 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=76 elapsed=22.3s
+2026-12-28 12:04:02 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=9 elapsed=20.4s
+2026-12-28 12:04:26 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=128 elapsed=23.2s
+2026-12-28 12:04:46 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=20.1s
+2026-12-28 12:05:08 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=112 elapsed=22.5s
+2026-12-28 12:05:29 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=20.4s
+2026-12-28 12:05:51 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=104 elapsed=22.6s
+2026-12-28 12:06:11 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=20.2s
+2026-12-28 12:06:34 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=323 elapsed=23.1s
+2026-12-28 12:06:54 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=19.5s
+2026-12-28 12:07:17 [REQ] model=qwen2.5-coder:7b → ollama status=200 tokens=293 elapsed=22.6s
+2026-12-28 12:08:03 llama-server を起動（PID 33300、この処理が持ち主）
+2026-12-28 12:08:04 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8081
+2026-12-28 12:09:53 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=1018 finish=stop elapsed=109.7s
+2026-12-28 12:09:53 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8082
+2026-12-28 12:10:14 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=6 elapsed=20.9s
+2026-12-28 12:10:48 llama-server を起動（PID 21916、この処理が持ち主）
+2026-12-28 12:12:55 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=1227 finish=stop elapsed=126.8s
+2026-12-28 12:14:54 [REQ] model=granite-code:8b → llama-server(granite/巌の頭 = SenseNova-Loop-9B（Q4_K_M、フォーク blueswhen/llama.cpp 24ea7bb）。enabled を false にすると元の Ollama の granite-code:8b に戻る) status=200 tokens=1169 finish=stop elapsed=119.4s
+2026-12-28 12:14:55 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8082
+2026-12-28 12:15:24 llama-server を起動（PID 33996、この処理が持ち主）
+2026-12-28 12:16:10 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=2056 finish=stop elapsed=46.4s
+2026-12-28 12:17:00 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=2209 finish=stop elapsed=49.7s
+2026-12-28 12:17:50 [REQ] model=deepseek-r1:32b → llama-server(deepseek/文爺の頭 = Ternary Bonsai 2.5 27B（PTQ1_0、PrismML 版 llama.cpp prism-b12335 CUDA12.4）。enabled を false にすると Ollama の deepseek-r1:32b に戻る（ただし 32b を削除した後は再取得が要る）) status=200 tokens=2242 finish=stop elapsed=50.5s
+2026-12-28 12:18:09 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=19.3s
+2026-12-28 12:18:47 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=9 elapsed=37.6s
+2026-12-28 12:19:09 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=9 elapsed=21.5s
+2026-12-28 12:19:19 [REQ] model=lfm3:1.7b → ollama status=200 tokens=29 elapsed=10.4s
+2026-12-28 12:19:33 [REQ] model=lfm3:1.7b → ollama status=200 tokens=51 elapsed=13.9s
+2026-12-28 12:20:11 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=291 elapsed=38.5s
+2026-12-28 12:20:20 [REQ] model=qwen2.5-coder:14b → ollama status=200 tokens=293 elapsed=8.9s
+2026-12-28 12:20:41 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=8 elapsed=20.6s
+2026-12-28 12:20:47 llama-server を停止（持ち主の処理が終わったため）: http://127.0.0.1:8083
+2026-12-28 12:21:44 llama-server を起動（PID 18608、この処理が持ち主）
+2026-12-28 12:21:45 [REQ] model=hf.co/LiquidAI/LFM2.5-1.2B-JP-GGUF:Q8_0 → llama-server(lfm_1b/銀風の頭 = LFM2.5-VL-3B（Q8_0）。enabled を false にすると元の Ollama の LFM2.5-1.2B-JP に戻る) status=200 tokens=34 finish=stop elapsed=0.8s
+2026-12-28 12:22:24 [REQ] model=hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF:Q4_K_M → ollama status=200 tokens=1453 elapsed=25.3s
+2026-12-28 12:23:29 llama-server を起動（PID 8988、この処理が持ち主）
+2026-12-28 12:24:59 [granite] llama-server で失敗 → Ollamaに戻して続ける: ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8082): Read timed out. (read timeout=90)
+2026-12-28 12:25:27 [REQ] model=granite-code:8b → ollama status=200 tokens=211 elapsed=27.9s
+2026-12-28 12:25:43 llama-server を停止（別の頭が呼ばれたため、グラボを空ける）: http://127.0.0.1:8082
+2026-12-28 12:26:04 [REQ] model=sougoshitsumon:latest → ollama status=200 tokens=21 elapsed=21.0s
+2026-12-28 12:26:51 [REQ] model=qwen3:14b → ollama status=200 tokens=4 elapsed=34.4s
+2026-12-28 12:27:00 llama-server を停止（5分呼ばれなかったため）: http://127.0.0.1:8081
+2026-12-28 12:27:05 [REQ] model=qwen3:14b → ollama status=200 tokens=97 elapsed=14.8s
+2026-12-28 12:27:40 [REQ] model=hf.co/mmnga/Llama-3.1-Swallow-8B-Instruct-v0.5-gguf:latest → ollama status=200 tokens=107 elapsed=21.5s
