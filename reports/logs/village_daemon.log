@@ -28684,3 +28684,6 @@ UnicodeEncodeError: 'cp932' codec can't encode character '\u684c' in position 31
   [震]巌       Brier=0.1941 癖=-24.7pt n=60 重み=0.82
 
 2026-12-29 22:30:03 START la_deliver.py
+2026-12-29 22:30:13 END la_deliver.py (rc=0)
+2026-12-29 22:30:13 2026-12-29 22:30 配達成功：6件（reports/treasure/treasure_rotation.json、reports/kioku_daily/scores.jsonl、reports/plaza/plaza.jsonl、reports/logs/llm_backend.log、reports/logs/la_deliver.log…）
+
