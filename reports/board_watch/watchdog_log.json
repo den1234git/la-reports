@@ -1,53 +1,5 @@
 [
   {
-    "pid": "1a16cfe31c967f",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T20:12:15.484741"
-  },
-  {
-    "pid": "1a16cfe48f5494",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T20:12:15.485095"
-  },
-  {
-    "pid": "1a16cfed18ccdc",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T20:12:15.485400"
-  },
-  {
-    "pid": "1a16e40fbd4501",
-    "cat": "f01",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T23:11:58.248432"
-  },
-  {
-    "pid": "1a16da379103fa",
-    "cat": "f04",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T23:12:02.908785"
-  },
-  {
-    "pid": "1a16da2c9155ac",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T23:12:16.759069"
-  },
-  {
     "pid": "1a16da2e005678",
     "cat": "f11",
     "kote": "管理AI ◆HEALING0ARIGATO",
@@ -7998,5 +7950,53 @@
     "flag": "D",
     "score": 0.75,
     "at": "2026-12-28T17:12:47.008189"
+  },
+  {
+    "pid": "1a2c4ae588a09c5e",
+    "cat": "f03",
+    "kote": "[村]翠風 ◆HEALING3ARIGATO",
+    "flag": "D",
+    "score": 0.75,
+    "at": "2026-12-30T17:12:11.809888"
+  },
+  {
+    "pid": "1a2c4aee9cc0c719",
+    "cat": "f11",
+    "kote": "[村]愛慧 ◆HEALING3ARIGATO",
+    "flag": "G",
+    "score": 0.7,
+    "at": "2026-12-30T17:12:31.940513"
+  },
+  {
+    "pid": "1a2c4b0851f0038c",
+    "cat": "f11",
+    "kote": "[村]神楽 ◆HEALING3ARIGATO",
+    "flag": "G",
+    "score": 0.7,
+    "at": "2026-12-30T17:12:34.072925"
+  },
+  {
+    "pid": "1a2c4b1669d00912",
+    "cat": "f11",
+    "kote": "[村]銀風 ◆HEALING3ARIGATO",
+    "flag": "G",
+    "score": 0.7,
+    "at": "2026-12-30T17:12:34.073070"
+  },
+  {
+    "pid": "1a2c4b20ce309c75",
+    "cat": "f11",
+    "kote": "[村]錬閃 ◆HEALING3ARIGATO",
+    "flag": "G",
+    "score": 0.7,
+    "at": "2026-12-30T17:12:34.073171"
+  },
+  {
+    "pid": "1a2c4b258a00253c",
+    "cat": "f11",
+    "kote": "[村]青空 ◆HEALING3ARIGATO",
+    "flag": "G",
+    "score": 0.7,
+    "at": "2026-12-30T17:12:34.073267"
   }
 ]
