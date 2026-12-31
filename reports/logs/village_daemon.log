@@ -29932,3 +29932,181 @@ Loading weights: 100%|##########| 116/116 [00:00<00:00, 2276.82it/s]
   [震]巌       Brier=0.1976 癖=-24.8pt n=64 重み=0.82
 
 2026-12-31 22:30:10 START la_deliver.py
+2026-12-31 22:30:20 END la_deliver.py (rc=0)
+2026-12-31 22:30:20 2026-12-31 22:30 配達成功：8件（reports/board_watch/watchdog_log.json、reports/board_watch/agent_suspects.json、reports/treasure/treasure_rotation.json、reports/kioku_daily/scores.jsonl、reports/plaza/plaza.jsonl…）
+
+2027-01-01 01:08:40 IDLE seisaku_extra → 成功
+2027-01-01 02:30:23 START yosouya_jobs.py keiba_guild today
+2027-01-01 02:30:32 END yosouya_jobs.py keiba_guild today (rc=0)
+2027-01-01 02:30:32 [yosouya_jobs] 開始: keiba_guild
+[keiba] 全開催場をプローブで確認中...
+[keiba] 本日の開催: []
+[keiba_guild] 2027-01-01 開催情報なし。終了
+[yosouya_jobs] 競馬ギルド完了: 合議予想=0 時間切れ=0 外部サイト=None
+
+2027-01-01 02:50:01 QUEUE kyozai_sync（先に 1 本あり）
+2027-01-01 02:50:02 START kyozai_sync.py
+2027-01-01 02:50:03 END kyozai_sync.py (rc=0)
+2027-01-01 02:50:03 kyozai_sync \ufffdJ\ufffdn 2027-01-01 02:50:02
+kyozai_sync \ufffd\ufffd\ufffd\ufffd\ufffdi\ufffdV\ufffd\ufffd 0 \ufffd\ufffd\ufffdj
+
+2027-01-01 02:55:06 START la_scripts_sync.py
+2027-01-01 02:55:07 END la_scripts_sync.py (rc=0)
+2027-01-01 02:55:07 la-scripts 同期: 新着なし／リストはクローンの manifest
+
+2027-01-01 03:00:10 QUEUE hp_sync（先に 1 本あり）
+2027-01-01 03:00:10 QUEUE free_memo_kagura（先に 2 本あり）
+2027-01-01 03:00:10 QUEUE kagura_nightly（先に 3 本あり）
+2027-01-01 03:00:10 START honeypot_sync.py
+2027-01-01 03:00:12 END honeypot_sync.py (rc=0)
+2027-01-01 03:00:12 [HP_SYNC] 開始 2027-01-01 03:00
+[HP_SYNC] KV から 3 件取得
+[HP_SYNC] 新規 0 件を追記
+[HP_SYNC] 新規なし（スキップ）
+[HP_SYNC] 完了 2027-01-01 03:00
+
+2027-01-01 03:00:12 F:\ai_agent\server\honeypot_sync.py:66: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  ymd = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).strftime("%Y%m%d")
+
+2027-01-01 03:00:12 START free_memo.py turn 神楽
+2027-01-01 03:00:36 END free_memo.py turn 神楽 (rc=0)
+2027-01-01 03:00:36 [free_memo] 神楽: 見せたメモ15件 / 書いた=はい / ピン0 しまう0
+
+2027-01-01 03:00:36 START F:\kagura\kagura_nightly.py
+2027-01-01 03:00:36 END F:\kagura\kagura_nightly.py (rc=0)
+2027-01-01 03:00:36 \ufffd\u44a0\ufffd\ufffd\ufffd\ufffd\u01cbL: 0\ufffd\ufffd
+
+2027-01-01 03:05:14 START free_memo.py turn 理明
+2027-01-01 03:06:18 END free_memo.py turn 理明 (rc=0)
+2027-01-01 03:06:18 [free_memo] 理明: 見せたメモ7件 / 書いた=いいえ / ピン0 しまう0
+
+2027-01-01 03:10:18 QUEUE free_memo_aie（先に 1 本あり）
+2027-01-01 03:10:19 START free_memo.py turn 愛慧
+2027-01-01 03:11:12 END free_memo.py turn 愛慧 (rc=0)
+2027-01-01 03:11:12 [free_memo] 愛慧: 見せたメモ11件 / 書いた=はい / ピン1 しまう9
+
+2027-01-01 03:15:19 START free_memo.py turn 錬閃
+2027-01-01 03:15:50 END free_memo.py turn 錬閃 (rc=0)
+2027-01-01 03:15:50 [free_memo] 錬閃: 見せたメモ0件 / 書いた=いいえ / ピン0 しまう0
+
+2027-01-01 03:20:23 QUEUE kagura_nightly_rensen（先に 1 本あり）
+2027-01-01 03:20:24 START F:\kagura\kagura_nightly.py qwen25-coder-14b
+2027-01-01 03:20:24 END F:\kagura\kagura_nightly.py qwen25-coder-14b (rc=0)
+2027-01-01 03:20:24 \ufffd\u44a0\ufffd\ufffd\ufffd\ufffd\u01cbL: 0\ufffd\ufffd
+
+2027-01-01 03:40:02 START F:\kagura\kagura_nightly.py deepseek-r1-32b
+2027-01-01 03:40:02 END F:\kagura\kagura_nightly.py deepseek-r1-32b (rc=0)
+2027-01-01 03:40:02 \ufffd\u44a0\ufffd\ufffd\ufffd\ufffd\u01cbL: 0\ufffd\ufffd
+
+2027-01-01 03:50:10 QUEUE free_memo_iwao_base（先に 1 本あり）
+2027-01-01 03:50:10 START free_memo.py turn 星月
+2027-01-01 03:50:10 QUEUE free_memo_aozora（先に 2 本あり）
+2027-01-01 03:50:10 QUEUE free_memo_suifu（先に 3 本あり）
+2027-01-01 03:50:10 QUEUE free_memo_soden（先に 4 本あり）
+2027-01-01 03:50:10 QUEUE free_memo_ginpu（先に 5 本あり）
+2027-01-01 03:50:10 QUEUE free_memo_hitoi（先に 6 本あり）
+2027-01-01 03:50:10 QUEUE free_memo_yuunagi（先に 7 本あり）
+2027-01-01 03:50:10 QUEUE free_memo_iwao（先に 8 本あり）
+2027-01-01 03:50:10 QUEUE free_memo_bunji（先に 9 本あり）
+2027-01-01 03:50:35 END free_memo.py turn 星月 (rc=0)
+2027-01-01 03:50:35 [free_memo] 星月: 見せたメモ0件 / 書いた=いいえ / ピン0 しまう0
+
+2027-01-01 03:50:35 START free_memo.py turn 磐礎
+2027-01-01 03:50:55 END free_memo.py turn 磐礎 (rc=0)
+2027-01-01 03:50:55 [free_memo] 磐礎: 見せたメモ15件 / 書いた=はい / ピン0 しまう0
+
+2027-01-01 03:50:55 START free_memo.py turn 青空
+2027-01-01 03:51:07 END free_memo.py turn 青空 (rc=0)
+2027-01-01 03:51:07 [free_memo] 青空: 見せたメモ1件 / 書いた=いいえ / ピン0 しまう0
+
+2027-01-01 03:51:07 START free_memo.py turn 翠風
+2027-01-01 03:51:20 END free_memo.py turn 翠風 (rc=0)
+2027-01-01 03:51:20 [free_memo] 翠風: 見せたメモ10件 / 書いた=はい / ピン0 しまう0
+
+2027-01-01 03:51:20 START free_memo.py turn 蒼電
+2027-01-01 03:51:51 END free_memo.py turn 蒼電 (rc=0)
+2027-01-01 03:51:51 [free_memo] 蒼電: 見せたメモ9件 / 書いた=はい / ピン0 しまう2
+
+2027-01-01 03:51:51 START free_memo.py turn 銀風
+2027-01-01 03:52:39 END free_memo.py turn 銀風 (rc=0)
+2027-01-01 03:52:39 [free_memo] 銀風: 見せたメモ14件 / 書いた=はい / ピン0 しまう0
+
+2027-01-01 03:52:39 START free_memo.py turn 否問
+2027-01-01 03:53:05 END free_memo.py turn 否問 (rc=0)
+2027-01-01 03:53:05 [free_memo] 否問: 見せたメモ5件 / 書いた=いいえ / ピン0 しまう0
+
+2027-01-01 03:53:05 START free_memo.py turn 夕凪
+2027-01-01 03:53:30 END free_memo.py turn 夕凪 (rc=0)
+2027-01-01 03:53:30 [free_memo] 夕凪: 見せたメモ6件 / 書いた=はい / ピン0 しまう0
+
+2027-01-01 03:53:30 START free_memo.py turn 巌
+2027-01-01 03:55:02 END free_memo.py turn 巌 (rc=0)
+2027-01-01 03:55:02 [free_memo] 巌: 見せたメモ7件 / 書いた=はい / ピン0 しまう0
+
+2027-01-01 03:55:02 START free_memo.py turn 文爺
+2027-01-01 03:56:21 END free_memo.py turn 文爺 (rc=0)
+2027-01-01 03:56:21 [free_memo] 文爺: 見せたメモ6件 / 書いた=はい / ピン0 しまう0
+
+2027-01-01 04:00:10 START yosouya_jobs.py keiba_predict today
+2027-01-01 04:00:19 END yosouya_jobs.py keiba_predict today (rc=0)
+2027-01-01 04:00:19 [yosouya_jobs] 開始: keiba_predict
+[yosouya_jobs] 競馬予想 対象日=2027-01-01
+[keiba] 全開催場をプローブで確認中...
+[keiba] 本日の開催: []
+[yosouya_jobs] 開催情報なし。終了
+
+2027-01-01 05:00:22 START yosouya_jobs.py precursor
+2027-01-01 05:02:18 END yosouya_jobs.py precursor (rc=0)
+2027-01-01 05:02:18 [yosouya_jobs] 開始: precursor
+[precursor] 気象庁APIから地震データ取得中...
+[precursor] 175件取得。活動集計中...
+[precursor] 電磁気・宇宙天気データ取得中...
+[precursor] 地磁気Kp: avg=2.89 max=4.0 [ACTIVE]
+[precursor] IMF Bz: avg=0.05nT min=-2.32nT [QUIET]
+[precursor] X線フラックス: Bクラス [QUIET]
+[precursor] 電離層Rスケール: R=0 S=0 G=0 [QUIET]
+[precursor] 活動活発な地域: 東北
+[precursor] LA予測開始...
+[precursor] [震]巌 OK
+[precursor] [震]理明 OK
+[precursor] [震]否問 OK
+[precursor] [震]夕凪 OK
+[precursor] [震]神楽 NG 確率を読み取れなかった
+[precursor] [震]銀風 NG 確率を読み取れなかった
+【前震モニタリングの成績（採点済み47日ぶん）】 Brierの良い順（小さいほど良い）
+  [震]神楽      Brier=0.0000 癖=+0.3pt n=9 重み=1.45
+  [震]銀風      Brier=0.0153 癖=+0.6pt n=288 重み=0.97
+  [式]基準率     Brier=0.0168 癖=+0.1pt n=423 重み=0.92
+  [震]巌       Brier=0.0178 癖=-1.3pt n=387 重み=0.89
+  [震]否問      Brier=0.0180 癖=+1.2pt n=387 重み=0.88
+  [式]活動比     Brier=0.0188 癖=+1.0pt n=423 重み=0.86
+  [震]夕凪      Brier=0.0217 癖=+1.3pt n=352 重み=0.78
+  [震]理明      Brier=0.0724 癖=+16.3pt n=423 重み=0.33
+[precursor] 台帳に記録: C:\Users\USER\workspace\yosouya\jishin_precursor_ledger.jsonl
+[yosouya_jobs] 前震モニタリング完了: 活発地域=['東北']
+
+2027-01-01 06:00:35 START yosouya_jobs.py jishin
+2027-01-01 06:00:36 END yosouya_jobs.py jishin (rc=0)
+2027-01-01 06:00:36 [yosouya_jobs] 開始: jishin
+[yosouya_jobs] 直近24h M4以上 0件
+
+2027-01-01 06:30:22 START yosouya_jobs.py precursor_resolve
+2027-01-01 06:30:24 END yosouya_jobs.py precursor_resolve (rc=0)
+2027-01-01 06:30:24 [yosouya_jobs] 開始: precursor_resolve
+[precursor] resolved: p_20261230200025 ヒット地域=なし
+[precursor] resolve_past 完了: 解決=1 未確定=0
+[yosouya_jobs] 前震照合完了: 解決=1 未確定=0
+【前震モニタリングの成績（採点済み48日ぶん）】 Brierの良い順（小さいほど良い）
+  [震]神楽      Brier=0.0000 癖=+0.3pt n=9 重み=1.44
+  [震]銀風      Brier=0.0149 癖=+0.6pt n=297 重み=0.98
+  [式]基準率     Brier=0.0164 癖=+0.1pt n=432 重み=0.92
+  [震]巌       Brier=0.0174 癖=-1.2pt n=396 重み=0.89
+  [震]否問      Brier=0.0177 癖=+1.3pt n=396 重み=0.88
+  [式]活動比     Brier=0.0184 癖=+1.1pt n=432 重み=0.86
+  [震]夕凪      Brier=0.0217 癖=+1.3pt n=352 重み=0.78
+  [震]理明      Brier=0.0722 癖=+16.2pt n=432 重み=0.33
+
+2027-01-01 06:40:31 START jishin_alert.py
+2027-01-01 06:40:31 END jishin_alert.py (rc=0)
+2027-01-01 06:40:31 2027-01-01 06:40 通知なし（新しい予想 0 件、震度5以上は無し）
+
