@@ -1,45 +1,5 @@
 [
   {
-    "pid": "1a16da2e005678",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T23:12:16.759445"
-  },
-  {
-    "pid": "1a16da2f3816ac",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T23:12:16.759890"
-  },
-  {
-    "pid": "1a16da3112a79f",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T23:12:16.760265"
-  },
-  {
-    "pid": "1a16da325593c7",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T23:12:16.760604"
-  },
-  {
-    "pid": "1a16da33f64b6e",
-    "cat": "f11",
-    "kote": "管理AI ◆HEALING0ARIGATO",
-    "flag": "B",
-    "score": 0.9,
-    "at": "2026-10-24T23:12:16.760963"
-  },
-  {
     "pid": "1a16da3bacb528",
     "cat": "f11",
     "kote": "管理AI ◆HEALING0ARIGATO",
@@ -7998,5 +7958,45 @@
     "flag": "G",
     "score": 0.7,
     "at": "2026-12-30T17:12:34.073267"
+  },
+  {
+    "pid": "1a2c9d517660362e",
+    "cat": "f11",
+    "kote": "[村]愛慧 ◆HEALING4ARIGATO",
+    "flag": "G",
+    "score": 0.7,
+    "at": "2026-12-31T17:12:29.372574"
+  },
+  {
+    "pid": "1a2c9d6adc60cf3b",
+    "cat": "f11",
+    "kote": "[村]神楽 ◆HEALING4ARIGATO",
+    "flag": "G",
+    "score": 0.7,
+    "at": "2026-12-31T17:12:31.484516"
+  },
+  {
+    "pid": "1a2c9d77b800466f",
+    "cat": "f11",
+    "kote": "[村]銀風 ◆HEALING4ARIGATO",
+    "flag": "G",
+    "score": 0.7,
+    "at": "2026-12-31T17:12:31.484618"
+  },
+  {
+    "pid": "1a2c9d822fb074ae",
+    "cat": "f11",
+    "kote": "[村]錬閃 ◆HEALING4ARIGATO",
+    "flag": "G",
+    "score": 0.7,
+    "at": "2026-12-31T17:12:31.484681"
+  },
+  {
+    "pid": "1a2c9d86f2e0494c",
+    "cat": "f11",
+    "kote": "[村]青空 ◆HEALING4ARIGATO",
+    "flag": "G",
+    "score": 0.7,
+    "at": "2026-12-31T17:12:31.484748"
   }
 ]
