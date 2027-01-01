@@ -1,5 +1,5 @@
 {
- "handoffs": 28,
+ "handoffs": 29,
  "log": [],
  "closings": [
   {
@@ -836,6 +836,32 @@
    ],
    "memo_written": true,
    "signed_by_model": true
+  },
+  {
+   "at": "2027-01-01T21:44:00",
+   "game": "t-20261231-211309-r29",
+   "by": "router",
+   "first_try": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "reasked": [],
+   "filled": [
+    "終わった",
+    "記録",
+    "次のゲーム",
+    "メモ"
+   ],
+   "complete": true,
+   "to": "t-20270101-214400-r30",
+   "pair": [
+    "swallow",
+    "llama3_1"
+   ],
+   "memo_written": true,
+   "signed_by_model": false
   }
  ]
 }

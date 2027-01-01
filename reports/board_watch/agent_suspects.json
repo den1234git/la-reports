@@ -3647,5 +3647,55 @@
     "source": "watchdog",
     "at": "2026-12-31T17:12:31.484743",
     "notified": true
+  },
+  "1a2cefb9d9a0701f": {
+    "kote": "[村]愛慧 ◆HEALING5ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "G",
+    "score": 0.7,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2027-01-01T17:12:49.786797",
+    "notified": true
+  },
+  "1a2cefd340c02f8d": {
+    "kote": "[村]神楽 ◆HEALING5ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "G",
+    "score": 0.7,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2027-01-01T17:12:51.958367",
+    "notified": true
+  },
+  "1a2cefe120d0e50d": {
+    "kote": "[村]銀風 ◆HEALING5ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "G",
+    "score": 0.7,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2027-01-01T17:12:51.958491",
+    "notified": true
+  },
+  "1a2cefeb6bd0924f": {
+    "kote": "[村]錬閃 ◆HEALING5ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "G",
+    "score": 0.7,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2027-01-01T17:12:51.958557",
+    "notified": true
+  },
+  "1a2ceff02a00b16f": {
+    "kote": "[村]青空 ◆HEALING5ARIGATO",
+    "thread": "1a135baea97ba8",
+    "flag": "G",
+    "score": 0.7,
+    "reviewed": false,
+    "source": "watchdog",
+    "at": "2027-01-01T17:12:51.958619",
+    "notified": true
   }
 }

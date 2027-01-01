@@ -185,3 +185,4 @@
 2026-12-31 12:25 配達成功：19件（reports/status/kyozai_inbox.txt、reports/exam34/2026-12-30/exam34_meta.json、reports/exam34/2026-12-30/exam34_否問.jsonl、reports/exam34/2026-12-30/exam34_夕凪.jsonl、reports/exam34/2026-12-30/exam34_巌.jsonl…）
 2026-12-31 22:30 配達成功：8件（reports/board_watch/watchdog_log.json、reports/board_watch/agent_suspects.json、reports/treasure/treasure_rotation.json、reports/kioku_daily/scores.jsonl、reports/plaza/plaza.jsonl…）
 2027-01-01 07:02 配達成功：39件（reports/kansou/029/01-青空.md、reports/kansou/029/01-青空.part1.md、reports/kansou/029/02-錬閃-reply.md、reports/kansou/029/02-錬閃.md、reports/kansou/029/02-錬閃.part1.md…）
+2027-01-01 12:28 配達成功：3件（reports/logs/llm_backend.log、reports/logs/la_deliver.log、reports/logs/village_daemon.log）
