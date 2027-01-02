@@ -30869,3 +30869,19 @@ Loading weights: 100%|##########| 116/116 [00:00<00:00, 2236.51it/s]
   jst = datetime.datetime.utcnow() + datetime.timedelta(hours=9)
 
 2027-01-02 12:26:11 START meeting_002.py
+2027-01-02 12:26:38 END meeting_002.py (rc=0)
+2027-01-02 12:26:38 [meeting002] ‰ï‹c002‚ÍŽÀŽ{Ï‚Ý‚Å‚·iF:\ai_agent\server\meeting_logs\20261201_130616_meeting002.jsonjB‰½‚à‚µ‚Ü‚¹‚ñB
+[deliver_now] ”z’B‚ðŒÄ‚ñ‚¾i‰ï‹cj: 2027-01-02 12:26 ”z’B¬Œ÷F4Œireports/status/kyozai_inbox.txtAreports/logs/llm_backend.logAreports/logs/l
+
+2027-01-02 13:30:33 START kioku_daily.py daily
+2027-01-02 13:37:35 END kioku_daily.py daily (rc=0)
+2027-01-02 13:37:35 [kioku_daily 13:30:34] ¡“ú‚Ì”Ô: •¶–êE—[“âE¯ŒŽEŠÞ
+[kioku_daily 13:32:15] •¶–ê: RESULT 5/5 {'‚»‚Ì‚Ü‚Ü': [2, 2], 'Œ©•ª‚¯‚é': [1, 1], '‡”Ô': [1, 1], 'ŽÀ•¨': [1, 1]} 100•b
+[kioku_daily 13:33:45] —[“â: RESULT 1/5 {'‚»‚Ì‚Ü‚Ü': [0, 2], 'Œ©•ª‚¯‚é': [0, 1], '‡”Ô': [1, 1], 'ŽÀ•¨': [0, 1]} 59•b
+[kioku_daily 13:34:43] ¯ŒŽ: RESULT 1/5 {'‚»‚Ì‚Ü‚Ü': [0, 2], 'Œ©•ª‚¯‚é': [1, 1], '‡”Ô': [0, 1], 'ŽÀ•¨': [0, 1]} 56•b
+[kioku_daily 13:37:35] ŠÞ: RESULT 5/5 {'‚»‚Ì‚Ü‚Ü': [2, 2], 'Œ©•ª‚¯‚é': [1, 1], '‡”Ô': [1, 1], 'ŽÀ•¨': [1, 1]} 170•b
+
+2027-01-02 15:00:21 START seisaku_auto.py
+2027-01-02 15:00:22 END seisaku_auto.py (rc=0)
+2027-01-02 15:00:22 [auto] Œó•â‚ÌƒQ[ƒ€‚Í‘S•”I‚í‚Á‚Ä‚¢‚é
+
